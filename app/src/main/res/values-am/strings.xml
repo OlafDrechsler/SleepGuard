@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Amharic -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">ክፍተት (ደቂቃ)</string>
+    <string name="title_timeout">ማብቂያ ጊዜ (ሰከንድ)</string>
+    <string name="title_position">የቁልፍ ቦታ</string>
+    <string name="title_mode">ሁነታ</string>
+    <string name="hint_interval_video">ቁልፉ እስኪታይ ድረስ</string>
+    <string name="hint_interval_audio">ጨዋታው እስኪቆም ድረስ</string>
+    <string name="hint_timeout">ማያ ገጹ ከመቆለፉ በፊት ለመንካት</string>
+    <string name="mode_video_desc">ንቁ መሆንዎን ለማረጋገጥ የሚነኩት ቁልፍ ይታያል። ካልነኩት ማያ ገጹ ይቆለፋል።</string>
+    <string name="mode_audio_desc">ጨዋታው ከክፍተቱ በኋላ በቀላሉ ይቆማል፣ ማያ ገጹ ጠፍቶም ቢሆን (ሙዚቃ፣ ኦዲዮ መጻሕፍት፣ ፖድካስቶች)።</string>
+    <string name="onb_mode_title">ሁነታ ይምረጡ</string>
+    <string name="title_language">ቋንቋ</string>
+    <string name="lang_system">የሲስተም ነባሪ</string>
+    <string name="btn_start">ጀምር</string>
+    <string name="btn_stop">አቁም</string>
+    <string name="btn_support">ልማትን ይደግፉ</string>
+    <string name="support_no_browser">አገናኙን ለመክፈት አሳሽ አልተገኘም።</string>
+    <string name="status_running">SleepGuard ንቁ ነው</string>
+    <string name="status_stopped">SleepGuard ቆሟል</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">ቀኝ ጠርዝ፣ መሃል</string>
+    <string name="pos_left_center">ግራ ጠርዝ፣ መሃል</string>
+    <string name="pos_top_center">የላይ ጠርዝ፣ መሃል</string>
+    <string name="pos_bottom_center">የታች ጠርዝ፣ መሃል</string>
+    <string name="pos_top_right">የላይ ቀኝ ጥግ</string>
+    <string name="pos_top_left">የላይ ግራ ጥግ</string>
+    <string name="pos_bottom_right">የታች ቀኝ ጥግ</string>
+    <string name="pos_bottom_left">የታች ግራ ጥግ</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">የተደራቢ ፍቃድ ያስፈልጋል። እባክዎ በቅንብሮች ውስጥ ይስጡ።</string>
+    <string name="permission_admin_needed">ማያ ገጹን ለመቆለፍ የመሣሪያ አስተዳዳሪ ፍቃድ ያስፈልጋል።</string>
+    <string name="permission_battery_needed">ቁልፉ በጀርባ በአስተማማኝ ሁኔታ እንዲታይ እባክዎ ለSleepGuard የባትሪ ማሻሻያን ያጥፉ።</string>
+    <string name="admin_description">SleepGuard ይህን ፍቃድ የሚፈልገው እርስዎ እንቅልፍ ሲወስድዎት ማያ ገጹን ለመቆለፍ ብቻ ነው (የኃይል ቁልፍን እንደመጫን)።</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">SleepGuard አገልግሎት</string>
+    <string name="notification_title">SleepGuard ንቁ ነው</string>
+    <string name="notification_text">በየ%d ደቂቃው ይፈትሻል</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">ቋንቋዎን ይምረጡ</string>
+    <string name="onb_welcome_title">ወደ SleepGuard እንኳን በደህና መጡ</string>
+    <string name="onb_welcome_body">ቪዲዮ እየተመለከቱ እንቅልፍ ሲወስድዎት SleepGuard ስልክዎን ይቆልፋል — ጠዋት ላይ ባትሪው እንዳያልቅ እና በፊልሙ ውስጥ ያሉበትን ቦታ ፈጽሞ እንዳያጡ።\n\nSleepGuard ሊነኩት የሚገባዎትን ቁልፍ ማሳየቱን ይቀጥላል። ካልነኩት ስልኩ ይቆለፋል። በቁልፎቹ መካከል ያለውን ክፍተት በደቂቃ — እና ለመንካት ምን ያህል ጊዜ እንዳለዎት በሰከንድ ያዘጋጃሉ።</string>
+    <string name="onb_notif_title">ማሳወቂያ አሳይ</string>
+    <string name="onb_notif_body">SleepGuard በጀርባ ሲሰራ ንቁ መሆኑን ሁልጊዜ እንዲያዩ ማሳወቂያዎችን ይፍቀዱ።</string>
+    <string name="onb_overlay_title">በሌሎች መተግበሪያዎች ላይ አሳይ</string>
+    <string name="onb_overlay_body">SleepGuard በቪዲዮዎ ላይ ትንሽ ቁልፍ ያሳያል። ለዚህም በሌሎች መተግበሪያዎች ላይ የመታየት ፍቃድ ያስፈልገዋል።</string>
+    <string name="onb_overlay_list_hint">“%1$s” ብለው ከነኩ እና የመተግበሪያዎች ዝርዝር ከታየ፣ ወደ SleepGuard ይሸብልሉ እና ፍቃዱን እዚያ ይስጡ።</string>
+    <string name="onb_admin_title">ማያ ገጹን ቆልፍ</string>
+    <string name="onb_admin_body">እንቅልፍ ሲወስድዎት ማያ ገጹን ለማጥፋት — ልክ እንደ ኃይል ቁልፍ — SleepGuard የመሣሪያ አስተዳዳሪ ፍቃድ ያስፈልገዋል። ማያ ገጹን ለመቆለፍ ብቻ ጥቅም ላይ ይውላል።</string>
+    <string name="onb_battery_title">በአስተማማኝ ሁኔታ ስራ</string>
+    <string name="onb_battery_body">ሌላ መተግበሪያ ከፊት ለፊት እያለ የፍተሻ ቁልፉ በጊዜው እንዲታይ፣ እባክዎ SleepGuard የባትሪ ማሻሻያን ችላ እንዲል ይፍቀዱ።</string>
+    <string name="onb_done_title">ሁሉም ዝግጁ ነው!</string>
+    <string name="onb_done_body">ዝግጁ ነዎት። ክፍተትዎን ያዘጋጁ፣ ጀምር የሚለውን ይንኩ እና መመልከትዎን ይቀጥሉ።</string>
+    <string name="onb_grant">ስጥ</string>
+    <string name="onb_granted">ተሰጥቷል</string>
+    <string name="onb_next">ቀጣይ</string>
+    <string name="onb_back">ተመለስ</string>
+    <string name="onb_finish">እንጀምር</string>
+</resources>

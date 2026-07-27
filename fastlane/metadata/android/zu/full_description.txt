@@ -1,0 +1,50 @@
+Ingabe uvame ukuzumeka lapho ubukele amavidiyo noma ulalele umculo efonini? I-SleepGuard iqinisekisa ukuthi idivayisi yakho ayiqhubeki isebenza ubusuku bonke.
+
+Ngesikhathi osikhethayo, kuvela indingiliza encane ebomvu ngaphezu kwanoma yini oyibukelayo. Yithinte bese ukudlala kuyaqhubeka njengokujwayelekile. Uma ungayithinti emasekhondini ambalwa - ngoba usuzumekile - i-SleepGuard ikhiya isikrini, njengokucindezela inkinobho yamandla. Ividiyo yakho iyama futhi ifoni yakho ivikelekile ubusuku bonke obusele.
+
+Kukhona nemodi ye-Audio yomculo, ama-audiobook namaphodikhasti: esikhundleni senkinobho, i-SleepGuard isebenza njengethayima yokulala elula emisa ukudlala ngemuva kwesikhathi osikhethile - noma nesikrini sicishiwe.
+
+KUNGANI UYIDINGA
+
+* I-YouTube nezinye izinhlelo ezine-autoplay: Ngaphandle kwe-SleepGuard, ividiyo eyodwa iqala elandelayo, nelandelayo ... kuze kuse. Esimweni esibi kakhulu ibhethri liyaphela futhi i-alamu yakho ayisakwazi ukukhala uma uyidinga. I-SleepGuard inqamula leli ketango lapho usuyeka ukusabela.
+
+* I-Netflix, i-Prime Video nezinye izinhlelo ze-streaming: Uzumeka phakathi kwesiqephu bese uvuka ungazi ukuthi uzumeke kuphi. Uchitha isikhathi ubuyisela emuva ufuna indawo - ngezinye izikhathi ubukela izikhangiso ezinde kaninginingi. I-SleepGuard ikhiya isikrini khona lapho ungasabeli, ukuze uhlelo lwakho lwe-streaming lwazi ukuthi luqhubeke kuphi.
+
+ISEBENZA KANJANI
+
+1. Setha ukuthi inkinobho yokuhlola kufanele ivele kangaki (isb. njalo ngemizuzu emi-5).
+2. Setha ukuthi unamasekhondi amangaki okusabela ngaphambi kokuba isikrini sikhiye (isb. amasekhondi angama-30).
+3. Khetha ukuthi inkinobho ivela kuphi esikrinini.
+4. Qala i-SleepGuard bese uqhubeka nokubukela.
+
+IZICI
+
+* Izindlela ezimbili: Video (inkinobho yokuhlola ukuphaphama ngaphezu kwanoma yiluphi uhlelo) ne-Audio (ithayima yokulala yomculo, ama-audiobook namaphodikhasti, isebenza ngisho nesikrini sicishiwe)
+* Isikhathi esilungiselelekayo nesikhathi sokusabela
+* Izindawo eziyisishiyagalombili zenkinobho ongakhetha kuzo
+* Ukuqondisa isikhathi okuthembekile ngisho nasemuva (kusebenzisa i-alamu yesistimu)
+* Kumahhala ngokuphelele, azikho izikhangiso, akukho ukulandelela, akukho ama-akhawunti
+
+UBUMFIHLO
+
+I-SleepGuard AYINAYO nhlobo imvume ye-inthanethi. Ayikwazi ukuthumela noma ukwamukela noma yimaphi idatha. Yenza izinto ezimbili kuphela: ibonise inkinobho futhi ikhiye isikrini. Ayiqoqi lutho.
+
+IZIMVUME ZICHAZIWE
+
+* Bonisa ngaphezu kwezinye izinhlelo: ukubonisa indingiliza ebomvu ngaphezu kwevidiyo yakho.
+* Umlawuli wedivayisi (ukukhiya isikrini kuphela): ukukhiya isikrini njengenkinobho yamandla.
+* Isevisi yangaphambili ne-alamu enembile: ukuze inkinobho yokuhlola ivele ngesikhathi.
+* Ziba ukwenziwa ngcono kwebhethri: ukuze inkinobho iqhubeke isebenza kahle lapho olunye uhlelo lusaphambili.
+* Izaziso (Android 13+): ukubonisa isaziso esiqhubekayo esithi "I-SleepGuard iyasebenza".
+
+UMTHOMBO OVULEKILE
+
+I-SleepGuard iyisofthiwe yamahhala ngaphansi kwe-GNU General Public License v3. Ikhodi yomthombo egcwele iyatholakala ukuze noma ubani akwazi ukubona kahle ukuthi uhlelo lwenzani: https://github.com/OlafDrechsler/SleepGuard
+
+USEKELO
+
+I-SleepGuard imahhala futhi izohlala imahhala. Uma ikusiza, ungasekela umthuthukisi wayo ngomnikelo wokuzithandela ngaphakathi kohlelo. Ngamabomu akukho mvuzo obuyiselwayo - kumane kungukubonga.
+
+UMQONDO / IGAMA
+
+Umqondo wohlelo uvela kusistimu yokuphepha esetshenziswa ezitimeleni. Ekhabetheni lomshayeli, kukhona inkinobho okumele umshayeli ayicindezele ngezikhathi ezithile, ngaphandle kwalokho isitimela sizoma ngokuzenzakalelayo. Ngokucindezela inkinobho, umshayeli uqinisekisa ukuthi uphapheme. Ngokwejwayelekile le nkinobho ibizwa ngokuthi "dead man's switch", futhi yingakho uhlelo lubizwa nangokuthi "SleepGuard - dead man's switch".

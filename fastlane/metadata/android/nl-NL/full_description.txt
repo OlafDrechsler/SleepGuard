@@ -47,4 +47,4 @@ SleepGuard is gratis en blijft gratis. Als de app je helpt, kun je de ontwikkela
 
 HET IDEE / DE NAAM
 
-Het idee voor de app is afkomstig van een veiligheidssysteem dat in treinen wordt gebruikt. In de bestuurderscabine bevindt zich een knop die de bestuurder met regelmatige tussenpozen moet indrukken, anders stopt de trein automatisch. Door op de knop te drukken, bevestigt de bestuurder dat hij of zij wakker is. In de volksmond wordt deze knop een ‘dead man’s switch’ genoemd, en daarom heet de app ook ‘SleepGuard - dodemansknop’. 
+Het idee voor de app is afkomstig van een veiligheidssysteem dat in treinen wordt gebruikt. In de bestuurderscabine bevindt zich een knop die de bestuurder met regelmatige tussenpozen moet indrukken, anders stopt de trein automatisch. Door op de knop te drukken, bevestigt de bestuurder dat hij of zij wakker is. In de volksmond wordt deze knop een ‘dodemansknop’ genoemd, en daarom heet de app ook ‘SleepGuard - dodemansknop’.

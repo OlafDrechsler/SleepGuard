@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Filipino -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">Agwat (minuto)</string>
+    <string name="title_timeout">Timeout (segundo)</string>
+    <string name="title_position">Posisyon ng button</string>
+    <string name="title_mode">Mode</string>
+    <string name="hint_interval_video">hanggang lumitaw ang button</string>
+    <string name="hint_interval_audio">hanggang huminto ang pag-play</string>
+    <string name="hint_timeout">para i-tap bago mag-lock ang screen</string>
+    <string name="mode_video_desc">May lalabas na button na tina-tap mo para kumpirmahin na gising ka. Kung hindi, maglo-lock ang screen.</string>
+    <string name="mode_audio_desc">Titigil lang ang pag-play pagkatapos ng agwat, kahit naka-off ang screen (musika, audiobook, podcast).</string>
+    <string name="onb_mode_title">Pumili ng mode</string>
+    <string name="title_language">Wika</string>
+    <string name="lang_system">Default ng system</string>
+    <string name="btn_start">Simulan</string>
+    <string name="btn_stop">Ihinto</string>
+    <string name="btn_support">Suportahan ang pag-develop</string>
+    <string name="support_no_browser">Walang nakitang browser para buksan ang link.</string>
+    <string name="status_running">Aktibo ang SleepGuard</string>
+    <string name="status_stopped">Naka-stop ang SleepGuard</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">Kanang gilid, gitna</string>
+    <string name="pos_left_center">Kaliwang gilid, gitna</string>
+    <string name="pos_top_center">Itaas na gilid, gitna</string>
+    <string name="pos_bottom_center">Ibabang gilid, gitna</string>
+    <string name="pos_top_right">Kanang sulok sa itaas</string>
+    <string name="pos_top_left">Kaliwang sulok sa itaas</string>
+    <string name="pos_bottom_right">Kanang sulok sa ibaba</string>
+    <string name="pos_bottom_left">Kaliwang sulok sa ibaba</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">Kailangan ng overlay permission. Pakibigay ito sa Settings.</string>
+    <string name="permission_admin_needed">Kailangan ng Device Admin permission para i-lock ang screen.</string>
+    <string name="permission_battery_needed">Paki-disable ang battery optimization para sa SleepGuard para maaasahang lumitaw ang button sa background.</string>
+    <string name="admin_description">Kailangan ng SleepGuard ang permission na ito para lang i-lock ang screen (tulad ng pagpindot sa power button) kapag nakatulog ka.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">SleepGuard Service</string>
+    <string name="notification_title">Aktibo ang SleepGuard</string>
+    <string name="notification_text">Sinusuri kada %d minuto</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">Piliin ang iyong wika</string>
+    <string name="onb_welcome_title">Maligayang pagdating sa SleepGuard</string>
+    <string name="onb_welcome_body">Nila-lock ng SleepGuard ang iyong telepono kapag nakatulog ka habang nanonood ng video — para hindi maubos ang baterya pagsapit ng umaga at hindi mo mawala ang tinitigilan mo sa pelikula.\n\nPatuloy kang ipapakitaan ng SleepGuard ng button na dapat mong i-tap. Kung hindi mo ito ita-tap, mala-lock ang telepono. Itinatakda mo ang agwat sa pagitan ng mga button sa minuto — at kung gaano katagal kang may oras para mag-tap, sa segundo.</string>
+    <string name="onb_notif_title">Ipakita ang notification</string>
+    <string name="onb_notif_body">Payagan ang mga notification para palaging makita mong aktibo ang SleepGuard habang tumatakbo ito sa background.</string>
+    <string name="onb_overlay_title">Ipakita sa ibabaw ng ibang apps</string>
+    <string name="onb_overlay_body">Nagpapakita ang SleepGuard ng maliit na button sa ibabaw ng iyong video. Para diyan, kailangan nito ng permission na ipakita sa ibabaw ng ibang apps.</string>
+    <string name="onb_overlay_list_hint">Kung ita-tap mo ang “%1$s” at may lumabas na listahan ng apps, mag-scroll papunta sa SleepGuard at ibigay ang permission doon.</string>
+    <string name="onb_admin_title">I-lock ang screen</string>
+    <string name="onb_admin_body">Para patayin ang screen kapag nakatulog ka — tulad ng power button — kailangan ng SleepGuard ng device administrator permission. Ginagamit lang ito para i-lock ang screen.</string>
+    <string name="onb_battery_title">Tumakbo nang maaasahan</string>
+    <string name="onb_battery_body">Para lumitaw pa rin sa tamang oras ang check button habang may ibang app sa foreground, pakipayagan ang SleepGuard na huwag pansinin ang battery optimization.</string>
+    <string name="onb_done_title">Handa na!</string>
+    <string name="onb_done_body">Handa ka na. Itakda ang iyong agwat, i-tap ang Simulan, at magpatuloy sa panonood.</string>
+    <string name="onb_grant">Ibigay</string>
+    <string name="onb_granted">Naibigay na</string>
+    <string name="onb_next">Susunod</string>
+    <string name="onb_back">Bumalik</string>
+    <string name="onb_finish">Magsimula</string>
+</resources>

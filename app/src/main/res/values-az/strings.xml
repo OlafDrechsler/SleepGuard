@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Azerbaijani -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">İnterval (dəqiqə)</string>
+    <string name="title_timeout">Vaxt bitməsi (saniyə)</string>
+    <string name="title_position">Düymə mövqeyi</string>
+    <string name="title_mode">Rejim</string>
+    <string name="hint_interval_video">düymə görünənə qədər</string>
+    <string name="hint_interval_audio">səsləndirmə dayanana qədər</string>
+    <string name="hint_timeout">ekran kilidlənməzdən əvvəl toxunmaq üçün</string>
+    <string name="mode_video_desc">Oyaq olduğunuzu təsdiqləmək üçün toxunduğunuz bir düymə görünür. Toxunmasanız, ekran kilidlənir.</string>
+    <string name="mode_audio_desc">Səsləndirmə interval bitdikdən sonra, ekran sönülü olsa belə, sadəcə dayanır (musiqi, audiokitablar, podkastlar).</string>
+    <string name="onb_mode_title">Rejim seçin</string>
+    <string name="title_language">Dil</string>
+    <string name="lang_system">Sistem defoltu</string>
+    <string name="btn_start">Başlat</string>
+    <string name="btn_stop">Dayandır</string>
+    <string name="btn_support">İnkişafı dəstəklə</string>
+    <string name="support_no_browser">Linki açmaq üçün brauzer tapılmadı.</string>
+    <string name="status_running">SleepGuard aktivdir</string>
+    <string name="status_stopped">SleepGuard dayandırılıb</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">Sağ kənar, mərkəz</string>
+    <string name="pos_left_center">Sol kənar, mərkəz</string>
+    <string name="pos_top_center">Yuxarı kənar, mərkəz</string>
+    <string name="pos_bottom_center">Aşağı kənar, mərkəz</string>
+    <string name="pos_top_right">Yuxarı sağ künc</string>
+    <string name="pos_top_left">Yuxarı sol künc</string>
+    <string name="pos_bottom_right">Aşağı sağ künc</string>
+    <string name="pos_bottom_left">Aşağı sol künc</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">Overlay icazəsi tələb olunur. Zəhmət olmasa Ayarlarda verin.</string>
+    <string name="permission_admin_needed">Ekranı kilidləmək üçün Cihaz Administratoru icazəsi tələb olunur.</string>
+    <string name="permission_battery_needed">Düymənin arxa planda etibarlı görünməsi üçün SleepGuard-ın batareya optimallaşdırmasını söndürün.</string>
+    <string name="admin_description">SleepGuard bu icazəyə yalnız yuxuya getdiyiniz zaman ekranı kilidləmək üçün (güc düyməsini basmaq kimi) ehtiyac duyur.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">SleepGuard Xidməti</string>
+    <string name="notification_title">SleepGuard aktivdir</string>
+    <string name="notification_text">Hər %d dəqiqədə yoxlanılır</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">Dilinizi seçin</string>
+    <string name="onb_welcome_title">SleepGuard-a xoş gəlmisiniz</string>
+    <string name="onb_welcome_body">SleepGuard video izləyərkən yuxuya getdiyiniz zaman telefonunuzu kilidləyir — beləcə səhərə qədər batareya boşalmır və filmdə yerinizi heç vaxt itirmirsiniz.\n\nSleepGuard sizə toxunmalı olduğunuz bir düymə göstərməyə davam edəcək. Ona toxunmasanız, telefon kilidlənir. Düymələr arasındakı intervalı dəqiqə ilə — və toxunmaq üçün nə qədər vaxtınız olduğunu saniyə ilə təyin edirsiniz.</string>
+    <string name="onb_notif_title">Bildiriş göstər</string>
+    <string name="onb_notif_body">Arxa planda işləyərkən SleepGuard-ın aktiv olduğunu həmişə görə bilmək üçün bildirişlərə icazə verin.</string>
+    <string name="onb_overlay_title">Digər tətbiqlərin üzərində göstər</string>
+    <string name="onb_overlay_body">SleepGuard videonuzun üzərində kiçik bir düymə göstərir. Bunun üçün digər tətbiqlərin üzərində göstərmək icazəsinə ehtiyacı var.</string>
+    <string name="onb_overlay_list_hint">Əgər “%1$s” düyməsinə toxunsanız və tətbiqlərin siyahısı görünsə, SleepGuard-a sürüşdürün və icazəni orada verin.</string>
+    <string name="onb_admin_title">Ekranı kilidlə</string>
+    <string name="onb_admin_body">Yuxuya getdiyiniz zaman ekranı söndürmək üçün — tıpkı güc düyməsi kimi — SleepGuard cihaz administratoru icazəsinə ehtiyac duyur. Yalnız ekranı kilidləmək üçün istifadə olunur.</string>
+    <string name="onb_battery_title">Etibarlı işlə</string>
+    <string name="onb_battery_body">Başqa bir tətbiq ön planda olarkən yoxlama düyməsinin vaxtında görünməsi üçün, zəhmət olmasa SleepGuard-a batareya optimallaşdırmasını nəzərə almamağa icazə verin.</string>
+    <string name="onb_done_title">Hər şey hazırdır!</string>
+    <string name="onb_done_body">Hazırsınız. İntervalınızı təyin edin, Başlat düyməsinə toxunun və izləməyə davam edin.</string>
+    <string name="onb_grant">İcazə ver</string>
+    <string name="onb_granted">Verildi</string>
+    <string name="onb_next">Növbəti</string>
+    <string name="onb_back">Geri</string>
+    <string name="onb_finish">Başlayaq</string>
+</resources>

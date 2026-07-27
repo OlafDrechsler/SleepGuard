@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Georgian -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">ინტერვალი (წუთი)</string>
+    <string name="title_timeout">დროის ლიმიტი (წამი)</string>
+    <string name="title_position">ღილაკის მდებარეობა</string>
+    <string name="title_mode">რეჟიმი</string>
+    <string name="hint_interval_video">სანამ ღილაკი გამოჩნდება</string>
+    <string name="hint_interval_audio">სანამ დაკვრა შეჩერდება</string>
+    <string name="hint_timeout">ეკრანის ჩაკეტვამდე შესახებად</string>
+    <string name="mode_video_desc">გამოჩნდება ღილაკი, რომელსაც ეხებით იმის დასადასტურებლად, რომ ღვიძავთ. თუ არ შეეხებით, ეკრანი იბლოკება.</string>
+    <string name="mode_audio_desc">დაკვრა უბრალოდ ჩერდება ინტერვალის შემდეგ, ჩამქრალი ეკრანითაც კი (მუსიკა, აუდიოწიგნები, პოდკასტები).</string>
+    <string name="onb_mode_title">აირჩიეთ რეჟიმი</string>
+    <string name="title_language">ენა</string>
+    <string name="lang_system">სისტემის ნაგულისხმევი</string>
+    <string name="btn_start">დაწყება</string>
+    <string name="btn_stop">შეჩერება</string>
+    <string name="btn_support">მხარი დაუჭირეთ განვითარებას</string>
+    <string name="support_no_browser">ბრაუზერი ბმულის გასახსნელად ვერ მოიძებნა.</string>
+    <string name="status_running">SleepGuard აქტიურია</string>
+    <string name="status_stopped">SleepGuard შეჩერებულია</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">მარჯვენა კიდე, ცენტრი</string>
+    <string name="pos_left_center">მარცხენა კიდე, ცენტრი</string>
+    <string name="pos_top_center">ზედა კიდე, ცენტრი</string>
+    <string name="pos_bottom_center">ქვედა კიდე, ცენტრი</string>
+    <string name="pos_top_right">ზედა მარჯვენა კუთხე</string>
+    <string name="pos_top_left">ზედა მარცხენა კუთხე</string>
+    <string name="pos_bottom_right">ქვედა მარჯვენა კუთხე</string>
+    <string name="pos_bottom_left">ქვედა მარცხენა კუთხე</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">საჭიროა გადაფარვის ნებართვა. გთხოვთ, მიანიჭოთ ის პარამეტრებში.</string>
+    <string name="permission_admin_needed">ეკრანის ჩასაკეტად საჭიროა მოწყობილობის ადმინისტრატორის ნებართვა.</string>
+    <string name="permission_battery_needed">რომ ღილაკი საიმედოდ გამოჩნდეს ფონურ რეჟიმში, გთხოვთ, გამორთოთ ბატარეის ოპტიმიზაცია SleepGuard-ისთვის.</string>
+    <string name="admin_description">SleepGuard-ს ეს ნებართვა სჭირდება მხოლოდ ეკრანის ჩასაკეტად (ჩართვის ღილაკის დაჭერის მსგავსად), როცა ჩაიძინებთ.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">SleepGuard სერვისი</string>
+    <string name="notification_title">SleepGuard აქტიურია</string>
+    <string name="notification_text">ამოწმებს ყოველ %d წუთში</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">აირჩიეთ თქვენი ენა</string>
+    <string name="onb_welcome_title">მოგესალმებით SleepGuard-ში</string>
+    <string name="onb_welcome_body">SleepGuard კეტავს თქვენს ტელეფონს, როცა ვიდეოს ყურებისას ჩაიძინებთ — რომ დილისთვის ბატარეა არ დაჯდეს და ფილმში თქვენი ადგილი არასდროს დაკარგოთ.\n\nSleepGuard გააგრძელებს ღილაკის ჩვენებას, რომელსაც უნდა შეეხოთ. თუ არ შეეხებით, ტელეფონი ჩაიკეტება. ღილაკებს შორის ინტერვალს წუთებში აყენებთ — და რამდენი დრო გაქვთ შესახებად, წამებში.</string>
+    <string name="onb_notif_title">შეტყობინების ჩვენება</string>
+    <string name="onb_notif_body">დაუშვით შეტყობინებები, რომ ყოველთვის ხედავდეთ, რომ SleepGuard აქტიურია, სანამ ის ფონურ რეჟიმში მუშაობს.</string>
+    <string name="onb_overlay_title">სხვა აპებზე ზემოთ ჩვენება</string>
+    <string name="onb_overlay_body">SleepGuard აჩვენებს პატარა ღილაკს თქვენს ვიდეოზე ზემოთ. ამისთვის მას სჭირდება სხვა აპებზე ზემოთ ჩვენების ნებართვა.</string>
+    <string name="onb_overlay_list_hint">თუ შეეხებით «%1$s»-ს და გამოჩნდება აპების სია, გადაახვიეთ SleepGuard-მდე და ნებართვა იქ მიანიჭეთ.</string>
+    <string name="onb_admin_title">ეკრანის ჩაკეტვა</string>
+    <string name="onb_admin_body">რომ ეკრანი გამოირთოს, როცა ჩაიძინებთ — ზუსტად ჩართვის ღილაკის მსგავსად — SleepGuard-ს სჭირდება მოწყობილობის ადმინისტრატორის ნებართვა. ის მხოლოდ ეკრანის ჩასაკეტად გამოიყენება.</string>
+    <string name="onb_battery_title">საიმედოდ მუშაობა</string>
+    <string name="onb_battery_body">რომ შემოწმების ღილაკი მაინც დროულად გამოჩნდეს, სანამ სხვა აპი წინა პლანზეა, გთხოვთ, დართოთ ნება SleepGuard-ს, უგულებელყოს ბატარეის ოპტიმიზაცია.</string>
+    <string name="onb_done_title">ყველაფერი მზადაა!</string>
+    <string name="onb_done_body">მზად ხართ. დააყენეთ თქვენი ინტერვალი, შეეხეთ დაწყებას და განაგრძეთ ყურება.</string>
+    <string name="onb_grant">მინიჭება</string>
+    <string name="onb_granted">მინიჭებულია</string>
+    <string name="onb_next">შემდეგი</string>
+    <string name="onb_back">უკან</string>
+    <string name="onb_finish">დავიწყოთ</string>
+</resources>

@@ -47,4 +47,4 @@ SleepGuard er gratis og vil forblive gratis. Hvis den hjælper dig, kan du støt
 
 IDÉEN / NAVNET
 
-Idéen til appen stammer fra et sikkerhedssystem, der bruges i tog. I førerhuset er der en knap, som lokomotivføreren skal trykke på med jævne mellemrum, ellers stopper toget automatisk. Ved at trykke på knappen bekræfter lokomotivføreren, at han eller hun er vågen. I daglig tale kaldes denne knap en »dead man’s switch«, og derfor hedder appen også »SleepGuard - dødemandsknap«. 
+Idéen til appen stammer fra et sikkerhedssystem, der bruges i tog. I førerhuset er der en knap, som lokomotivføreren skal trykke på med jævne mellemrum, ellers stopper toget automatisk. Ved at trykke på knappen bekræfter lokomotivføreren, at han eller hun er vågen. I daglig tale kaldes denne knap en »dødemandsknap«, og derfor hedder appen også »SleepGuard - dødemandsknap«.

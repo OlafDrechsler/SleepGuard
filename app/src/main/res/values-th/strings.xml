@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Thai -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">ช่วงเวลา (นาที)</string>
+    <string name="title_timeout">หมดเวลา (วินาที)</string>
+    <string name="title_position">ตำแหน่งปุ่ม</string>
+    <string name="title_mode">โหมด</string>
+    <string name="hint_interval_video">จนกว่าปุ่มจะปรากฏ</string>
+    <string name="hint_interval_audio">จนกว่าการเล่นจะหยุด</string>
+    <string name="hint_timeout">เพื่อแตะก่อนหน้าจอจะล็อก</string>
+    <string name="mode_video_desc">จะมีปุ่มปรากฏขึ้นให้คุณแตะเพื่อยืนยันว่าคุณยังตื่นอยู่ หากไม่แตะ หน้าจอจะล็อก</string>
+    <string name="mode_audio_desc">การเล่นจะหยุดหลังจากช่วงเวลาที่กำหนด แม้ปิดหน้าจอ (เพลง หนังสือเสียง พอดแคสต์)</string>
+    <string name="onb_mode_title">เลือกโหมด</string>
+    <string name="title_language">ภาษา</string>
+    <string name="lang_system">ค่าเริ่มต้นของระบบ</string>
+    <string name="btn_start">เริ่ม</string>
+    <string name="btn_stop">หยุด</string>
+    <string name="btn_support">สนับสนุนการพัฒนา</string>
+    <string name="support_no_browser">ไม่พบเบราว์เซอร์ที่จะเปิดลิงก์</string>
+    <string name="status_running">SleepGuard กำลังทำงาน</string>
+    <string name="status_stopped">SleepGuard หยุดแล้ว</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">ขอบขวา ตรงกลาง</string>
+    <string name="pos_left_center">ขอบซ้าย ตรงกลาง</string>
+    <string name="pos_top_center">ขอบบน ตรงกลาง</string>
+    <string name="pos_bottom_center">ขอบล่าง ตรงกลาง</string>
+    <string name="pos_top_right">มุมขวาบน</string>
+    <string name="pos_top_left">มุมซ้ายบน</string>
+    <string name="pos_bottom_right">มุมขวาล่าง</string>
+    <string name="pos_bottom_left">มุมซ้ายล่าง</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">ต้องมีสิทธิ์การซ้อนทับ โปรดให้สิทธิ์ในการตั้งค่า</string>
+    <string name="permission_admin_needed">ต้องมีสิทธิ์ผู้ดูแลอุปกรณ์เพื่อล็อกหน้าจอ</string>
+    <string name="permission_battery_needed">โปรดปิดการเพิ่มประสิทธิภาพแบตเตอรี่สำหรับ SleepGuard เพื่อให้ปุ่มปรากฏอย่างเชื่อถือได้ในเบื้องหลัง</string>
+    <string name="admin_description">SleepGuard ต้องการสิทธิ์นี้เพื่อล็อกหน้าจอเท่านั้น (เหมือนการกดปุ่มเปิด/ปิด) เมื่อคุณเผลอหลับ</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">บริการ SleepGuard</string>
+    <string name="notification_title">SleepGuard กำลังทำงาน</string>
+    <string name="notification_text">ตรวจสอบทุก %d นาที</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">เลือกภาษาของคุณ</string>
+    <string name="onb_welcome_title">ยินดีต้อนรับสู่ SleepGuard</string>
+    <string name="onb_welcome_body">SleepGuard จะล็อกโทรศัพท์ของคุณเมื่อคุณเผลอหลับขณะดูวิดีโอ — เพื่อไม่ให้แบตเตอรี่หมดในตอนเช้าและคุณจะไม่พลาดตำแหน่งที่ดูค้างไว้ในหนัง\n\nSleepGuard จะแสดงปุ่มที่คุณต้องแตะให้คุณอยู่เรื่อย ๆ หากคุณไม่แตะ โทรศัพท์จะถูกล็อก คุณตั้งช่วงเวลาระหว่างปุ่มเป็นนาที — และมีเวลาแตะนานเท่าใด เป็นวินาที</string>
+    <string name="onb_notif_title">แสดงการแจ้งเตือน</string>
+    <string name="onb_notif_body">อนุญาตการแจ้งเตือนเพื่อให้คุณเห็นเสมอว่า SleepGuard ทำงานอยู่ขณะที่ทำงานในเบื้องหลัง</string>
+    <string name="onb_overlay_title">แสดงทับแอปอื่น</string>
+    <string name="onb_overlay_body">SleepGuard แสดงปุ่มเล็ก ๆ ทับวิดีโอของคุณ ด้วยเหตุนี้จึงต้องการสิทธิ์ในการแสดงทับแอปอื่น</string>
+    <string name="onb_overlay_list_hint">หากคุณแตะ “%1$s” แล้วมีรายการแอปปรากฏขึ้น ให้เลื่อนไปที่ SleepGuard แล้วให้สิทธิ์ที่นั่น</string>
+    <string name="onb_admin_title">ล็อกหน้าจอ</string>
+    <string name="onb_admin_body">เพื่อปิดหน้าจอเมื่อคุณเผลอหลับ — เหมือนปุ่มเปิด/ปิด — SleepGuard ต้องการสิทธิ์ผู้ดูแลอุปกรณ์ ใช้สำหรับล็อกหน้าจอเท่านั้น</string>
+    <string name="onb_battery_title">ทำงานอย่างเชื่อถือได้</string>
+    <string name="onb_battery_body">เพื่อให้ปุ่มตรวจสอบยังปรากฏตรงเวลาขณะที่แอปอื่นอยู่เบื้องหน้า โปรดอนุญาตให้ SleepGuard ไม่สนใจการเพิ่มประสิทธิภาพแบตเตอรี่</string>
+    <string name="onb_done_title">พร้อมแล้ว!</string>
+    <string name="onb_done_body">คุณพร้อมแล้ว ตั้งช่วงเวลาของคุณ แตะเริ่ม แล้วดูต่อได้เลย</string>
+    <string name="onb_grant">ให้สิทธิ์</string>
+    <string name="onb_granted">ให้สิทธิ์แล้ว</string>
+    <string name="onb_next">ถัดไป</string>
+    <string name="onb_back">ย้อนกลับ</string>
+    <string name="onb_finish">เริ่มกันเลย</string>
+</resources>

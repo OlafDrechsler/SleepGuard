@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Mongolian -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">Интервал (минут)</string>
+    <string name="title_timeout">Хугацаа дуусах (секунд)</string>
+    <string name="title_position">Товчны байрлал</string>
+    <string name="title_mode">Горим</string>
+    <string name="hint_interval_video">товч гарч ирэх хүртэл</string>
+    <string name="hint_interval_audio">тоглуулалт зогсох хүртэл</string>
+    <string name="hint_timeout">дэлгэц түгжигдэхээс өмнө товших</string>
+    <string name="mode_video_desc">Та сэрүүн байгаагаа баталгаажуулахын тулд товших товч гарч ирнэ. Хэрэв товшихгүй бол дэлгэц түгжигдэнэ.</string>
+    <string name="mode_audio_desc">Тоглуулалт интервалын дараа зүгээр л зогсоно, дэлгэц унтарсан ч (хөгжим, аудио ном, подкаст).</string>
+    <string name="onb_mode_title">Горим сонгоно уу</string>
+    <string name="title_language">Хэл</string>
+    <string name="lang_system">Системийн өгөгдмөл</string>
+    <string name="btn_start">Эхлүүлэх</string>
+    <string name="btn_stop">Зогсоох</string>
+    <string name="btn_support">Хөгжүүлэлтийг дэмжих</string>
+    <string name="support_no_browser">Холбоосыг нээх хөтөч олдсонгүй.</string>
+    <string name="status_running">SleepGuard идэвхтэй</string>
+    <string name="status_stopped">SleepGuard зогссон</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">Баруун ирмэг, төв</string>
+    <string name="pos_left_center">Зүүн ирмэг, төв</string>
+    <string name="pos_top_center">Дээд ирмэг, төв</string>
+    <string name="pos_bottom_center">Доод ирмэг, төв</string>
+    <string name="pos_top_right">Баруун дээд булан</string>
+    <string name="pos_top_left">Зүүн дээд булан</string>
+    <string name="pos_bottom_right">Баруун доод булан</string>
+    <string name="pos_bottom_left">Зүүн доод булан</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">Давхарлах зөвшөөрөл шаардлагатай. Тохиргоо хэсэгт олгоно уу.</string>
+    <string name="permission_admin_needed">Дэлгэцийг түгжихийн тулд Төхөөрөмжийн админ зөвшөөрөл шаардлагатай.</string>
+    <string name="permission_battery_needed">Товч дэвсгэрт найдвартай гарч ирэхийн тулд SleepGuard-ын батарейн оновчлолыг унтраана уу.</string>
+    <string name="admin_description">SleepGuard энэ зөвшөөрлийг зөвхөн та унтах үед дэлгэцийг түгжихэд (тэжээлийн товчийг дарахтай адил) ашиглана.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">SleepGuard үйлчилгээ</string>
+    <string name="notification_title">SleepGuard идэвхтэй</string>
+    <string name="notification_text">%d минут тутам шалгаж байна</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">Хэлээ сонгоно уу</string>
+    <string name="onb_welcome_title">SleepGuard-д тавтай морил</string>
+    <string name="onb_welcome_body">SleepGuard видео үзэж байгаад унтчихвал таны утсыг түгжинэ — ингэснээр өглөө болтол батарей дуусахгүй бөгөөд та кинон дахь байрлалаа хэзээ ч алдахгүй.\n\nSleepGuard танд товших ёстой товчийг үргэлж харуулсаар байх болно. Хэрэв та товшихгүй бол утас түгжигдэнэ. Товчнуудын хоорондох интервалыг минутаар — товших хэдэн хугацаатайг секундээр тохируулна.</string>
+    <string name="onb_notif_title">Мэдэгдэл харуулах</string>
+    <string name="onb_notif_body">SleepGuard дэвсгэрт ажиллаж байх үед идэвхтэй байгааг үргэлж харахын тулд мэдэгдэлд зөвшөөрөл олгоно уу.</string>
+    <string name="onb_overlay_title">Бусад аппликейшн дээр харуулах</string>
+    <string name="onb_overlay_body">SleepGuard таны видеон дээр жижиг товч харуулна. Үүний тулд бусад аппликейшн дээр харуулах зөвшөөрөл шаардлагатай.</string>
+    <string name="onb_overlay_list_hint">Хэрэв та «%1$s»-г товшоод аппликейшнүүдийн жагсаалт гарч ирвэл SleepGuard руу гүйлгэж, тэнд зөвшөөрлийг олгоно уу.</string>
+    <string name="onb_admin_title">Дэлгэцийг түгжих</string>
+    <string name="onb_admin_body">Та унтах үед дэлгэцийг унтраахын тулд — яг тэжээлийн товч шиг — SleepGuard-д төхөөрөмжийн администраторын зөвшөөрөл шаардлагатай. Энэ нь зөвхөн дэлгэцийг түгжихэд ашиглагдана.</string>
+    <string name="onb_battery_title">Найдвартай ажиллах</string>
+    <string name="onb_battery_body">Өөр апп нүүрэн талд байх үед шалгах товч цагтаа гарч ирэхийн тулд SleepGuard-д батарейн оновчлолыг үл тоомсорлохыг зөвшөөрнө үү.</string>
+    <string name="onb_done_title">Бүх зүйл бэлэн!</string>
+    <string name="onb_done_body">Та бэлэн боллоо. Интервалаа тохируулж, Эхлүүлэх товчийг товшоод, үзсээр байгаарай.</string>
+    <string name="onb_grant">Олгох</string>
+    <string name="onb_granted">Олгосон</string>
+    <string name="onb_next">Дараах</string>
+    <string name="onb_back">Буцах</string>
+    <string name="onb_finish">Эхлэх</string>
+</resources>

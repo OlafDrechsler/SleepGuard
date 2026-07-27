@@ -1,1 +1,1 @@
-SleepGuard - hombre muerto
+SleepGuard - int hombre muerto

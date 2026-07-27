@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Zulu -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">Isikhawu (imizuzu)</string>
+    <string name="title_timeout">Isikhathi sokuphela (amasekhondi)</string>
+    <string name="title_position">Indawo yenkinobho</string>
+    <string name="title_mode">Imodi</string>
+    <string name="hint_interval_video">kuze kuvele inkinobho</string>
+    <string name="hint_interval_audio">kuze kume ukudlala</string>
+    <string name="hint_timeout">ukuze uthinte ngaphambi kokuba isikrini sikhiye</string>
+    <string name="mode_video_desc">Kuvela inkinobho oyithintayo ukuqinisekisa ukuthi uphapheme. Uma ungayithinti, isikrini siyakhiya.</string>
+    <string name="mode_audio_desc">Ukudlala kuyama nje ngemva kwesikhawu, ngisho nesikrini sicimile (umculo, ama-audiobook, ama-podcast).</string>
+    <string name="onb_mode_title">Khetha imodi</string>
+    <string name="title_language">Ulimi</string>
+    <string name="lang_system">Okuzenzakalelayo kwesistimu</string>
+    <string name="btn_start">Qala</string>
+    <string name="btn_stop">Misa</string>
+    <string name="btn_support">Sekela ukuthuthukiswa</string>
+    <string name="support_no_browser">Akutholakalanga isiphequluli sokuvula isixhumanisi.</string>
+    <string name="status_running">I-SleepGuard iyasebenza</string>
+    <string name="status_stopped">I-SleepGuard imisiwe</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">Onqenqemeni lwesokudla, maphakathi</string>
+    <string name="pos_left_center">Onqenqemeni lwesokunxele, maphakathi</string>
+    <string name="pos_top_center">Onqenqemeni oluphezulu, maphakathi</string>
+    <string name="pos_bottom_center">Onqenqemeni oluphansi, maphakathi</string>
+    <string name="pos_top_right">Ekhoneni eliphezulu ngakwesokudla</string>
+    <string name="pos_top_left">Ekhoneni eliphezulu ngakwesokunxele</string>
+    <string name="pos_bottom_right">Ekhoneni eliphansi ngakwesokudla</string>
+    <string name="pos_bottom_left">Ekhoneni eliphansi ngakwesokunxele</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">Kudingeka imvume ye-overlay. Sicela uyinike Kuzilungiselelo.</string>
+    <string name="permission_admin_needed">Kudingeka imvume ye-Device Admin ukukhiya isikrini.</string>
+    <string name="permission_battery_needed">Sicela ukhubaze ukwenziwa ngcono kwebhethri le-SleepGuard ukuze inkinobho ivele ngokwethembekile ngemuva.</string>
+    <string name="admin_description">I-SleepGuard idinga le mvume kuphela ukuze ikhiye isikrini (njengokucindezela inkinobho yamandla) uma ulala.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">Isevisi ye-SleepGuard</string>
+    <string name="notification_title">I-SleepGuard iyasebenza</string>
+    <string name="notification_text">Ihlola njalo ngemizuzu engu-%d</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">Khetha ulimi lwakho</string>
+    <string name="onb_welcome_title">Wamukelekile ku-SleepGuard</string>
+    <string name="onb_welcome_body">I-SleepGuard ikhiya ifoni yakho uma ulala ubukele amavidiyo — ukuze ibhethri lingapheli ngakusasa ekuseni futhi ungalahlekelwa indawo yakho efilimini.\n\nI-SleepGuard izoqhubeka ikukhombisa inkinobho okumele uyithinte. Uma ungayithinti, ifoni iyakhiya. Usetha isikhawu phakathi kwezinkinobho ngemizuzu — nokuthi unesikhathi esingakanani sokuthinta, ngamasekhondi.</string>
+    <string name="onb_notif_title">Khombisa isaziso</string>
+    <string name="onb_notif_body">Vumela izaziso ukuze uhlale ubona ukuthi i-SleepGuard iyasebenza ngenkathi isebenza ngemuva.</string>
+    <string name="onb_overlay_title">Khombisa phezu kwezinye izinhlelo</string>
+    <string name="onb_overlay_body">I-SleepGuard ikhombisa inkinobho encane phezu kwevidiyo yakho. Ngalokho, idinga imvume yokubonakala phezu kwezinye izinhlelo.</string>
+    <string name="onb_overlay_list_hint">Uma uthinta u-“%1$s” futhi kuvele uhlu lwezinhlelo, skrola uye ku-SleepGuard bese uyinika imvume lapho.</string>
+    <string name="onb_admin_title">Khiya isikrini</string>
+    <string name="onb_admin_body">Ukucisha isikrini uma ulala — njengenkinobho yamandla — i-SleepGuard idinga imvume yomlawuli wedivayisi. Isetshenziswa kuphela ukukhiya isikrini.</string>
+    <string name="onb_battery_title">Sebenza ngokwethembekile</string>
+    <string name="onb_battery_body">Ukuze inkinobho yokuhlola isavela ngesikhathi ngenkathi olunye uhlelo lusengaphambili, sicela uvumele i-SleepGuard ukuthi inganaki ukwenziwa ngcono kwebhethri.</string>
+    <string name="onb_done_title">Konke kulungile!</string>
+    <string name="onb_done_body">Usukulungele. Setha isikhawu sakho, thinta u-Qala, bese uqhubeka ubukele.</string>
+    <string name="onb_grant">Nika</string>
+    <string name="onb_granted">Kunikeziwe</string>
+    <string name="onb_next">Okulandelayo</string>
+    <string name="onb_back">Emuva</string>
+    <string name="onb_finish">Qalisa</string>
+</resources>

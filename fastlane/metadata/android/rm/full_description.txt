@@ -1,0 +1,50 @@
+T'endormas ti savens durant che ti guardas filmets u ascultas musica sin il telefon? SleepGuard procura che tes apparat na funcziunia betg tut la notg.
+
+En in intervall da tia tscherna cumpara in pitschen tschertgel cotschen sur quai che ti guardas. Tucca'l e la reproducziun cuntinuescha sco usità. Sche ti na tuccas betg entaifer paucas secundas – perquai che ti es endormì – bloccha SleepGuard il visur, precis sco cun smaccar il buttun d'alimentaziun. Tes filmet sa ferma e tes telefon è protegì per il rest da la notg.
+
+I dat er in modus audio per musica, cudeschs audio e podcasts: empè d'in buttun funcziunescha SleepGuard sco in simpel temporisatur da sien che ferma la reproducziun suenter l'intervall tschernì – era cun il visur stizzà.
+
+PERTGE CHE TI HAS DA BASEGN
+
+* YouTube ed autras applicaziuns cun reproducziun automatica: senza SleepGuard cumenza in filmet il proxim ed il proxim – enfin la damaun. En il pir cas è la battaria vida e tes svegliarin na po betg pli far svegliar cura che ti has da basegn. SleepGuard rumpa questa chadaina uschespert che ti na reageschas betg pli.
+
+* Netflix, Prime Video ed autras applicaziuns da streaming: ti t'endormas amez in episoda e cura che ti at svegliras na sas betg nua che ti es endormì. Ti perdas temp cun turnar enavos – mintgatant stos ti guardar puspè lungs reclams. SleepGuard bloccha il visur precis cura che ti na reageschas betg, uschia che tia applicaziun da streaming sa nua cuntinuar.
+
+CO CH'I FUNCZIUNESCHA
+
+1. Definescha quant savens ch'il buttun da controlla duai cumparair (p.ex. mintga 5 minutas).
+2. Definescha quantas secundas che ti has per reagir avant ch'il visur sa bloccha (p.ex. 30 secundas).
+3. Tscherna nua ch'il buttun cumpara sin il visur.
+4. Aviescha SleepGuard e guarda vinavant.
+
+FUNCZIUNS
+
+* Dus modus: Video (buttun da controlla da la vegliadetgna sur mintga applicaziun) ed Audio (temporisatur da sien per musica, cudeschs audio e podcasts, funcziunescha era cun il visur stizzà)
+* Intervall e temp da reacziun agiustabels
+* Otg posiziuns dal buttun per tscherner
+* Temp fidabel era en il fund davos (dovra il svegliarin dal sistem)
+* Dal tut gratuit, senza reclams, senza persecuziun, senza contos
+
+PROTECZIUN DA DATAS
+
+SleepGuard n'ha ENGINA permissiun d'internet. El na po ni trametter ni retschaiver datas. El fa exactamain duas chaussas: mussar in buttun e bloccar il visur. El na rimna nagut.
+
+PERMISSIUNS EXPLITGADAS
+
+* Mussar sur autras applicaziuns: per mussar il tschertgel cotschen sur tes filmet.
+* Administratur da l'apparat (mo bloccar il visur): per bloccar il visur sco cun il buttun d'alimentaziun.
+* Servetsch en il fund davant ed alarm exact: per ch'il buttun da controlla cumpara a temp.
+* Ignorar l'optimaziun da la battaria: per ch'il buttun funcziunia fidablamain era cura ch'ina autra applicaziun è en il fund davant.
+* Communicaziuns (Android 13+): per mussar la communicaziun permanenta «SleepGuard è activ».
+
+OPEN SOURCE
+
+SleepGuard è software liber sut la licenza GNU General Public License v3. L'entir code da funtauna è disponibel, uschia che mintgin po controllar exactamain tge che l'applicaziun fa: https://github.com/OlafDrechsler/SleepGuard
+
+SUSTEGN
+
+SleepGuard è gratuit e resta gratuit. Sch'el t'agida, pos ti sustegnair il svilup cun ina donaziun voluntara directamain en l'applicaziun. Sco contraprestaziun na dat i explicitamain nagut – igl è simplamain in engraziament.
+
+L'IDEA / IL NUM
+
+L'idea da l'applicaziun deriva d'in sistem da segirezza dals trens. En la cabina dal manischun è in buttun ch'il manischun sto smaccar en intervals regulars, uschiglio sa ferma il tren automaticamain. Cun smaccar il buttun conferma il manischun ch'el è sveglià. En il linguatg da mintgadi vegn quest buttun numnà «interruptur dal mort», e perquai vegn er l'applicaziun numnada «SleepGuard - interruptur mort».

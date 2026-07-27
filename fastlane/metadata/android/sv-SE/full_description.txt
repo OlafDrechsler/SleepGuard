@@ -47,4 +47,4 @@ SleepGuard är gratis och kommer att förbli gratis. Om appen hjälper dig kan d
 
 IDÉN / NAMNET
 
-Idén till appen kommer från ett säkerhetssystem som används på tåg. I förarhytten finns en knapp som föraren måste trycka på med jämna mellanrum, annars stannar tåget automatiskt. Genom att trycka på knappen bekräftar föraren att han eller hon är vaken. I vardagligt tal kallas denna knapp för en ”död mans knapp”, och därför kallas appen också ”SleepGuard - dödmansgrepp”. 
+Idén till appen kommer från ett säkerhetssystem som används på tåg. I förarhytten finns en knapp som föraren måste trycka på med jämna mellanrum, annars stannar tåget automatiskt. Genom att trycka på knappen bekräftar föraren att han eller hon är vaken. I vardagligt tal kallas denna knapp för en ”Dödmansknapp”, och därför kallas appen också ”SleepGuard - Dödmansknapp”.

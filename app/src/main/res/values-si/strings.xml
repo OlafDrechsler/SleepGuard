@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sinhala -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">පරතරය (මිනිත්තු)</string>
+    <string name="title_timeout">කාල නිමාව (තත්පර)</string>
+    <string name="title_position">බොත්තම් පිහිටීම</string>
+    <string name="title_mode">ප්‍රකාරය</string>
+    <string name="hint_interval_video">බොත්තම දිස්වන තෙක්</string>
+    <string name="hint_interval_audio">වාදනය නවතින තෙක්</string>
+    <string name="hint_timeout">තිරය අගුළු වැටීමට පෙර තට්ටු කිරීමට</string>
+    <string name="mode_video_desc">ඔබ අවදියෙන් සිටින බව තහවුරු කිරීමට තට්ටු කරන බොත්තමක් දිස්වේ. ඔබ තට්ටු නොකළහොත් තිරය අගුළු වැටේ.</string>
+    <string name="mode_audio_desc">පරතරයෙන් පසු වාදනය සරලවම නවතී, තිරය නිවා තිබුණත් (සංගීතය, ශ්‍රව්‍ය පොත්, පොඩ්කාස්ට්).</string>
+    <string name="onb_mode_title">ප්‍රකාරයක් තෝරන්න</string>
+    <string name="title_language">භාෂාව</string>
+    <string name="lang_system">පද්ධති පෙරනිමිය</string>
+    <string name="btn_start">ආරම්භ කරන්න</string>
+    <string name="btn_stop">නවත්වන්න</string>
+    <string name="btn_support">සංවර්ධනයට සහාය වන්න</string>
+    <string name="support_no_browser">සබැඳිය විවෘත කිරීමට බ්‍රවුසරයක් හමු නොවීය.</string>
+    <string name="status_running">SleepGuard සක්‍රියයි</string>
+    <string name="status_stopped">SleepGuard නවතා ඇත</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">දකුණු දාරය, මැද</string>
+    <string name="pos_left_center">වම් දාරය, මැද</string>
+    <string name="pos_top_center">ඉහළ දාරය, මැද</string>
+    <string name="pos_bottom_center">පහළ දාරය, මැද</string>
+    <string name="pos_top_right">ඉහළ දකුණු කොන</string>
+    <string name="pos_top_left">ඉහළ වම් කොන</string>
+    <string name="pos_bottom_right">පහළ දකුණු කොන</string>
+    <string name="pos_bottom_left">පහළ වම් කොන</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">උඩැතිරි අවසරය අවශ්‍යයි. කරුණාකර සැකසීම්වල දෙන්න.</string>
+    <string name="permission_admin_needed">තිරය අගුළු දැමීමට උපාංග පරිපාලක අවසරය අවශ්‍යයි.</string>
+    <string name="permission_battery_needed">බොත්තම පසුබිමින් විශ්වාසදායක ලෙස දිස්වීමට කරුණාකර SleepGuard සඳහා බැටරි ප්‍රශස්තකරණය අක්‍රිය කරන්න.</string>
+    <string name="admin_description">ඔබ නිදා ගිය විට තිරය අගුළු දැමීමට පමණක් (බල බොත්තම එබීම මෙන්) SleepGuard හට මෙම අවසරය අවශ්‍ය වේ.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">SleepGuard සේවාව</string>
+    <string name="notification_title">SleepGuard සක්‍රියයි</string>
+    <string name="notification_text">සෑම %d මිනිත්තුවකට වරක් පරීක්ෂා කරයි</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">ඔබේ භාෂාව තෝරන්න</string>
+    <string name="onb_welcome_title">SleepGuard වෙත සාදරයෙන් පිළිගනිමු</string>
+    <string name="onb_welcome_body">වීඩියෝ නරඹමින් සිටියදී ඔබ නිදා ගියහොත් SleepGuard ඔබේ දුරකථනය අගුළු දමයි — එවිට උදෑසන වන විට බැටරිය හිස් නොවන අතර චිත්‍රපටයේ ඔබේ ස්ථානය කිසිදා නැති නොවේ.\n\nඔබ තට්ටු කළ යුතු බොත්තමක් SleepGuard දිගටම පෙන්වයි. ඔබ තට්ටු නොකළහොත් දුරකථනය අගුළු වැටේ. බොත්තම් අතර පරතරය මිනිත්තුවලින් — සහ තට්ටු කිරීමට ඔබට කොපමණ කාලයක් තිබේද යන්න තත්පරවලින් ඔබ සකසයි.</string>
+    <string name="onb_notif_title">දැනුම්දීම පෙන්වන්න</string>
+    <string name="onb_notif_body">SleepGuard පසුබිමින් ක්‍රියාත්මක වන විට එය සක්‍රිය බව ඔබට සැමවිටම දැකගැනීමට දැනුම්දීම්වලට අවසර දෙන්න.</string>
+    <string name="onb_overlay_title">වෙනත් යෙදුම් උඩින් පෙන්වන්න</string>
+    <string name="onb_overlay_body">SleepGuard ඔබේ වීඩියෝව උඩින් කුඩා බොත්තමක් පෙන්වයි. ඒ සඳහා වෙනත් යෙදුම් උඩින් පෙන්වීමට අවසරය අවශ්‍යයි.</string>
+    <string name="onb_overlay_list_hint">ඔබ “%1$s” තට්ටු කර යෙදුම් ලැයිස්තුවක් දිස්වුවහොත්, SleepGuard වෙත අනුචලනය කර එහිදී අවසරය දෙන්න.</string>
+    <string name="onb_admin_title">තිරය අගුළු දමන්න</string>
+    <string name="onb_admin_body">ඔබ නිදා ගිය විට තිරය නිවා දැමීමට — හරියට බල බොත්තම මෙන් — SleepGuard හට උපාංග පරිපාලක අවසරය අවශ්‍යයි. එය තිරය අගුළු දැමීමට පමණක් භාවිතා වේ.</string>
+    <string name="onb_battery_title">විශ්වාසදායක ලෙස ක්‍රියා කරන්න</string>
+    <string name="onb_battery_body">වෙනත් යෙදුමක් ඉදිරිපිට තිබියදීත් පරීක්ෂණ බොත්තම නියමිත වේලාවට දිස්වීමට, කරුණාකර SleepGuard හට බැටරි ප්‍රශස්තකරණය නොසලකා හැරීමට අවසර දෙන්න.</string>
+    <string name="onb_done_title">සියල්ල සූදානම්!</string>
+    <string name="onb_done_body">ඔබ සූදානම්. ඔබේ පරතරය සකසා, ආරම්භ කරන්න තට්ටු කර, දිගටම නරඹන්න.</string>
+    <string name="onb_grant">දෙන්න</string>
+    <string name="onb_granted">දී ඇත</string>
+    <string name="onb_next">ඊළඟ</string>
+    <string name="onb_back">ආපසු</string>
+    <string name="onb_finish">අපි පටන් ගනිමු</string>
+</resources>

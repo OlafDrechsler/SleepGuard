@@ -47,4 +47,4 @@ SleepGuard er ókeypis og mun áfram vera ókeypis. Ef það hjálpar þér getu
 
 HUGMYNDIN / NAFNIÐ
 
-Hugmyndin að appinu kemur frá öryggiskerfi sem notað er í lestum. Í stýrisal ökumanns er hnappur sem hann þarf að ýta á reglulega, annars stoppar lestin sjálfkrafa. Með því að ýta á hnappinn staðfestir ökumaðurinn að hann eða hún sé vakandi. Almennt er þennan hnapp kallaður "dauðamannsbúnaður", og þess vegna heitir forritið einnig "SleepGuard – dauðamannsbúnaður".
+Hugmyndin að appinu kemur frá öryggiskerfi sem notað er í lestum. Í stýrisal ökumanns er hnappur sem hann þarf að ýta á reglulega, annars stoppar lestin sjálfkrafa. Með því að ýta á hnappinn staðfestir ökumaðurinn að hann eða hún sé vakandi. Almennt er þennan hnapp kallaður "dauðamannsrofa", og þess vegna heitir forritið einnig "SleepGuard – dauðamannsrofa".

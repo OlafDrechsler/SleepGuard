@@ -47,4 +47,4 @@ SleepGuard este gratuit și va rămâne gratuit. Dacă vă este de ajutor, pute�
 
 IDEA / NUMELE
 
-Ideea provine de la un sistem de siguranță pentru trenuri: în cabina mecanicului, trebuie apăsat un buton la intervale regulate, altfel trenul se oprește automat – confirmând astfel că mecanicul este treaz. În limbajul popular, acesta este un „comutator al omului mort”, de aceea aplicația se numește și „SleepGuard - om mort”.
+Ideea provine de la un sistem de siguranță pentru trenuri: în cabina mecanicului, trebuie apăsat un buton la intervale regulate, altfel trenul se oprește automat – confirmând astfel că mecanicul este treaz. În limbajul popular, acesta este un „comutator al omului mort”, de aceea aplicația se numește și „SleepGuard - com. al om mort”.

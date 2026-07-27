@@ -47,4 +47,4 @@ SleepGuard është falas dhe do të mbetet falas. Nëse ju ndihmon, mund të mb�
 
 IDEA / EMRI
 
-Ideja për aplikacionin vjen nga një sistem sigurie që përdoret në trenat. Në kabinën e makinistit, ka një buton që makinisti duhet ta shtypë në intervale të rregullta, përndryshe treni do të ndalet automatikisht. Duke shtypur butonin, drejtuesi konfirmon se është zgjuar. Në të folurën e përditshme, ky buton quhet "çelësi i të vdekurit", dhe kështu edhe aplikacioni quhet "SleepGuard – çelësi i të vdekurit".
+Ideja për aplikacionin vjen nga një sistem sigurie që përdoret në trenat. Në kabinën e makinistit, ka një buton që makinisti duhet ta shtypë në intervale të rregullta, përndryshe treni do të ndalet automatikisht. Duke shtypur butonin, drejtuesi konfirmon se është zgjuar. Në të folurën e përditshme, ky buton quhet "çelësi i të vdekurit", dhe kështu edhe aplikacioni quhet "SleepGuard – çelësi i vdekurit".

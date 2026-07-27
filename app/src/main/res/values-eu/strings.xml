@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Basque -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">Tartea (minutuak)</string>
+    <string name="title_timeout">Denbora-muga (segundoak)</string>
+    <string name="title_position">Botoiaren kokapena</string>
+    <string name="title_mode">Modua</string>
+    <string name="hint_interval_video">botoia agertu arte</string>
+    <string name="hint_interval_audio">erreprodukzioa gelditu arte</string>
+    <string name="hint_timeout">pantaila blokeatu aurretik sakatzeko</string>
+    <string name="mode_video_desc">Botoi bat agertzen da, esna zaudela berresteko sakatzen duzuna. Sakatzen ez baduzu, pantaila blokeatu egiten da.</string>
+    <string name="mode_audio_desc">Erreprodukzioa tartearen ondoren gelditu egiten da, baita pantaila itzalita ere (musika, audio-liburuak, podcastak).</string>
+    <string name="onb_mode_title">Aukeratu modu bat</string>
+    <string name="title_language">Hizkuntza</string>
+    <string name="lang_system">Sistemaren lehenetsia</string>
+    <string name="btn_start">Hasi</string>
+    <string name="btn_stop">Gelditu</string>
+    <string name="btn_support">Lagundu garapena</string>
+    <string name="support_no_browser">Ez da nabigatzailerik aurkitu esteka irekitzeko.</string>
+    <string name="status_running">SleepGuard aktibo dago</string>
+    <string name="status_stopped">SleepGuard geldituta dago</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">Eskuineko ertza, erdian</string>
+    <string name="pos_left_center">Ezkerreko ertza, erdian</string>
+    <string name="pos_top_center">Goiko ertza, erdian</string>
+    <string name="pos_bottom_center">Beheko ertza, erdian</string>
+    <string name="pos_top_right">Goiko eskuineko izkina</string>
+    <string name="pos_top_left">Goiko ezkerreko izkina</string>
+    <string name="pos_bottom_right">Beheko eskuineko izkina</string>
+    <string name="pos_bottom_left">Beheko ezkerreko izkina</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">Gainjartze-baimena behar da. Mesedez, eman ezazu Ezarpenetan.</string>
+    <string name="permission_admin_needed">Gailuaren administratzaile-baimena behar da pantaila blokeatzeko.</string>
+    <string name="permission_battery_needed">Mesedez, desgaitu SleepGuard-en bateria-optimizazioa, botoia atzeko planoan fidagarritasunez ager dadin.</string>
+    <string name="admin_description">SleepGuard-ek baimen hau soilik pantaila blokeatzeko behar du (pizteko botoia sakatzea bezala), lokartzen zarenean.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">SleepGuard zerbitzua</string>
+    <string name="notification_title">SleepGuard aktibo dago</string>
+    <string name="notification_text">%d minuturo egiaztatzen</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">Aukeratu zure hizkuntza</string>
+    <string name="onb_welcome_title">Ongi etorri SleepGuard-era</string>
+    <string name="onb_welcome_body">SleepGuard-ek zure telefonoa blokeatzen du bideoak ikusten lokartzen zarenean — horrela bateria ez da goizerako agortzen eta ez duzu inoiz filmeko zure lekua galtzen.\n\nSleepGuard-ek sakatu behar duzun botoi bat erakusten jarraituko du. Sakatzen ez baduzu, telefonoa blokeatu egiten da. Botoien arteko tartea minututan ezartzen duzu — eta sakatzeko zenbat denbora duzun, segundotan.</string>
+    <string name="onb_notif_title">Erakutsi jakinarazpena</string>
+    <string name="onb_notif_body">Baimendu jakinarazpenak, atzeko planoan exekutatzen den bitartean SleepGuard aktibo dagoela beti ikus dezazun.</string>
+    <string name="onb_overlay_title">Erakutsi beste aplikazioen gainean</string>
+    <string name="onb_overlay_body">SleepGuard-ek botoi txiki bat erakusten du zure bideoaren gainean. Horretarako, beste aplikazioen gainean erakusteko baimena behar du.</string>
+    <string name="onb_overlay_list_hint">“%1$s” sakatzen baduzu eta aplikazioen zerrenda bat agertzen bada, joan SleepGuard-era eta eman baimena hor.</string>
+    <string name="onb_admin_title">Blokeatu pantaila</string>
+    <string name="onb_admin_body">Lokartzen zarenean pantaila itzaltzeko — pizteko botoia bezala — SleepGuard-ek gailuaren administratzaile-baimena behar du. Pantaila blokeatzeko soilik erabiltzen da.</string>
+    <string name="onb_battery_title">Exekutatu fidagarritasunez</string>
+    <string name="onb_battery_body">Beste aplikazio bat aurreko planoan dagoenean egiaztatze-botoia garaiz ager dadin, mesedez baimendu SleepGuard-i bateria-optimizazioa ez kontuan hartzea.</string>
+    <string name="onb_done_title">Dena prest!</string>
+    <string name="onb_done_body">Prest zaude. Ezarri zure tartea, sakatu Hasi, eta jarraitu ikusten.</string>
+    <string name="onb_grant">Eman</string>
+    <string name="onb_granted">Emanda</string>
+    <string name="onb_next">Hurrengoa</string>
+    <string name="onb_back">Atzera</string>
+    <string name="onb_finish">Hasi</string>
+</resources>

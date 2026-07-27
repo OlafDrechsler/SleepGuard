@@ -47,4 +47,4 @@ SleepGuard je brezplačen in bo ostal brezplačen. Če vam pomaga, lahko razvija
 
 IDEJA / IME
 
-Ideja za aplikacijo izhaja iz varnostnega sistema, ki se uporablja na vlakih. V kabini strojevodje je gumb, ki ga mora strojevodja v rednih časovnih presledkih pritisniti, sicer se vlak samodejno ustavi. S pritiskom na gumb strojevodja potrdi, da je buden. V pogovornem jeziku se ta gumb imenuje »stikalo mrtvega človeka«, zato se aplikacija imenuje tudi »SleepGuard - budnik«. 
+Ideja za aplikacijo izhaja iz varnostnega sistema, ki se uporablja na vlakih. V kabini strojevodje je gumb, ki ga mora strojevodja v rednih časovnih presledkih pritisniti, sicer se vlak samodejno ustavi. S pritiskom na gumb strojevodja potrdi, da je buden. V pogovornem jeziku se ta gumb imenuje »stikalo mrtvega človeka« (dead man's switch), zato se aplikacija imenuje tudi »SleepGuard - dead man's switch«.

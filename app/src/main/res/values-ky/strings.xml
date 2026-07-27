@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Kyrgyz -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">Аралык (мүнөт)</string>
+    <string name="title_timeout">Күтүү убакыты (секунд)</string>
+    <string name="title_position">Баскычтын орду</string>
+    <string name="title_mode">Режим</string>
+    <string name="hint_interval_video">баскыч пайда болгонго чейин</string>
+    <string name="hint_interval_audio">ойнотуу токтогонго чейин</string>
+    <string name="hint_timeout">экран кулпуланганга чейин басуу үчүн</string>
+    <string name="mode_video_desc">Сергек экениңизди ырастоо үчүн басчу баскыч пайда болот. Баспасаңыз, экран кулпуланат.</string>
+    <string name="mode_audio_desc">Ойнотуу аралыктан кийин жөн эле токтойт, атүгүл экран өчүк болсо да (музыка, аудиокитептер, подкасттар).</string>
+    <string name="onb_mode_title">Режимди тандаңыз</string>
+    <string name="title_language">Тил</string>
+    <string name="lang_system">Системанын демейкиси</string>
+    <string name="btn_start">Баштоо</string>
+    <string name="btn_stop">Токтотуу</string>
+    <string name="btn_support">Иштеп чыгууну колдоо</string>
+    <string name="support_no_browser">Шилтемени ачуу үчүн браузер табылган жок.</string>
+    <string name="status_running">SleepGuard активдүү</string>
+    <string name="status_stopped">SleepGuard токтотулду</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">Оң чет, борбор</string>
+    <string name="pos_left_center">Сол чет, борбор</string>
+    <string name="pos_top_center">Жогорку чет, борбор</string>
+    <string name="pos_bottom_center">Төмөнкү чет, борбор</string>
+    <string name="pos_top_right">Жогорку оң бурч</string>
+    <string name="pos_top_left">Жогорку сол бурч</string>
+    <string name="pos_bottom_right">Төмөнкү оң бурч</string>
+    <string name="pos_bottom_left">Төмөнкү сол бурч</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">Каптоо уруксаты керек. Аны Жөндөөлөрдө бериңиз.</string>
+    <string name="permission_admin_needed">Экранды кулпулоо үчүн Түзмөк администратору уруксаты керек.</string>
+    <string name="permission_battery_needed">Баскыч фондо ишенимдүү пайда болушу үчүн SleepGuard үчүн батарея оптималдаштыруусун өчүрүңүз.</string>
+    <string name="admin_description">SleepGuard бул уруксатты сиз уктап калганда экранды кулпулоо үчүн гана (кубат баскычын басуу сыяктуу) талап кылат.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">SleepGuard кызматы</string>
+    <string name="notification_title">SleepGuard активдүү</string>
+    <string name="notification_text">Ар %d мүнөт сайын текшерилет</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">Тилиңизди тандаңыз</string>
+    <string name="onb_welcome_title">SleepGuard\'ка кош келиңиз</string>
+    <string name="onb_welcome_body">SleepGuard видео көрүп жатып уктап калганыңызда телефонуңузду кулпулайт — ошентип, таңга чейин батарея түгөнбөйт жана фильмдеги ордуңузду эч качан жоготпойсуз.\n\nSleepGuard сизге басууга тийиш болгон баскычты көрсөтө берет. Аны баспасаңыз, телефон кулпуланат. Баскычтардын ортосундагы аралыкты мүнөт менен — жана басууга канча убакыт бар экенин секунд менен коёсуз.</string>
+    <string name="onb_notif_title">Билдирмени көрсөтүү</string>
+    <string name="onb_notif_body">SleepGuard фондо иштеп жатканда анын активдүү экенин ар дайым көрүү үчүн билдирмелерге уруксат бериңиз.</string>
+    <string name="onb_overlay_title">Башка колдонмолордун үстүнөн көрсөтүү</string>
+    <string name="onb_overlay_body">SleepGuard видеоңуздун үстүнөн кичинекей баскыч көрсөтөт. Ал үчүн ага башка колдонмолордун үстүнөн көрсөтүү уруксаты керек.</string>
+    <string name="onb_overlay_list_hint">Эгер «%1$s» бассаңыз жана колдонмолордун тизмеси чыкса, SleepGuard\'ка сыдырып, уруксатты ошол жерде бериңиз.</string>
+    <string name="onb_admin_title">Экранды кулпулоо</string>
+    <string name="onb_admin_body">Уктап калганда экранды өчүрүү үчүн — дал кубат баскычы сыяктуу — SleepGuard\'ка түзмөк администратору уруксаты керек. Ал экранды кулпулоо үчүн гана колдонулат.</string>
+    <string name="onb_battery_title">Ишенимдүү иштөө</string>
+    <string name="onb_battery_body">Башка колдонмо алдыңкы планда турганда текшерүү баскычы дагы эле убагында пайда болушу үчүн, SleepGuard\'ка батарея оптималдаштыруусун этибарга албоого уруксат бериңиз.</string>
+    <string name="onb_done_title">Баары даяр!</string>
+    <string name="onb_done_body">Даярсыз. Аралыгыңызды коюп, Баштоо баскычын басып, көрүүнү улантыңыз.</string>
+    <string name="onb_grant">Берүү</string>
+    <string name="onb_granted">Берилди</string>
+    <string name="onb_next">Кийинки</string>
+    <string name="onb_back">Артка</string>
+    <string name="onb_finish">Баштоо</string>
+</resources>

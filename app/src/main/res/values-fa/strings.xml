@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Persian -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">بازه (دقیقه)</string>
+    <string name="title_timeout">مهلت (ثانیه)</string>
+    <string name="title_position">موقعیت دکمه</string>
+    <string name="title_mode">حالت</string>
+    <string name="hint_interval_video">تا زمانی که دکمه ظاهر شود</string>
+    <string name="hint_interval_audio">تا زمانی که پخش متوقف شود</string>
+    <string name="hint_timeout">برای ضربه زدن پیش از قفل شدن صفحه</string>
+    <string name="mode_video_desc">دکمه‌ای ظاهر می‌شود که برای تأیید بیدار بودنتان روی آن ضربه می‌زنید. اگر ضربه نزنید، صفحه قفل می‌شود.</string>
+    <string name="mode_audio_desc">پخش صرفاً پس از بازه متوقف می‌شود، حتی با صفحه خاموش (موسیقی، کتاب‌های صوتی، پادکست‌ها).</string>
+    <string name="onb_mode_title">یک حالت انتخاب کنید</string>
+    <string name="title_language">زبان</string>
+    <string name="lang_system">پیش‌فرض سیستم</string>
+    <string name="btn_start">شروع</string>
+    <string name="btn_stop">توقف</string>
+    <string name="btn_support">حمایت از توسعه</string>
+    <string name="support_no_browser">مرورگری برای باز کردن پیوند یافت نشد.</string>
+    <string name="status_running">SleepGuard فعال است</string>
+    <string name="status_stopped">SleepGuard متوقف شده است</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">لبه راست، وسط</string>
+    <string name="pos_left_center">لبه چپ، وسط</string>
+    <string name="pos_top_center">لبه بالا، وسط</string>
+    <string name="pos_bottom_center">لبه پایین، وسط</string>
+    <string name="pos_top_right">گوشه بالا راست</string>
+    <string name="pos_top_left">گوشه بالا چپ</string>
+    <string name="pos_bottom_right">گوشه پایین راست</string>
+    <string name="pos_bottom_left">گوشه پایین چپ</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">مجوز همپوشانی لازم است. لطفاً آن را در تنظیمات بدهید.</string>
+    <string name="permission_admin_needed">برای قفل کردن صفحه، مجوز مدیر دستگاه لازم است.</string>
+    <string name="permission_battery_needed">لطفاً بهینه‌سازی باتری را برای SleepGuard غیرفعال کنید تا دکمه به‌طور مطمئن در پس‌زمینه ظاهر شود.</string>
+    <string name="admin_description">SleepGuard این مجوز را فقط برای قفل کردن صفحه (مانند فشار دادن دکمه روشن/خاموش) هنگام خوابتان نیاز دارد.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">سرویس SleepGuard</string>
+    <string name="notification_title">SleepGuard فعال است</string>
+    <string name="notification_text">بررسی هر %d دقیقه</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">زبان خود را انتخاب کنید</string>
+    <string name="onb_welcome_title">به SleepGuard خوش آمدید</string>
+    <string name="onb_welcome_body">SleepGuard وقتی هنگام تماشای ویدیو خوابتان می‌برد گوشی‌تان را قفل می‌کند — تا باتری تا صبح خالی نشود و هرگز جای خود را در فیلم از دست ندهید.\n\nSleepGuard همچنان دکمه‌ای را به شما نشان می‌دهد که باید روی آن ضربه بزنید. اگر ضربه نزنید، گوشی قفل می‌شود. بازه بین دکمه‌ها را به دقیقه — و مدت زمانی که برای ضربه زدن دارید را به ثانیه تنظیم می‌کنید.</string>
+    <string name="onb_notif_title">نمایش اعلان</string>
+    <string name="onb_notif_body">اجازه اعلان‌ها را بدهید تا همیشه ببینید SleepGuard در حال اجرا در پس‌زمینه فعال است.</string>
+    <string name="onb_overlay_title">نمایش روی برنامه‌های دیگر</string>
+    <string name="onb_overlay_body">SleepGuard دکمه کوچکی روی ویدیوی شما نشان می‌دهد. برای این کار به مجوز نمایش روی برنامه‌های دیگر نیاز دارد.</string>
+    <string name="onb_overlay_list_hint">اگر روی «%1$s» ضربه بزنید و فهرستی از برنامه‌ها ظاهر شود، به SleepGuard بروید و مجوز را همان‌جا بدهید.</string>
+    <string name="onb_admin_title">قفل کردن صفحه</string>
+    <string name="onb_admin_body">برای خاموش کردن صفحه هنگام خوابتان — درست مانند دکمه روشن/خاموش — SleepGuard به مجوز مدیر دستگاه نیاز دارد. فقط برای قفل کردن صفحه استفاده می‌شود.</string>
+    <string name="onb_battery_title">اجرای مطمئن</string>
+    <string name="onb_battery_body">برای اینکه دکمه بررسی هنگام قرار داشتن برنامه دیگری در پیش‌زمینه همچنان به‌موقع ظاهر شود، لطفاً به SleepGuard اجازه دهید بهینه‌سازی باتری را نادیده بگیرد.</string>
+    <string name="onb_done_title">همه چیز آماده است!</string>
+    <string name="onb_done_body">آماده‌اید. بازه خود را تنظیم کنید، روی شروع ضربه بزنید و به تماشا ادامه دهید.</string>
+    <string name="onb_grant">اعطا</string>
+    <string name="onb_granted">اعطا شد</string>
+    <string name="onb_next">بعدی</string>
+    <string name="onb_back">بازگشت</string>
+    <string name="onb_finish">شروع کنید</string>
+</resources>

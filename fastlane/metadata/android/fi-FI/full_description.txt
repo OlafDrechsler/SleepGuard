@@ -47,4 +47,4 @@ SleepGuard on ilmainen ja pysyy ilmaisena. Jos sovellus on sinulle hyödyksi, vo
 
 IDEA / NIMI
 
-Sovelluksen idea on peräisin junissa käytetystä turvajärjestelmästä. Kuljettajan ohjaamossa on painike, jota kuljettajan on painettava säännöllisin väliajoin, muuten juna pysähtyy automaattisesti. Painiketta painamalla kuljettaja vahvistaa olevansa hereillä. Kansankielessä tätä painiketta kutsutaan ”kuolleen miehen kytkimeksi”, ja siksi sovellusta kutsutaan myös nimellä ”SleepGuard - kuolleenmies”. 
+Sovelluksen idea on peräisin junissa käytetystä turvajärjestelmästä. Kuljettajan ohjaamossa on painike, jota kuljettajan on painettava säännöllisin väliajoin, muuten juna pysähtyy automaattisesti. Painiketta painamalla kuljettaja vahvistaa olevansa hereillä. Kansankielessä tätä painiketta kutsutaan ”kuolleen miehen kytkin” (dead man's switch), ja siksi sovellusta kutsutaan myös nimellä ”SleepGuard - dead man's switch”.

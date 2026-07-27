@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Hebrew -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">מרווח (דקות)</string>
+    <string name="title_timeout">קצוב זמן (שניות)</string>
+    <string name="title_position">מיקום הכפתור</string>
+    <string name="title_mode">מצב</string>
+    <string name="hint_interval_video">עד שהכפתור מופיע</string>
+    <string name="hint_interval_audio">עד שההשמעה נעצרת</string>
+    <string name="hint_timeout">כדי להקיש לפני שהמסך ננעל</string>
+    <string name="mode_video_desc">מופיע כפתור שאתה מקיש עליו כדי לאשר שאתה ער. אם לא, המסך ננעל.</string>
+    <string name="mode_audio_desc">ההשמעה פשוט נעצרת אחרי המרווח, גם כשהמסך כבוי (מוזיקה, ספרי שמע, פודקאסטים).</string>
+    <string name="onb_mode_title">בחר מצב</string>
+    <string name="title_language">שפה</string>
+    <string name="lang_system">ברירת המחדל של המערכת</string>
+    <string name="btn_start">התחל</string>
+    <string name="btn_stop">עצור</string>
+    <string name="btn_support">תמוך בפיתוח</string>
+    <string name="support_no_browser">לא נמצא דפדפן לפתיחת הקישור.</string>
+    <string name="status_running">SleepGuard פעיל</string>
+    <string name="status_stopped">SleepGuard נעצר</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">קצה ימני, מרכז</string>
+    <string name="pos_left_center">קצה שמאלי, מרכז</string>
+    <string name="pos_top_center">קצה עליון, מרכז</string>
+    <string name="pos_bottom_center">קצה תחתון, מרכז</string>
+    <string name="pos_top_right">פינה ימנית עליונה</string>
+    <string name="pos_top_left">פינה שמאלית עליונה</string>
+    <string name="pos_bottom_right">פינה ימנית תחתונה</string>
+    <string name="pos_bottom_left">פינה שמאלית תחתונה</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">נדרשת הרשאת שכבת-על. אנא הענק אותה בהגדרות.</string>
+    <string name="permission_admin_needed">נדרשת הרשאת מנהל מכשיר כדי לנעול את המסך.</string>
+    <string name="permission_battery_needed">אנא השבת את מיטוב הסוללה עבור SleepGuard כדי שהכפתור יופיע באופן אמין ברקע.</string>
+    <string name="admin_description">SleepGuard זקוק להרשאה זו אך ורק כדי לנעול את המסך (כמו לחיצה על כפתור ההפעלה) כשאתה נרדם.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">שירות SleepGuard</string>
+    <string name="notification_title">SleepGuard פעיל</string>
+    <string name="notification_text">בודק כל %d דקות</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">בחר את השפה שלך</string>
+    <string name="onb_welcome_title">ברוך הבא ל-SleepGuard</string>
+    <string name="onb_welcome_body">SleepGuard נועל את הטלפון שלך כשאתה נרדם תוך כדי צפייה בסרטונים — כדי שהסוללה לא תתרוקן עד הבוקר ולעולם לא תאבד את מקומך בסרט.\n\nSleepGuard ימשיך להציג לך כפתור שעליך להקיש עליו. אם לא תקיש, הטלפון יינעל. אתה קובע את המרווח בין הכפתורים בדקות — וכמה זמן יש לך להקיש, בשניות.</string>
+    <string name="onb_notif_title">הצג התראה</string>
+    <string name="onb_notif_body">אפשר התראות כדי שתמיד תראה ש-SleepGuard פעיל בזמן שהוא פועל ברקע.</string>
+    <string name="onb_overlay_title">הצג מעל אפליקציות אחרות</string>
+    <string name="onb_overlay_body">SleepGuard מציג כפתור קטן מעל הסרטון שלך. לשם כך הוא זקוק להרשאה להצגה מעל אפליקציות אחרות.</string>
+    <string name="onb_overlay_list_hint">אם תקיש על \"%1$s\" ותופיע רשימת אפליקציות, גלול אל SleepGuard והענק את ההרשאה שם.</string>
+    <string name="onb_admin_title">נעל את המסך</string>
+    <string name="onb_admin_body">כדי לכבות את המסך כשאתה נרדם — בדיוק כמו כפתור ההפעלה — SleepGuard זקוק להרשאת מנהל מכשיר. היא משמשת אך ורק לנעילת המסך.</string>
+    <string name="onb_battery_title">פעל באופן אמין</string>
+    <string name="onb_battery_body">כדי שכפתור הבדיקה עדיין יופיע בזמן בעוד אפליקציה אחרת בחזית, אנא אפשר ל-SleepGuard להתעלם ממיטוב הסוללה.</string>
+    <string name="onb_done_title">הכול מוכן!</string>
+    <string name="onb_done_body">אתה מוכן. קבע את המרווח שלך, הקש על התחל, והמשך לצפות.</string>
+    <string name="onb_grant">הענק</string>
+    <string name="onb_granted">הוענק</string>
+    <string name="onb_next">הבא</string>
+    <string name="onb_back">חזור</string>
+    <string name="onb_finish">בוא נתחיל</string>
+</resources>

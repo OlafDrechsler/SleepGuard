@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Kazakh -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">Аралық (минут)</string>
+    <string name="title_timeout">Күту уақыты (секунд)</string>
+    <string name="title_position">Түйме орны</string>
+    <string name="title_mode">Режим</string>
+    <string name="hint_interval_video">түйме пайда болғанша</string>
+    <string name="hint_interval_audio">ойнату тоқтағанша</string>
+    <string name="hint_timeout">экран құлыпталмай тұрып түрту үшін</string>
+    <string name="mode_video_desc">Ояу екеніңізді растау үшін түртетін түйме пайда болады. Түртпесеңіз, экран құлыпталады.</string>
+    <string name="mode_audio_desc">Ойнату аралықтан кейін жай ғана тоқтайды, тіпті экран өшірулі болса да (музыка, аудиокітаптар, подкасттар).</string>
+    <string name="onb_mode_title">Режимді таңдаңыз</string>
+    <string name="title_language">Тіл</string>
+    <string name="lang_system">Жүйе әдепкісі</string>
+    <string name="btn_start">Бастау</string>
+    <string name="btn_stop">Тоқтату</string>
+    <string name="btn_support">Дамытуды қолдау</string>
+    <string name="support_no_browser">Сілтемені ашу үшін браузер табылмады.</string>
+    <string name="status_running">SleepGuard белсенді</string>
+    <string name="status_stopped">SleepGuard тоқтатылды</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">Оң жиек, орта</string>
+    <string name="pos_left_center">Сол жиек, орта</string>
+    <string name="pos_top_center">Жоғарғы жиек, орта</string>
+    <string name="pos_bottom_center">Төменгі жиек, орта</string>
+    <string name="pos_top_right">Жоғарғы оң бұрыш</string>
+    <string name="pos_top_left">Жоғарғы сол бұрыш</string>
+    <string name="pos_bottom_right">Төменгі оң бұрыш</string>
+    <string name="pos_bottom_left">Төменгі сол бұрыш</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">Қабаттасу рұқсаты қажет. Оны Параметрлерде беріңіз.</string>
+    <string name="permission_admin_needed">Экранды құлыптау үшін Құрылғы әкімшісі рұқсаты қажет.</string>
+    <string name="permission_battery_needed">Түйме фонда сенімді пайда болуы үшін SleepGuard үшін батарея оптимизациясын өшіріңіз.</string>
+    <string name="admin_description">SleepGuard бұл рұқсатты тек ұйықтап кеткенде экранды құлыптау үшін (қуат түймесін басу сияқты) қажет етеді.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">SleepGuard қызметі</string>
+    <string name="notification_title">SleepGuard белсенді</string>
+    <string name="notification_text">Әр %d минут сайын тексеріледі</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">Тіліңізді таңдаңыз</string>
+    <string name="onb_welcome_title">SleepGuard-қа қош келдіңіз</string>
+    <string name="onb_welcome_body">SleepGuard бейне көріп жүріп ұйықтап кеткенде телефоныңызды құлыптайды — осылайша таңға дейін батарея таусылмайды және фильмдегі орныңызды ешқашан жоғалтпайсыз.\n\nSleepGuard сізге түртуіңіз керек түймені көрсете береді. Оны түртпесеңіз, телефон құлыпталады. Түймелер арасындағы аралықты минутпен — және түртуге қанша уақытыңыз бар екенін секундпен белгілейсіз.</string>
+    <string name="onb_notif_title">Хабарландыруды көрсету</string>
+    <string name="onb_notif_body">SleepGuard фонда жұмыс істеп тұрғанда оның белсенді екенін әрдайым көру үшін хабарландыруларға рұқсат етіңіз.</string>
+    <string name="onb_overlay_title">Басқа қолданбалардың үстінен көрсету</string>
+    <string name="onb_overlay_body">SleepGuard бейнеңіздің үстінен кішкентай түйме көрсетеді. Ол үшін оған басқа қолданбалардың үстінен көрсету рұқсаты қажет.</string>
+    <string name="onb_overlay_list_hint">Егер «%1$s» түртсеңіз және қолданбалар тізімі шықса, SleepGuard-қа айналдырып, рұқсатты сол жерде беріңіз.</string>
+    <string name="onb_admin_title">Экранды құлыптау</string>
+    <string name="onb_admin_body">Ұйықтап кеткенде экранды өшіру үшін — дәл қуат түймесі сияқты — SleepGuard-қа құрылғы әкімшісі рұқсаты қажет. Ол тек экранды құлыптау үшін қолданылады.</string>
+    <string name="onb_battery_title">Сенімді жұмыс істеу</string>
+    <string name="onb_battery_body">Басқа қолданба алдыңғы жоспарда тұрғанда тексеру түймесі әлі де уақытында пайда болуы үшін, SleepGuard-қа батарея оптимизациясын елемеуге рұқсат етіңіз.</string>
+    <string name="onb_done_title">Бәрі дайын!</string>
+    <string name="onb_done_body">Дайынсыз. Аралығыңызды белгілеңіз, Бастау түймесін түртіп, көруді жалғастырыңыз.</string>
+    <string name="onb_grant">Беру</string>
+    <string name="onb_granted">Берілді</string>
+    <string name="onb_next">Келесі</string>
+    <string name="onb_back">Артқа</string>
+    <string name="onb_finish">Бастау</string>
+</resources>

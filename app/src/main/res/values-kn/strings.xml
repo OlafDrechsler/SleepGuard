@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Kannada -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">ಮಧ್ಯಂತರ (ನಿಮಿಷಗಳು)</string>
+    <string name="title_timeout">ಕಾಲಾವಧಿ (ಸೆಕೆಂಡುಗಳು)</string>
+    <string name="title_position">ಬಟನ್ ಸ್ಥಾನ</string>
+    <string name="title_mode">ಮೋಡ್</string>
+    <string name="hint_interval_video">ಬಟನ್ ಕಾಣಿಸುವವರೆಗೆ</string>
+    <string name="hint_interval_audio">ಪ್ಲೇಬ್ಯಾಕ್ ನಿಲ್ಲುವವರೆಗೆ</string>
+    <string name="hint_timeout">ಪರದೆ ಲಾಕ್ ಆಗುವ ಮೊದಲು ಟ್ಯಾಪ್ ಮಾಡಲು</string>
+    <string name="mode_video_desc">ನೀವು ಎಚ್ಚರವಾಗಿದ್ದೀರಿ ಎಂದು ದೃಢೀಕರಿಸಲು ನೀವು ಟ್ಯಾಪ್ ಮಾಡುವ ಬಟನ್ ಕಾಣಿಸುತ್ತದೆ. ಟ್ಯಾಪ್ ಮಾಡದಿದ್ದರೆ, ಪರದೆ ಲಾಕ್ ಆಗುತ್ತದೆ.</string>
+    <string name="mode_audio_desc">ಮಧ್ಯಂತರದ ನಂತರ ಪ್ಲೇಬ್ಯಾಕ್ ಸರಳವಾಗಿ ನಿಲ್ಲುತ್ತದೆ, ಪರದೆ ಆಫ್ ಆಗಿದ್ದರೂ ಸಹ (ಸಂಗೀತ, ಆಡಿಯೊಬುಕ್, ಪಾಡ್‌ಕಾಸ್ಟ್).</string>
+    <string name="onb_mode_title">ಒಂದು ಮೋಡ್ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="title_language">ಭಾಷೆ</string>
+    <string name="lang_system">ಸಿಸ್ಟಂ ಡೀಫಾಲ್ಟ್</string>
+    <string name="btn_start">ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="btn_stop">ನಿಲ್ಲಿಸಿ</string>
+    <string name="btn_support">ಅಭಿವೃದ್ಧಿಯನ್ನು ಬೆಂಬಲಿಸಿ</string>
+    <string name="support_no_browser">ಲಿಂಕ್ ತೆರೆಯಲು ಯಾವುದೇ ಬ್ರೌಸರ್ ಸಿಗಲಿಲ್ಲ.</string>
+    <string name="status_running">SleepGuard ಸಕ್ರಿಯವಾಗಿದೆ</string>
+    <string name="status_stopped">SleepGuard ನಿಲ್ಲಿಸಲಾಗಿದೆ</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">ಬಲ ಅಂಚು, ಮಧ್ಯ</string>
+    <string name="pos_left_center">ಎಡ ಅಂಚು, ಮಧ್ಯ</string>
+    <string name="pos_top_center">ಮೇಲಿನ ಅಂಚು, ಮಧ್ಯ</string>
+    <string name="pos_bottom_center">ಕೆಳಗಿನ ಅಂಚು, ಮಧ್ಯ</string>
+    <string name="pos_top_right">ಮೇಲಿನ ಬಲ ಮೂಲೆ</string>
+    <string name="pos_top_left">ಮೇಲಿನ ಎಡ ಮೂಲೆ</string>
+    <string name="pos_bottom_right">ಕೆಳಗಿನ ಬಲ ಮೂಲೆ</string>
+    <string name="pos_bottom_left">ಕೆಳಗಿನ ಎಡ ಮೂಲೆ</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">ಓವರ್‌ಲೇ ಅನುಮತಿ ಅಗತ್ಯವಿದೆ. ದಯವಿಟ್ಟು ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ನೀಡಿ.</string>
+    <string name="permission_admin_needed">ಪರದೆ ಲಾಕ್ ಮಾಡಲು ಸಾಧನ ನಿರ್ವಾಹಕ ಅನುಮತಿ ಅಗತ್ಯವಿದೆ.</string>
+    <string name="permission_battery_needed">ಬಟನ್ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ವಿಶ್ವಾಸಾರ್ಹವಾಗಿ ಕಾಣಿಸಲು ದಯವಿಟ್ಟು SleepGuard ಗಾಗಿ ಬ್ಯಾಟರಿ ಆಪ್ಟಿಮೈಸೇಶನ್ ಅನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ.</string>
+    <string name="admin_description">ನೀವು ನಿದ್ದೆ ಹೋದಾಗ ಪರದೆ ಲಾಕ್ ಮಾಡಲು ಮಾತ್ರ (ಪವರ್ ಬಟನ್ ಒತ್ತಿದಂತೆ) SleepGuard ಗೆ ಈ ಅನುಮತಿ ಬೇಕು.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">SleepGuard ಸೇವೆ</string>
+    <string name="notification_title">SleepGuard ಸಕ್ರಿಯವಾಗಿದೆ</string>
+    <string name="notification_text">ಪ್ರತಿ %d ನಿಮಿಷಕ್ಕೊಮ್ಮೆ ಪರಿಶೀಲಿಸುತ್ತದೆ</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="onb_welcome_title">SleepGuard ಗೆ ಸ್ವಾಗತ</string>
+    <string name="onb_welcome_body">ವೀಡಿಯೊ ನೋಡುತ್ತಾ ನೀವು ನಿದ್ದೆ ಹೋದಾಗ SleepGuard ನಿಮ್ಮ ಫೋನ್ ಅನ್ನು ಲಾಕ್ ಮಾಡುತ್ತದೆ — ಇದರಿಂದ ಬೆಳಗಾಗುವಷ್ಟರಲ್ಲಿ ಬ್ಯಾಟರಿ ಖಾಲಿಯಾಗುವುದಿಲ್ಲ ಮತ್ತು ಚಿತ್ರದಲ್ಲಿ ನಿಮ್ಮ ಸ್ಥಾನವನ್ನು ನೀವು ಎಂದಿಗೂ ಕಳೆದುಕೊಳ್ಳುವುದಿಲ್ಲ.\n\nSleepGuard ನೀವು ಟ್ಯಾಪ್ ಮಾಡಬೇಕಾದ ಬಟನ್ ಅನ್ನು ತೋರಿಸುತ್ತಲೇ ಇರುತ್ತದೆ. ನೀವು ಟ್ಯಾಪ್ ಮಾಡದಿದ್ದರೆ, ಫೋನ್ ಲಾಕ್ ಆಗುತ್ತದೆ. ಬಟನ್‌ಗಳ ನಡುವಿನ ಮಧ್ಯಂತರವನ್ನು ನಿಮಿಷಗಳಲ್ಲಿ — ಮತ್ತು ಟ್ಯಾಪ್ ಮಾಡಲು ನಿಮಗೆ ಎಷ್ಟು ಸಮಯವಿದೆ ಎಂಬುದನ್ನು ಸೆಕೆಂಡುಗಳಲ್ಲಿ ಹೊಂದಿಸುತ್ತೀರಿ.</string>
+    <string name="onb_notif_title">ಅಧಿಸೂಚನೆ ತೋರಿಸಿ</string>
+    <string name="onb_notif_body">SleepGuard ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಚಾಲನೆಯಲ್ಲಿರುವಾಗ ಅದು ಸಕ್ರಿಯವಾಗಿದೆ ಎಂದು ನೀವು ಯಾವಾಗಲೂ ನೋಡಲು ಅಧಿಸೂಚನೆಗಳನ್ನು ಅನುಮತಿಸಿ.</string>
+    <string name="onb_overlay_title">ಇತರ ಆ್ಯಪ್‌ಗಳ ಮೇಲೆ ತೋರಿಸಿ</string>
+    <string name="onb_overlay_body">SleepGuard ನಿಮ್ಮ ವೀಡಿಯೊದ ಮೇಲೆ ಒಂದು ಸಣ್ಣ ಬಟನ್ ತೋರಿಸುತ್ತದೆ. ಅದಕ್ಕಾಗಿ ಇತರ ಆ್ಯಪ್‌ಗಳ ಮೇಲೆ ತೋರಿಸುವ ಅನುಮತಿ ಬೇಕು.</string>
+    <string name="onb_overlay_list_hint">ನೀವು “%1$s” ಟ್ಯಾಪ್ ಮಾಡಿದಾಗ ಆ್ಯಪ್‌ಗಳ ಪಟ್ಟಿ ಕಾಣಿಸಿದರೆ, SleepGuard ವರೆಗೆ ಸ್ಕ್ರಾಲ್ ಮಾಡಿ ಅಲ್ಲಿ ಅನುಮತಿ ನೀಡಿ.</string>
+    <string name="onb_admin_title">ಪರದೆ ಲಾಕ್ ಮಾಡಿ</string>
+    <string name="onb_admin_body">ನೀವು ನಿದ್ದೆ ಹೋದಾಗ ಪರದೆ ಆಫ್ ಮಾಡಲು — ಪವರ್ ಬಟನ್‌ನಂತೆಯೇ — SleepGuard ಗೆ ಸಾಧನ ನಿರ್ವಾಹಕ ಅನುಮತಿ ಬೇಕು. ಇದನ್ನು ಪರದೆ ಲಾಕ್ ಮಾಡಲು ಮಾತ್ರ ಬಳಸಲಾಗುತ್ತದೆ.</string>
+    <string name="onb_battery_title">ವಿಶ್ವಾಸಾರ್ಹವಾಗಿ ಚಾಲನೆ</string>
+    <string name="onb_battery_body">ಇನ್ನೊಂದು ಆ್ಯಪ್ ಮುನ್ನೆಲೆಯಲ್ಲಿ ಇರುವಾಗಲೂ ಪರಿಶೀಲನಾ ಬಟನ್ ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಕಾಣಿಸಲು, ದಯವಿಟ್ಟು SleepGuard ಗೆ ಬ್ಯಾಟರಿ ಆಪ್ಟಿಮೈಸೇಶನ್ ಅನ್ನು ನಿರ್ಲಕ್ಷಿಸಲು ಅನುಮತಿಸಿ.</string>
+    <string name="onb_done_title">ಎಲ್ಲವೂ ಸಿದ್ಧ!</string>
+    <string name="onb_done_body">ನೀವು ಸಿದ್ಧರಾಗಿದ್ದೀರಿ. ನಿಮ್ಮ ಮಧ್ಯಂತರವನ್ನು ಹೊಂದಿಸಿ, ಪ್ರಾರಂಭಿಸಿ ಟ್ಯಾಪ್ ಮಾಡಿ, ಮತ್ತು ನೋಡುತ್ತಿರಿ.</string>
+    <string name="onb_grant">ನೀಡಿ</string>
+    <string name="onb_granted">ನೀಡಲಾಗಿದೆ</string>
+    <string name="onb_next">ಮುಂದೆ</string>
+    <string name="onb_back">ಹಿಂದೆ</string>
+    <string name="onb_finish">ಪ್ರಾರಂಭಿಸೋಣ</string>
+</resources>

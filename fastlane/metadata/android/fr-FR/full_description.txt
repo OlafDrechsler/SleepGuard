@@ -47,4 +47,4 @@ SleepGuard est gratuit et le restera. Si cette application vous aide, vous pouve
 
 L'IDÉE / LE NOM
 
-L'idée vient d'un système de sécurité ferroviaire: dans la cabine du conducteur, un bouton doit être actionné à intervalles réguliers, sinon le train s'arrête automatiquement, ce qui permet de vérifier que le conducteur est bien éveillé. Dans le langage courant, on parle de « dispositif d'homme mort », c'est pourquoi l'application s'appelle également « SleepGuard - homme mort ».
+L'idée vient d'un système de sécurité ferroviaire: dans la cabine du conducteur, un bouton doit être actionné à intervalles réguliers, sinon le train s'arrête automatiquement, ce qui permet de vérifier que le conducteur est bien éveillé. Dans le langage courant, on parle de «dispositif d'homme mort», c'est pourquoi l'application s'appelle également «SleepGuard - disp. homme mort».

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Armenian -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">Ընդմիջում (րոպե)</string>
+    <string name="title_timeout">Սպասման ժամանակ (վայրկյան)</string>
+    <string name="title_position">Կոճակի դիրք</string>
+    <string name="title_mode">Ռեժիմ</string>
+    <string name="hint_interval_video">մինչև կոճակի հայտնվելը</string>
+    <string name="hint_interval_audio">մինչև նվագարկման դադարը</string>
+    <string name="hint_timeout">էկրանի կողպվելուց առաջ հպելու համար</string>
+    <string name="mode_video_desc">Հայտնվում է կոճակ, որին հպում եք՝ հաստատելու, որ արթուն եք։ Եթե չհպեք, էկրանը կկողպվի։</string>
+    <string name="mode_audio_desc">Նվագարկումը պարզապես դադարում է ընդմիջումից հետո, նույնիսկ անջատված էկրանով (երաժշտություն, աուդիոգրքեր, փոդքասթներ)։</string>
+    <string name="onb_mode_title">Ընտրեք ռեժիմ</string>
+    <string name="title_language">Լեզու</string>
+    <string name="lang_system">Համակարգի կանխադրված</string>
+    <string name="btn_start">Սկսել</string>
+    <string name="btn_stop">Կանգնեցնել</string>
+    <string name="btn_support">Աջակցել զարգացմանը</string>
+    <string name="support_no_browser">Հղումը բացելու համար դիտարկիչ չգտնվեց։</string>
+    <string name="status_running">SleepGuard-ն ակտիվ է</string>
+    <string name="status_stopped">SleepGuard-ը կանգնեցված է</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">Աջ եզր, կենտրոն</string>
+    <string name="pos_left_center">Ձախ եզր, կենտրոն</string>
+    <string name="pos_top_center">Վերին եզր, կենտրոն</string>
+    <string name="pos_bottom_center">Ստորին եզր, կենտրոն</string>
+    <string name="pos_top_right">Վերին աջ անկյուն</string>
+    <string name="pos_top_left">Վերին ձախ անկյուն</string>
+    <string name="pos_bottom_right">Ստորին աջ անկյուն</string>
+    <string name="pos_bottom_left">Ստորին ձախ անկյուն</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">Անհրաժեշտ է վերադրման թույլտվություն։ Խնդրում ենք տրամադրել այն Կարգավորումներում։</string>
+    <string name="permission_admin_needed">Էկրանը կողպելու համար անհրաժեշտ է Սարքի ադմինիստրատորի թույլտվություն։</string>
+    <string name="permission_battery_needed">Որպեսզի կոճակը հուսալիորեն հայտնվի ֆոնում, խնդրում ենք անջատել SleepGuard-ի մարտկոցի օպտիմալացումը։</string>
+    <string name="admin_description">SleepGuard-ին այս թույլտվությունն անհրաժեշտ է միայն էկրանը կողպելու համար (ինչպես սնուցման կոճակը սեղմելը), երբ քնում եք։</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">SleepGuard ծառայություն</string>
+    <string name="notification_title">SleepGuard-ն ակտիվ է</string>
+    <string name="notification_text">Ստուգում է յուրաքանչյուր %d րոպեն մեկ</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">Ընտրեք ձեր լեզուն</string>
+    <string name="onb_welcome_title">Բարի գալուստ SleepGuard</string>
+    <string name="onb_welcome_body">SleepGuard-ը կողպում է ձեր հեռախոսը, երբ տեսանյութ դիտելիս քնում եք — որպեսզի մինչև առավոտ մարտկոցը չդատարկվի, և դուք երբեք չկորցնեք ձեր տեղը ֆիլմում։\n\nSleepGuard-ը կշարունակի ցույց տալ կոճակ, որին պետք է հպեք։ Եթե չհպեք, հեռախոսը կկողպվի։ Դուք սահմանում եք կոճակների միջև ընդմիջումը րոպեներով — և թե որքան ժամանակ ունեք հպելու համար, վայրկյաններով։</string>
+    <string name="onb_notif_title">Ցույց տալ ծանուցումը</string>
+    <string name="onb_notif_body">Թույլատրեք ծանուցումները, որպեսզի միշտ տեսնեք, որ SleepGuard-ն ակտիվ է, երբ այն աշխատում է ֆոնում։</string>
+    <string name="onb_overlay_title">Ցույց տալ այլ հավելվածների վրա</string>
+    <string name="onb_overlay_body">SleepGuard-ը ձեր տեսանյութի վրա ցույց է տալիս փոքր կոճակ։ Դրա համար անհրաժեշտ է այլ հավելվածների վրա ցուցադրվելու թույլտվություն։</string>
+    <string name="onb_overlay_list_hint">Եթե հպեք «%1$s»-ին և հայտնվի հավելվածների ցանկ, ոլորեք մինչև SleepGuard և թույլտվությունը տրամադրեք այնտեղ։</string>
+    <string name="onb_admin_title">Կողպել էկրանը</string>
+    <string name="onb_admin_body">Որպեսզի էկրանն անջատվի, երբ քնում եք — ճիշտ ինչպես սնուցման կոճակը — SleepGuard-ին անհրաժեշտ է սարքի ադմինիստրատորի թույլտվություն։ Այն օգտագործվում է միայն էկրանը կողպելու համար։</string>
+    <string name="onb_battery_title">Աշխատել հուսալիորեն</string>
+    <string name="onb_battery_body">Որպեսզի ստուգման կոճակը դեռ ժամանակին հայտնվի, երբ մեկ այլ հավելված առաջին պլանում է, խնդրում ենք թույլ տալ SleepGuard-ին անտեսել մարտկոցի օպտիմալացումը։</string>
+    <string name="onb_done_title">Ամեն ինչ պատրաստ է</string>
+    <string name="onb_done_body">Դուք պատրաստ եք։ Սահմանեք ձեր ընդմիջումը, հպեք Սկսել և շարունակեք դիտել։</string>
+    <string name="onb_grant">Տրամադրել</string>
+    <string name="onb_granted">Տրամադրված է</string>
+    <string name="onb_next">Հաջորդ</string>
+    <string name="onb_back">Հետ</string>
+    <string name="onb_finish">Սկսենք</string>
+</resources>

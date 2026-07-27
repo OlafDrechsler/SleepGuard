@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nepali -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">अन्तराल (मिनेट)</string>
+    <string name="title_timeout">समय सीमा (सेकेन्ड)</string>
+    <string name="title_position">बटनको स्थिति</string>
+    <string name="title_mode">मोड</string>
+    <string name="hint_interval_video">बटन देखा नपरेसम्म</string>
+    <string name="hint_interval_audio">प्लेब्याक नरोकिएसम्म</string>
+    <string name="hint_timeout">स्क्रिन लक हुनुअघि ट्याप गर्न</string>
+    <string name="mode_video_desc">तपाईं जागा हुनुहुन्छ भनी पुष्टि गर्न ट्याप गर्ने बटन देखा पर्छ। ट्याप नगरे स्क्रिन लक हुन्छ।</string>
+    <string name="mode_audio_desc">अन्तरालपछि प्लेब्याक सजिलै रोकिन्छ, स्क्रिन बन्द भए पनि (सङ्गीत, अडियोबुक, पोडकास्ट)।</string>
+    <string name="onb_mode_title">एउटा मोड छान्नुहोस्</string>
+    <string name="title_language">भाषा</string>
+    <string name="lang_system">सिस्टम पूर्वनिर्धारित</string>
+    <string name="btn_start">सुरु गर्नुहोस्</string>
+    <string name="btn_stop">रोक्नुहोस्</string>
+    <string name="btn_support">विकासलाई सहयोग गर्नुहोस्</string>
+    <string name="support_no_browser">लिङ्क खोल्न कुनै ब्राउजर फेला परेन।</string>
+    <string name="status_running">SleepGuard सक्रिय छ</string>
+    <string name="status_stopped">SleepGuard रोकिएको छ</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">दायाँ किनारा, बीच</string>
+    <string name="pos_left_center">बायाँ किनारा, बीच</string>
+    <string name="pos_top_center">माथिल्लो किनारा, बीच</string>
+    <string name="pos_bottom_center">तल्लो किनारा, बीच</string>
+    <string name="pos_top_right">माथि दायाँ कुना</string>
+    <string name="pos_top_left">माथि बायाँ कुना</string>
+    <string name="pos_bottom_right">तल दायाँ कुना</string>
+    <string name="pos_bottom_left">तल बायाँ कुना</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">ओभरले अनुमति आवश्यक छ। कृपया सेटिङमा दिनुहोस्।</string>
+    <string name="permission_admin_needed">स्क्रिन लक गर्न डिभाइस एड्मिन अनुमति आवश्यक छ।</string>
+    <string name="permission_battery_needed">बटन पृष्ठभूमिमा भरपर्दो रूपमा देखा परोस् भन्नाका लागि कृपया SleepGuard का लागि ब्याट्री अप्टिमाइजेसन असक्षम गर्नुहोस्।</string>
+    <string name="admin_description">SleepGuard लाई यो अनुमति केवल तपाईं निदाउँदा स्क्रिन लक गर्न (पावर बटन थिचेजस्तै) चाहिन्छ।</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">SleepGuard सेवा</string>
+    <string name="notification_title">SleepGuard सक्रिय छ</string>
+    <string name="notification_text">हरेक %d मिनेटमा जाँच गर्दै</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">आफ्नो भाषा छान्नुहोस्</string>
+    <string name="onb_welcome_title">SleepGuard मा स्वागत छ</string>
+    <string name="onb_welcome_body">भिडियो हेर्दाहेर्दै तपाईं निदाउनुभयो भने SleepGuard ले तपाईंको फोन लक गर्छ — ताकि बिहानसम्म ब्याट्री नसकियोस् र चलचित्रमा तपाईंको ठाउँ कहिल्यै नछुटोस्।\n\nSleepGuard ले तपाईंलाई ट्याप गर्नुपर्ने बटन देखाइरहन्छ। तपाईंले ट्याप नगरे फोन लक हुन्छ। बटनहरूबीचको अन्तराल मिनेटमा — र ट्याप गर्न कति समय छ, सेकेन्डमा सेट गर्नुहुन्छ।</string>
+    <string name="onb_notif_title">सूचना देखाउनुहोस्</string>
+    <string name="onb_notif_body">SleepGuard पृष्ठभूमिमा चल्दा यो सक्रिय छ भनी सधैं देख्न सूचनाहरूलाई अनुमति दिनुहोस्।</string>
+    <string name="onb_overlay_title">अन्य एपमाथि देखाउनुहोस्</string>
+    <string name="onb_overlay_body">SleepGuard ले तपाईंको भिडियोमाथि सानो बटन देखाउँछ। त्यसका लागि यसलाई अन्य एपमाथि देखाउने अनुमति चाहिन्छ।</string>
+    <string name="onb_overlay_list_hint">तपाईंले “%1$s” ट्याप गर्दा एपहरूको सूची देखा परे, SleepGuard सम्म स्क्रोल गरेर त्यहीं अनुमति दिनुहोस्।</string>
+    <string name="onb_admin_title">स्क्रिन लक गर्नुहोस्</string>
+    <string name="onb_admin_body">तपाईं निदाउँदा स्क्रिन बन्द गर्न — ठीक पावर बटनजस्तै — SleepGuard लाई डिभाइस प्रशासक अनुमति चाहिन्छ। यो केवल स्क्रिन लक गर्न प्रयोग हुन्छ।</string>
+    <string name="onb_battery_title">भरपर्दो रूपमा चल्नुहोस्</string>
+    <string name="onb_battery_body">अर्को एप अग्रभूमिमा हुँदा पनि जाँच बटन समयमै देखा परोस् भन्नाका लागि, कृपया SleepGuard लाई ब्याट्री अप्टिमाइजेसन बेवास्ता गर्न अनुमति दिनुहोस्।</string>
+    <string name="onb_done_title">सबै तयार!</string>
+    <string name="onb_done_body">तपाईं तयार हुनुहुन्छ। आफ्नो अन्तराल सेट गर्नुहोस्, सुरु गर्नुहोस् ट्याप गर्नुहोस्, र हेरिरहनुहोस्।</string>
+    <string name="onb_grant">दिनुहोस्</string>
+    <string name="onb_granted">दिइयो</string>
+    <string name="onb_next">अर्को</string>
+    <string name="onb_back">पछाडि</string>
+    <string name="onb_finish">सुरु गरौं</string>
+</resources>

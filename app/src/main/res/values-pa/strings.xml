@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Punjabi -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">ਅੰਤਰਾਲ (ਮਿੰਟ)</string>
+    <string name="title_timeout">ਸਮਾਂ ਸਮਾਪਤੀ (ਸਕਿੰਟ)</string>
+    <string name="title_position">ਬਟਨ ਸਥਿਤੀ</string>
+    <string name="title_mode">ਮੋਡ</string>
+    <string name="hint_interval_video">ਜਦੋਂ ਤੱਕ ਬਟਨ ਦਿਖਾਈ ਨਾ ਦੇਵੇ</string>
+    <string name="hint_interval_audio">ਜਦੋਂ ਤੱਕ ਪਲੇਬੈਕ ਰੁਕ ਨਾ ਜਾਵੇ</string>
+    <string name="hint_timeout">ਸਕ੍ਰੀਨ ਲਾਕ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਟੈਪ ਕਰਨ ਲਈ</string>
+    <string name="mode_video_desc">ਤੁਸੀਂ ਜਾਗ ਰਹੇ ਹੋ ਇਸਦੀ ਪੁਸ਼ਟੀ ਲਈ ਟੈਪ ਕਰਨ ਵਾਲਾ ਇੱਕ ਬਟਨ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ। ਜੇ ਤੁਸੀਂ ਟੈਪ ਨਹੀਂ ਕਰਦੇ, ਤਾਂ ਸਕ੍ਰੀਨ ਲਾਕ ਹੋ ਜਾਂਦੀ ਹੈ।</string>
+    <string name="mode_audio_desc">ਅੰਤਰਾਲ ਤੋਂ ਬਾਅਦ ਪਲੇਬੈਕ ਬੱਸ ਰੁਕ ਜਾਂਦਾ ਹੈ, ਸਕ੍ਰੀਨ ਬੰਦ ਹੋਣ ਉੱਤੇ ਵੀ (ਸੰਗੀਤ, ਆਡੀਓਬੁੱਕ, ਪੌਡਕਾਸਟ)।</string>
+    <string name="onb_mode_title">ਇੱਕ ਮੋਡ ਚੁਣੋ</string>
+    <string name="title_language">ਭਾਸ਼ਾ</string>
+    <string name="lang_system">ਸਿਸਟਮ ਡਿਫਾਲਟ</string>
+    <string name="btn_start">ਸ਼ੁਰੂ ਕਰੋ</string>
+    <string name="btn_stop">ਰੋਕੋ</string>
+    <string name="btn_support">ਵਿਕਾਸ ਦਾ ਸਮਰਥਨ ਕਰੋ</string>
+    <string name="support_no_browser">ਲਿੰਕ ਖੋਲ੍ਹਣ ਲਈ ਕੋਈ ਬ੍ਰਾਊਜ਼ਰ ਨਹੀਂ ਮਿਲਿਆ।</string>
+    <string name="status_running">SleepGuard ਕਿਰਿਆਸ਼ੀਲ ਹੈ</string>
+    <string name="status_stopped">SleepGuard ਰੁਕਿਆ ਹੋਇਆ ਹੈ</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">ਸੱਜਾ ਕਿਨਾਰਾ, ਵਿਚਕਾਰ</string>
+    <string name="pos_left_center">ਖੱਬਾ ਕਿਨਾਰਾ, ਵਿਚਕਾਰ</string>
+    <string name="pos_top_center">ਉੱਪਰਲਾ ਕਿਨਾਰਾ, ਵਿਚਕਾਰ</string>
+    <string name="pos_bottom_center">ਹੇਠਲਾ ਕਿਨਾਰਾ, ਵਿਚਕਾਰ</string>
+    <string name="pos_top_right">ਉੱਪਰ ਸੱਜਾ ਕੋਨਾ</string>
+    <string name="pos_top_left">ਉੱਪਰ ਖੱਬਾ ਕੋਨਾ</string>
+    <string name="pos_bottom_right">ਹੇਠਾਂ ਸੱਜਾ ਕੋਨਾ</string>
+    <string name="pos_bottom_left">ਹੇਠਾਂ ਖੱਬਾ ਕੋਨਾ</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">ਓਵਰਲੇ ਇਜਾਜ਼ਤ ਲੋੜੀਂਦੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਦਿਓ।</string>
+    <string name="permission_admin_needed">ਸਕ੍ਰੀਨ ਲਾਕ ਕਰਨ ਲਈ ਡਿਵਾਈਸ ਐਡਮਿਨ ਇਜਾਜ਼ਤ ਲੋੜੀਂਦੀ ਹੈ।</string>
+    <string name="permission_battery_needed">ਬਟਨ ਬੈਕਗ੍ਰਾਊਂਡ ਵਿੱਚ ਭਰੋਸੇਯੋਗ ਤਰੀਕੇ ਨਾਲ ਦਿਖਾਈ ਦੇਵੇ ਇਸ ਲਈ ਕਿਰਪਾ ਕਰਕੇ SleepGuard ਲਈ ਬੈਟਰੀ ਓਪਟੀਮਾਈਜ਼ੇਸ਼ਨ ਬੰਦ ਕਰੋ।</string>
+    <string name="admin_description">SleepGuard ਨੂੰ ਇਹ ਇਜਾਜ਼ਤ ਸਿਰਫ਼ ਤੁਹਾਡੇ ਸੌਂ ਜਾਣ ਉੱਤੇ ਸਕ੍ਰੀਨ ਲਾਕ ਕਰਨ ਲਈ (ਪਾਵਰ ਬਟਨ ਦਬਾਉਣ ਵਾਂਗ) ਚਾਹੀਦੀ ਹੈ।</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">SleepGuard ਸੇਵਾ</string>
+    <string name="notification_title">SleepGuard ਕਿਰਿਆਸ਼ੀਲ ਹੈ</string>
+    <string name="notification_text">ਹਰ %d ਮਿੰਟ ਬਾਅਦ ਜਾਂਚ ਕਰ ਰਿਹਾ ਹੈ</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">ਆਪਣੀ ਭਾਸ਼ਾ ਚੁਣੋ</string>
+    <string name="onb_welcome_title">SleepGuard ਵਿੱਚ ਸੁਆਗਤ ਹੈ</string>
+    <string name="onb_welcome_body">ਵੀਡੀਓ ਦੇਖਦੇ ਹੋਏ ਤੁਸੀਂ ਸੌਂ ਜਾਂਦੇ ਹੋ ਤਾਂ SleepGuard ਤੁਹਾਡਾ ਫ਼ੋਨ ਲਾਕ ਕਰ ਦਿੰਦਾ ਹੈ — ਤਾਂ ਜੋ ਸਵੇਰ ਤੱਕ ਬੈਟਰੀ ਖਤਮ ਨਾ ਹੋਵੇ ਅਤੇ ਤੁਸੀਂ ਫ਼ਿਲਮ ਵਿੱਚ ਆਪਣੀ ਥਾਂ ਕਦੇ ਨਾ ਗੁਆਓ।\n\nSleepGuard ਤੁਹਾਨੂੰ ਟੈਪ ਕਰਨ ਵਾਲਾ ਬਟਨ ਦਿਖਾਉਂਦਾ ਰਹੇਗਾ। ਜੇ ਤੁਸੀਂ ਟੈਪ ਨਹੀਂ ਕਰਦੇ, ਤਾਂ ਫ਼ੋਨ ਲਾਕ ਹੋ ਜਾਂਦਾ ਹੈ। ਤੁਸੀਂ ਬਟਨਾਂ ਵਿਚਕਾਰ ਅੰਤਰਾਲ ਮਿੰਟਾਂ ਵਿੱਚ — ਅਤੇ ਟੈਪ ਕਰਨ ਲਈ ਤੁਹਾਡੇ ਕੋਲ ਕਿੰਨਾ ਸਮਾਂ ਹੈ, ਸਕਿੰਟਾਂ ਵਿੱਚ ਸੈੱਟ ਕਰਦੇ ਹੋ।</string>
+    <string name="onb_notif_title">ਸੂਚਨਾ ਦਿਖਾਓ</string>
+    <string name="onb_notif_body">SleepGuard ਬੈਕਗ੍ਰਾਊਂਡ ਵਿੱਚ ਚੱਲਣ ਵੇਲੇ ਇਹ ਕਿਰਿਆਸ਼ੀਲ ਹੈ ਇਹ ਤੁਸੀਂ ਹਮੇਸ਼ਾ ਦੇਖ ਸਕੋ ਇਸ ਲਈ ਸੂਚਨਾਵਾਂ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ।</string>
+    <string name="onb_overlay_title">ਹੋਰ ਐਪਾਂ ਉੱਤੇ ਦਿਖਾਓ</string>
+    <string name="onb_overlay_body">SleepGuard ਤੁਹਾਡੇ ਵੀਡੀਓ ਉੱਤੇ ਇੱਕ ਛੋਟਾ ਬਟਨ ਦਿਖਾਉਂਦਾ ਹੈ। ਇਸ ਲਈ ਇਸਨੂੰ ਹੋਰ ਐਪਾਂ ਉੱਤੇ ਦਿਖਾਉਣ ਦੀ ਇਜਾਜ਼ਤ ਚਾਹੀਦੀ ਹੈ।</string>
+    <string name="onb_overlay_list_hint">ਜੇ ਤੁਸੀਂ “%1$s” ਟੈਪ ਕਰਦੇ ਹੋ ਅਤੇ ਐਪਾਂ ਦੀ ਸੂਚੀ ਦਿਖਾਈ ਦਿੰਦੀ ਹੈ, ਤਾਂ SleepGuard ਤੱਕ ਸਕ੍ਰੋਲ ਕਰੋ ਅਤੇ ਉੱਥੇ ਇਜਾਜ਼ਤ ਦਿਓ।</string>
+    <string name="onb_admin_title">ਸਕ੍ਰੀਨ ਲਾਕ ਕਰੋ</string>
+    <string name="onb_admin_body">ਤੁਹਾਡੇ ਸੌਂ ਜਾਣ ਉੱਤੇ ਸਕ੍ਰੀਨ ਬੰਦ ਕਰਨ ਲਈ — ਬਿਲਕੁਲ ਪਾਵਰ ਬਟਨ ਵਾਂਗ — SleepGuard ਨੂੰ ਡਿਵਾਈਸ ਪ੍ਰਸ਼ਾਸਕ ਇਜਾਜ਼ਤ ਚਾਹੀਦੀ ਹੈ। ਇਹ ਸਿਰਫ਼ ਸਕ੍ਰੀਨ ਲਾਕ ਕਰਨ ਲਈ ਵਰਤੀ ਜਾਂਦੀ ਹੈ।</string>
+    <string name="onb_battery_title">ਭਰੋਸੇਯੋਗ ਤਰੀਕੇ ਨਾਲ ਚੱਲੋ</string>
+    <string name="onb_battery_body">ਹੋਰ ਐਪ ਫੋਰਗ੍ਰਾਊਂਡ ਵਿੱਚ ਹੋਣ ਉੱਤੇ ਵੀ ਜਾਂਚ ਬਟਨ ਸਮੇਂ ਸਿਰ ਦਿਖਾਈ ਦੇਵੇ ਇਸ ਲਈ, ਕਿਰਪਾ ਕਰਕੇ SleepGuard ਨੂੰ ਬੈਟਰੀ ਓਪਟੀਮਾਈਜ਼ੇਸ਼ਨ ਨੂੰ ਅਣਗੌਲਿਆ ਕਰਨ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ।</string>
+    <string name="onb_done_title">ਸਭ ਤਿਆਰ!</string>
+    <string name="onb_done_body">ਤੁਸੀਂ ਤਿਆਰ ਹੋ। ਆਪਣਾ ਅੰਤਰਾਲ ਸੈੱਟ ਕਰੋ, ਸ਼ੁਰੂ ਕਰੋ ਟੈਪ ਕਰੋ, ਅਤੇ ਦੇਖਦੇ ਰਹੋ।</string>
+    <string name="onb_grant">ਦਿਓ</string>
+    <string name="onb_granted">ਦਿੱਤੀ</string>
+    <string name="onb_next">ਅੱਗੇ</string>
+    <string name="onb_back">ਪਿੱਛੇ</string>
+    <string name="onb_finish">ਚਲੋ ਸ਼ੁਰੂ ਕਰੀਏ</string>
+</resources>

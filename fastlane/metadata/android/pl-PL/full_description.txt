@@ -47,4 +47,4 @@ SleepGuard jest bezpłatny i pozostanie bezpłatny. Jeśli aplikacja Ci pomaga, 
 
 POMYSŁ / NAZWA
 
-Pomysł wywodzi się z systemu bezpieczeństwa stosowanego w pociągach: w kabinie maszynisty należy w regularnych odstępach czasu naciskać przycisk, w przeciwnym razie pociąg zatrzymuje się automatycznie – co potwierdza, że maszynista nie zasnął. Potocznie nazywa się to „przełącznikiem człowieka martwego”, stąd aplikacja nosi również nazwę „SleepGuard - czuwak”.
+Pomysł wywodzi się z systemu bezpieczeństwa stosowanego w pociągach: w kabinie maszynisty należy w regularnych odstępach czasu naciskać przycisk, w przeciwnym razie pociąg zatrzymuje się automatycznie – co potwierdza, że maszynista nie zasnął. Potocznie nazywa się to „przełącznikiem człowieka martwego” (dead man's switch), stąd aplikacja nosi również nazwę „SleepGuard - dead man's switch”.

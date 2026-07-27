@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Lao -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">ໄລຍະ (ນາທີ)</string>
+    <string name="title_timeout">ໝົດເວລາ (ວິນາທີ)</string>
+    <string name="title_position">ຕຳແໜ່ງປຸ່ມ</string>
+    <string name="title_mode">ໂໝດ</string>
+    <string name="hint_interval_video">ຈົນກວ່າປຸ່ມຈະປາກົດ</string>
+    <string name="hint_interval_audio">ຈົນກວ່າການຫຼິ້ນຈະຢຸດ</string>
+    <string name="hint_timeout">ເພື່ອແຕະກ່ອນໜ້າຈໍຈະລັອກ</string>
+    <string name="mode_video_desc">ຈະມີປຸ່ມປາກົດຂຶ້ນທີ່ທ່ານແຕະເພື່ອຢືນຢັນວ່າທ່ານຍັງຕື່ນຢູ່. ຖ້າບໍ່ແຕะ ໜ້າຈໍຈະລັອກ.</string>
+    <string name="mode_audio_desc">ການຫຼິ້ນຈະຢຸດຫຼັງຈາກໄລຍະ ເຖິງແມ່ນປິດໜ້າຈໍ (ເພງ, ປຶ້ມສຽງ, ພັອດແຄສ).</string>
+    <string name="onb_mode_title">ເລືອກໂໝດ</string>
+    <string name="title_language">ພາສາ</string>
+    <string name="lang_system">ຄ່າເລີ່ມຕົ້ນຂອງລະບົບ</string>
+    <string name="btn_start">ເລີ່ມ</string>
+    <string name="btn_stop">ຢຸດ</string>
+    <string name="btn_support">ສະໜັບສະໜູນການພັດທະນາ</string>
+    <string name="support_no_browser">ບໍ່ພົບໂປຣແກຣມທ່ອງເວັບເພື່ອເປີດລິ້ງ.</string>
+    <string name="status_running">SleepGuard ກຳລັງເຮັດວຽກ</string>
+    <string name="status_stopped">SleepGuard ຢຸດແລ້ວ</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">ຂອບຂວາ, ກາງ</string>
+    <string name="pos_left_center">ຂອບຊ້າຍ, ກາງ</string>
+    <string name="pos_top_center">ຂອບເທິງ, ກາງ</string>
+    <string name="pos_bottom_center">ຂອບລຸ່ມ, ກາງ</string>
+    <string name="pos_top_right">ມຸມຂວາເທິງ</string>
+    <string name="pos_top_left">ມຸມຊ້າຍເທິງ</string>
+    <string name="pos_bottom_right">ມຸມຂວາລຸ່ມ</string>
+    <string name="pos_bottom_left">ມຸມຊ້າຍລຸ່ມ</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">ຕ້ອງການສິດການວາງທັບ. ກະລຸນາໃຫ້ໃນການຕັ້ງຄ່າ.</string>
+    <string name="permission_admin_needed">ຕ້ອງການສິດຜູ້ຄຸ້ມຄອງອຸປະກອນເພື່ອລັອກໜ້າຈໍ.</string>
+    <string name="permission_battery_needed">ກະລຸນາປິດການເພີ່ມປະສິດທິພາບແບັດເຕີຣີສຳລັບ SleepGuard ເພື່ອໃຫ້ປຸ່ມປາກົດຢ່າງໜ້າເຊື່ອຖືໄດ້ໃນພື້ນຫຼັງ.</string>
+    <string name="admin_description">SleepGuard ຕ້ອງການສິດນີ້ພຽງເພື່ອລັອກໜ້າຈໍ (ຄືກັບການກົດປຸ່ມເປີດ/ປິດ) ເມື່ອທ່ານນອນຫຼັບ.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">ບໍລິການ SleepGuard</string>
+    <string name="notification_title">SleepGuard ກຳລັງເຮັດວຽກ</string>
+    <string name="notification_text">ກວດທຸກ %d ນາທີ</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">ເລືອກພາສາຂອງທ່ານ</string>
+    <string name="onb_welcome_title">ຍິນດີຕ້ອນຮັບສູ່ SleepGuard</string>
+    <string name="onb_welcome_body">SleepGuard ຈະລັອກໂທລະສັບຂອງທ່ານເມື່ອທ່ານນອນຫຼັບຂະນະເບິ່ງວິດີໂອ — ເພື່ອບໍ່ໃຫ້ແບັດເຕີຣີໝົດຕອນເຊົ້າ ແລະ ທ່ານຈະບໍ່ເສຍຕຳແໜ່ງທີ່ເບິ່ງຄ້າງໄວ້ໃນຮູບເງົາ.\n\nSleepGuard ຈະສະແດງປຸ່ມທີ່ທ່ານຕ້ອງແຕະໃຫ້ທ່ານຢ່າງຕໍ່ເນື່ອງ. ຖ້າທ່ານບໍ່ແຕะ ໂທລະສັບຈະຖືກລັອກ. ທ່ານຕັ້ງໄລຍະລະຫວ່າງປຸ່ມເປັນນາທີ — ແລະ ທ່ານມີເວລາແຕະດົນເທົ່າໃດ ເປັນວິນາທີ.</string>
+    <string name="onb_notif_title">ສະແດງການແຈ້ງເຕືອນ</string>
+    <string name="onb_notif_body">ອະນຸຍາດການແຈ້ງເຕືອນ ເພື່ອໃຫ້ທ່ານເຫັນສະເໝີວ່າ SleepGuard ກຳລັງເຮັດວຽກຂະນະແລ່ນຢູ່ພື້ນຫຼັງ.</string>
+    <string name="onb_overlay_title">ສະແດງທັບແອັບອື່ນ</string>
+    <string name="onb_overlay_body">SleepGuard ສະແດງປຸ່ມນ້ອຍໆທັບວິດີໂອຂອງທ່ານ. ສຳລັບສິ່ງນີ້ ມັນຕ້ອງການສິດສະແດງທັບແອັບອື່ນ.</string>
+    <string name="onb_overlay_list_hint">ຖ້າທ່ານແຕะ “%1$s” ແລ້ວມີລາຍຊື່ແອັບປາກົດ, ໃຫ້ເລື່ອນໄປ SleepGuard ແລ້ວໃຫ້ສິດຢູ່ບ່ອນນັ້ນ.</string>
+    <string name="onb_admin_title">ລັອກໜ້າຈໍ</string>
+    <string name="onb_admin_body">ເພື່ອປິດໜ້າຈໍເມື່ອທ່ານນອນຫຼັບ — ຄືກັບປຸ່ມເປີດ/ປິດ — SleepGuard ຕ້ອງການສິດຜູ້ຄຸ້ມຄອງອຸປະກອນ. ໃຊ້ສຳລັບລັອກໜ້າຈໍເທົ່ານັ້ນ.</string>
+    <string name="onb_battery_title">ແລ່ນຢ່າງໜ້າເຊື່ອຖືໄດ້</string>
+    <string name="onb_battery_body">ເພື່ອໃຫ້ປຸ່ມກວດຍັງປາກົດທັນເວລາຂະນະທີ່ແອັບອື່ນຢູ່ພື້ນໜ້າ, ກະລຸນາອະນຸຍາດໃຫ້ SleepGuard ບໍ່ສົນໃຈການເພີ່ມປະສິດທິພາບແບັດເຕີຣີ.</string>
+    <string name="onb_done_title">ພ້ອມແລ້ວ!</string>
+    <string name="onb_done_body">ທ່ານພ້ອມແລ້ວ. ຕັ້ງໄລຍະຂອງທ່ານ, ແຕะ ເລີ່ມ, ແລ້ວເບິ່ງຕໍ່.</string>
+    <string name="onb_grant">ໃຫ້ສິດ</string>
+    <string name="onb_granted">ໃຫ້ສິດແລ້ວ</string>
+    <string name="onb_next">ຕໍ່ໄປ</string>
+    <string name="onb_back">ກັບຄືນ</string>
+    <string name="onb_finish">ເລີ່ມກັນເລີຍ</string>
+</resources>

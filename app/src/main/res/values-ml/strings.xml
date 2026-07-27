@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Malayalam -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">ഇടവേള (മിനിറ്റ്)</string>
+    <string name="title_timeout">സമയപരിധി (സെക്കൻഡ്)</string>
+    <string name="title_position">ബട്ടൺ സ്ഥാനം</string>
+    <string name="title_mode">മോഡ്</string>
+    <string name="hint_interval_video">ബട്ടൺ കാണിക്കുന്നതുവരെ</string>
+    <string name="hint_interval_audio">പ്ലേബാക്ക് നിർത്തുന്നതുവരെ</string>
+    <string name="hint_timeout">സ്ക്രീൻ ലോക്ക് ആകുന്നതിനുമുമ്പ് ടാപ്പ് ചെയ്യാൻ</string>
+    <string name="mode_video_desc">നിങ്ങൾ ഉണർന്നിരിക്കുന്നുവെന്ന് സ്ഥിരീകരിക്കാൻ ടാപ്പ് ചെയ്യുന്ന ഒരു ബട്ടൺ കാണിക്കുന്നു. ടാപ്പ് ചെയ്തില്ലെങ്കിൽ സ്ക്രീൻ ലോക്ക് ആകും.</string>
+    <string name="mode_audio_desc">ഇടവേളയ്ക്ക് ശേഷം പ്ലേബാക്ക് വെറുതെ നിർത്തുന്നു, സ്ക്രീൻ ഓഫ് ആണെങ്കിലും (സംഗീതം, ഓഡിയോബുക്ക്, പോഡ്കാസ്റ്റ്).</string>
+    <string name="onb_mode_title">ഒരു മോഡ് തിരഞ്ഞെടുക്കുക</string>
+    <string name="title_language">ഭാഷ</string>
+    <string name="lang_system">സിസ്റ്റം ഡിഫോൾട്ട്</string>
+    <string name="btn_start">ആരംഭിക്കുക</string>
+    <string name="btn_stop">നിർത്തുക</string>
+    <string name="btn_support">വികസനത്തെ പിന്തുണയ്ക്കുക</string>
+    <string name="support_no_browser">ലിങ്ക് തുറക്കാൻ ബ്രൗസർ കണ്ടെത്തിയില്ല.</string>
+    <string name="status_running">SleepGuard സജീവമാണ്</string>
+    <string name="status_stopped">SleepGuard നിർത്തി</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">വലത് അരിക്, മധ്യം</string>
+    <string name="pos_left_center">ഇടത് അരിക്, മധ്യം</string>
+    <string name="pos_top_center">മുകൾ അരിക്, മധ്യം</string>
+    <string name="pos_bottom_center">താഴെ അരിക്, മധ്യം</string>
+    <string name="pos_top_right">മുകളിൽ വലത് മൂല</string>
+    <string name="pos_top_left">മുകളിൽ ഇടത് മൂല</string>
+    <string name="pos_bottom_right">താഴെ വലത് മൂല</string>
+    <string name="pos_bottom_left">താഴെ ഇടത് മൂല</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">ഓവർലേ അനുമതി ആവശ്യമാണ്. ദയവായി ക്രമീകരണങ്ങളിൽ നൽകുക.</string>
+    <string name="permission_admin_needed">സ്ക്രീൻ ലോക്ക് ചെയ്യാൻ ഉപകരണ അഡ്മിൻ അനുമതി ആവശ്യമാണ്.</string>
+    <string name="permission_battery_needed">ബട്ടൺ പശ്ചാത്തലത്തിൽ വിശ്വസനീയമായി കാണിക്കാൻ ദയവായി SleepGuard-നായി ബാറ്ററി ഒപ്റ്റിമൈസേഷൻ പ്രവർത്തനരഹിതമാക്കുക.</string>
+    <string name="admin_description">നിങ്ങൾ ഉറങ്ങുമ്പോൾ സ്ക്രീൻ ലോക്ക് ചെയ്യാൻ മാത്രമാണ് (പവർ ബട്ടൺ അമർത്തുന്നതുപോലെ) SleepGuard-ന് ഈ അനുമതി ആവശ്യമുള്ളത്.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">SleepGuard സേവനം</string>
+    <string name="notification_title">SleepGuard സജീവമാണ്</string>
+    <string name="notification_text">ഓരോ %d മിനിറ്റിലും പരിശോധിക്കുന്നു</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">നിങ്ങളുടെ ഭാഷ തിരഞ്ഞെടുക്കുക</string>
+    <string name="onb_welcome_title">SleepGuard-ലേക്ക് സ്വാഗതം</string>
+    <string name="onb_welcome_body">വീഡിയോ കാണുന്നതിനിടെ നിങ്ങൾ ഉറങ്ങിപ്പോയാൽ SleepGuard നിങ്ങളുടെ ഫോൺ ലോക്ക് ചെയ്യുന്നു — അങ്ങനെ രാവിലെയാകുമ്പോഴേക്കും ബാറ്ററി തീരില്ല, സിനിമയിലെ നിങ്ങളുടെ സ്ഥാനം ഒരിക്കലും നഷ്ടപ്പെടില്ല.\n\nനിങ്ങൾ ടാപ്പ് ചെയ്യേണ്ട ഒരു ബട്ടൺ SleepGuard തുടർന്നും കാണിക്കും. ടാപ്പ് ചെയ്തില്ലെങ്കിൽ ഫോൺ ലോക്ക് ആകും. ബട്ടണുകൾ തമ്മിലുള്ള ഇടവേള മിനിറ്റിലും — ടാപ്പ് ചെയ്യാൻ എത്ര സമയമുണ്ടെന്ന് സെക്കൻഡിലും നിങ്ങൾ സജ്ജീകരിക്കുന്നു.</string>
+    <string name="onb_notif_title">അറിയിപ്പ് കാണിക്കുക</string>
+    <string name="onb_notif_body">SleepGuard പശ്ചാത്തലത്തിൽ പ്രവർത്തിക്കുമ്പോൾ അത് സജീവമാണെന്ന് എപ്പോഴും കാണാൻ അറിയിപ്പുകൾ അനുവദിക്കുക.</string>
+    <string name="onb_overlay_title">മറ്റ് ആപ്പുകൾക്ക് മുകളിൽ കാണിക്കുക</string>
+    <string name="onb_overlay_body">SleepGuard നിങ്ങളുടെ വീഡിയോയ്ക്ക് മുകളിൽ ഒരു ചെറിയ ബട്ടൺ കാണിക്കുന്നു. അതിനായി മറ്റ് ആപ്പുകൾക്ക് മുകളിൽ കാണിക്കാൻ അനുമതി വേണം.</string>
+    <string name="onb_overlay_list_hint">നിങ്ങൾ “%1$s” ടാപ്പ് ചെയ്യുമ്പോൾ ആപ്പുകളുടെ ഒരു ലിസ്റ്റ് കാണിച്ചാൽ, SleepGuard-ലേക്ക് സ്ക്രോൾ ചെയ്ത് അവിടെ അനുമതി നൽകുക.</string>
+    <string name="onb_admin_title">സ്ക്രീൻ ലോക്ക് ചെയ്യുക</string>
+    <string name="onb_admin_body">നിങ്ങൾ ഉറങ്ങുമ്പോൾ സ്ക്രീൻ ഓഫ് ചെയ്യാൻ — പവർ ബട്ടൺ പോലെ തന്നെ — SleepGuard-ന് ഉപകരണ അഡ്മിനിസ്ട്രേറ്റർ അനുമതി വേണം. സ്ക്രീൻ ലോക്ക് ചെയ്യാൻ മാത്രമേ ഇത് ഉപയോഗിക്കുന്നുള്ളൂ.</string>
+    <string name="onb_battery_title">വിശ്വസനീയമായി പ്രവർത്തിക്കുക</string>
+    <string name="onb_battery_body">മറ്റൊരു ആപ്പ് മുൻഭാഗത്തായിരിക്കുമ്പോഴും പരിശോധനാ ബട്ടൺ കൃത്യസമയത്ത് കാണിക്കാൻ, ദയവായി ബാറ്ററി ഒപ്റ്റിമൈസേഷൻ അവഗണിക്കാൻ SleepGuard-നെ അനുവദിക്കുക.</string>
+    <string name="onb_done_title">എല്ലാം തയ്യാർ!</string>
+    <string name="onb_done_body">നിങ്ങൾ തയ്യാറാണ്. നിങ്ങളുടെ ഇടവേള സജ്ജീകരിക്കുക, ആരംഭിക്കുക ടാപ്പ് ചെയ്യുക, കണ്ടുകൊണ്ടിരിക്കുക.</string>
+    <string name="onb_grant">നൽകുക</string>
+    <string name="onb_granted">നൽകി</string>
+    <string name="onb_next">അടുത്തത്</string>
+    <string name="onb_back">പിന്നോട്ട്</string>
+    <string name="onb_finish">തുടങ്ങാം</string>
+</resources>

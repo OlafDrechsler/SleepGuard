@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Burmese -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">ကြားကာလ (မိနစ်)</string>
+    <string name="title_timeout">အချိန်ကုန် (စက္ကန့်)</string>
+    <string name="title_position">ခလုတ်တည်နေရာ</string>
+    <string name="title_mode">မုဒ်</string>
+    <string name="hint_interval_video">ခလုတ်ပေါ်လာသည်အထိ</string>
+    <string name="hint_interval_audio">ဖွင့်ခြင်းရပ်သည်အထိ</string>
+    <string name="hint_timeout">ဖန်သားပြင်မလော့ခ်မီ တို့ရန်</string>
+    <string name="mode_video_desc">သင်နိုးနေကြောင်း အတည်ပြုရန် တို့ရမည့် ခလုတ်တစ်ခု ပေါ်လာသည်။ မတို့ပါက ဖန်သားပြင် လော့ခ်ကျသည်။</string>
+    <string name="mode_audio_desc">ကြားကာလပြီးနောက် ဖွင့်ခြင်းသည် ဖန်သားပြင်ပိတ်ထားသော်လည်း ရုတ်တရက်ရပ်သွားသည် (ဂီတ၊ အသံစာအုပ်၊ ပေါ့ဒ်ကာစ်)။</string>
+    <string name="onb_mode_title">မုဒ်တစ်ခုရွေးပါ</string>
+    <string name="title_language">ဘာသာစကား</string>
+    <string name="lang_system">စနစ်မူလ</string>
+    <string name="btn_start">စတင်ပါ</string>
+    <string name="btn_stop">ရပ်ပါ</string>
+    <string name="btn_support">ဖွံ့ဖြိုးတိုးတက်မှုကို ပံ့ပိုးပါ</string>
+    <string name="support_no_browser">လင့်ခ်ဖွင့်ရန် ဘရောက်ဇာ မတွေ့ပါ။</string>
+    <string name="status_running">SleepGuard အလုပ်လုပ်နေသည်</string>
+    <string name="status_stopped">SleepGuard ရပ်ထားသည်</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">ညာဘက်အစွန်း၊ အလယ်</string>
+    <string name="pos_left_center">ဘယ်ဘက်အစွန်း၊ အလယ်</string>
+    <string name="pos_top_center">အပေါ်အစွန်း၊ အလယ်</string>
+    <string name="pos_bottom_center">အောက်အစွန်း၊ အလယ်</string>
+    <string name="pos_top_right">အပေါ်ညာထောင့်</string>
+    <string name="pos_top_left">အပေါ်ဘယ်ထောင့်</string>
+    <string name="pos_bottom_right">အောက်ညာထောင့်</string>
+    <string name="pos_bottom_left">အောက်ဘယ်ထောင့်</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">ထပ်ဆင့်ခွင့်ပြုချက် လိုအပ်သည်။ ကျေးဇူးပြု၍ ဆက်တင်များတွင် ပေးပါ။</string>
+    <string name="permission_admin_needed">ဖန်သားပြင်လော့ခ်ချရန် စက်ပစ္စည်းအက်ဒမင်ခွင့်ပြုချက် လိုအပ်သည်။</string>
+    <string name="permission_battery_needed">ခလုတ်သည် နောက်ခံတွင် ယုံကြည်စိတ်ချစွာ ပေါ်လာစေရန် ကျေးဇူးပြု၍ SleepGuard အတွက် ဘက်ထရီ အကောင်းဆုံးဖြစ်အောင်ပြုလုပ်ခြင်းကို ပိတ်ပါ။</string>
+    <string name="admin_description">SleepGuard သည် ဤခွင့်ပြုချက်ကို သင်အိပ်ပျော်သွားချိန်တွင် ဖန်သားပြင်လော့ခ်ချရန်အတွက်သာ (ပါဝါခလုတ်နှိပ်သကဲ့သို့) လိုအပ်သည်။</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">SleepGuard ဝန်ဆောင်မှု</string>
+    <string name="notification_title">SleepGuard အလုပ်လုပ်နေသည်</string>
+    <string name="notification_text">%d မိနစ်တိုင်း စစ်ဆေးနေသည်</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">သင့်ဘာသာစကားကို ရွေးပါ</string>
+    <string name="onb_welcome_title">SleepGuard မှ ကြိုဆိုပါသည်</string>
+    <string name="onb_welcome_body">ဗီဒီယိုကြည့်ရင်း သင်အိပ်ပျော်သွားချိန်တွင် SleepGuard က သင့်ဖုန်းကို လော့ခ်ချပေးသည် — မနက်ဖြစ်လျှင် ဘက်ထရီမကုန်စေရန်နှင့် ရုပ်ရှင်ထဲက သင့်နေရာကို ဘယ်တော့မှ မဆုံးရှုံးစေရန်။\n\nSleepGuard သည် သင်တို့ရမည့် ခလုတ်ကို ဆက်လက်ပြသနေမည်။ မတို့ပါက ဖုန်း လော့ခ်ကျသည်။ ခလုတ်များအကြား ကြားကာလကို မိနစ်ဖြင့် — တို့ရန် အချိန်မည်မျှရှိသည်ကို စက္ကန့်ဖြင့် သတ်မှတ်သည်။</string>
+    <string name="onb_notif_title">အကြောင်းကြားချက်ပြပါ</string>
+    <string name="onb_notif_body">SleepGuard သည် နောက်ခံတွင် အလုပ်လုပ်နေစဉ် အလုပ်လုပ်နေကြောင်း အမြဲမြင်နိုင်ရန် အကြောင်းကြားချက်များကို ခွင့်ပြုပါ။</string>
+    <string name="onb_overlay_title">အခြားအက်ပ်များပေါ်တွင် ပြပါ</string>
+    <string name="onb_overlay_body">SleepGuard သည် သင့်ဗီဒီယိုပေါ်တွင် ခလုတ်သေးသေးတစ်ခု ပြသည်။ ထို့အတွက် အခြားအက်ပ်များပေါ်တွင် ပြသရန် ခွင့်ပြုချက် လိုအပ်သည်။</string>
+    <string name="onb_overlay_list_hint">“%1$s” ကို တို့ပြီး အက်ပ်စာရင်းပေါ်လာပါက SleepGuard သို့ ဆွဲ၍ ထိုနေရာတွင် ခွင့်ပြုချက်ပေးပါ။</string>
+    <string name="onb_admin_title">ဖန်သားပြင်လော့ခ်ချပါ</string>
+    <string name="onb_admin_body">သင်အိပ်ပျော်သွားချိန်တွင် ဖန်သားပြင်ပိတ်ရန် — ပါဝါခလုတ်ကဲ့သို့ပင် — SleepGuard သည် စက်ပစ္စည်းအုပ်ချုပ်သူ ခွင့်ပြုချက် လိုအပ်သည်။ ဖန်သားပြင်လော့ခ်ချရန်သာ အသုံးပြုသည်။</string>
+    <string name="onb_battery_title">ယုံကြည်စိတ်ချစွာ လုပ်ဆောင်ပါ</string>
+    <string name="onb_battery_body">အခြားအက်ပ်တစ်ခု ရှေ့တွင်ရှိနေစဉ် စစ်ဆေးရေးခလုတ် အချိန်မီ ပေါ်လာစေရန် ကျေးဇူးပြု၍ SleepGuard ကို ဘက်ထရီ အကောင်းဆုံးဖြစ်အောင်ပြုလုပ်ခြင်းကို လျစ်လျူရှုရန် ခွင့်ပြုပါ။</string>
+    <string name="onb_done_title">အားလုံးအဆင်သင့်!</string>
+    <string name="onb_done_body">သင်အဆင်သင့်ဖြစ်ပြီ။ သင့်ကြားကာလကို သတ်မှတ်ပါ၊ စတင်ပါ ကို တို့ပြီး ဆက်ကြည့်ပါ။</string>
+    <string name="onb_grant">ပေးပါ</string>
+    <string name="onb_granted">ပေးပြီး</string>
+    <string name="onb_next">နောက်တစ်ခု</string>
+    <string name="onb_back">နောက်သို့</string>
+    <string name="onb_finish">စတင်ကြစို့</string>
+</resources>

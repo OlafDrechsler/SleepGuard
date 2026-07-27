@@ -1,0 +1,50 @@
+Madalas ka bang nakakatulog habang nanonood ng video o nakikinig ng musika sa telepono? Sinisiguro ng SleepGuard na hindi tumatakbo ang device mo buong gabi.
+
+Sa pagitang pipiliin mo, may lilitaw na maliit na pulang bilog sa ibabaw ng kahit anong pinapanood mo. I-tap ito at magpapatuloy ang playback nang normal. Kung hindi mo ito ma-tap sa loob ng ilang segundo - dahil nakatulog ka na - ila-lock ng SleepGuard ang screen, tulad ng pagpindot sa power button. Hihinto ang video mo at protektado ang telepono mo sa natitirang gabi.
+
+May Audio mode din para sa musika, audiobook at podcast: sa halip na button, gumagana ang SleepGuard bilang simpleng sleep timer na humihinto sa playback pagkatapos ng piniling pagitan - kahit naka-off ang screen.
+
+BAKIT MO ITO KAILANGAN
+
+* YouTube at iba pang app na may autoplay: Kung wala ang SleepGuard, isang video ang magsisimula ng susunod at susunod ... hanggang umaga. Sa pinakamasama, mauubos ang baterya at hindi na tutunog ang alarm mo kapag kailangan mo. Pinuputol ng SleepGuard ang kadena pagtigil mong tumugon.
+
+* Netflix, Prime Video at iba pang streaming app: Nakakatulog ka sa gitna ng episode at nagigising nang hindi alam kung saan ka nakaidlip. Nasasayang ang oras mo sa pag-scrub pabalik para hanapin ang lugar - minsan pinapanood ang mahabang ad nang paulit-ulit. Nila-lock ng SleepGuard ang screen mismo kapag hindi ka tumugon, kaya alam ng streaming app mo kung saan magpapatuloy.
+
+PAANO ITO GUMAGANA
+
+1. Itakda kung gaano kadalas lilitaw ang check button (hal. bawat 5 minuto).
+2. Itakda kung ilang segundo ang mayroon ka para tumugon bago mag-lock ang screen (hal. 30 segundo).
+3. Piliin kung saan sa screen lilitaw ang button.
+4. Simulan ang SleepGuard at magpatuloy sa panonood.
+
+MGA FEATURE
+
+* Dalawang mode: Video (wake-check button sa ibabaw ng kahit anong app) at Audio (sleep timer para sa musika, audiobook at podcast, gumagana kahit naka-off ang screen)
+* Nako-adjust na pagitan at oras ng pagtugon
+* Walong posisyon ng button na mapagpipilian
+* Maaasahang timing kahit sa background (gumagamit ng system alarm)
+* Ganap na libre, walang ad, walang tracking, walang account
+
+PRIVACY
+
+Ang SleepGuard ay WALANG anumang internet permission. Hindi ito makakapagpadala o makakatanggap ng anumang data. Dalawang bagay lang ang ginagawa nito: magpakita ng button at mag-lock ng screen. Wala itong kinokolektang anuman.
+
+PALIWANAG SA MGA PERMISSION
+
+* Display over other apps: para ipakita ang pulang bilog sa ibabaw ng video mo.
+* Device admin (screen lock lang): para i-lock ang screen tulad ng power button.
+* Foreground service at exact alarm: para lumitaw sa tamang oras ang check button.
+* Ignore battery optimization: para gumana pa rin nang maayos ang button habang may ibang app sa foreground.
+* Notifications (Android 13+): para ipakita ang tuluy-tuloy na "SleepGuard is active" na notification.
+
+OPEN SOURCE
+
+Ang SleepGuard ay libreng software sa ilalim ng GNU General Public License v3. Available ang buong source code para masuri ng sinuman kung ano talaga ang ginagawa ng app: https://github.com/OlafDrechsler/SleepGuard
+
+SUPORTA
+
+Libre ang SleepGuard at mananatiling libre. Kung nakakatulong ito sa iyo, maaari mong suportahan ang developer nito sa pamamagitan ng boluntaryong donasyon mula mismo sa app. Sadyang walang kapalit - isa lang itong pasasalamat.
+
+ANG IDEYA / ANG PANGALAN
+
+Ang ideya ng app ay nagmula sa safety system na ginagamit sa mga tren. Sa cab ng driver, may button na kailangang pindutin ng driver sa regular na pagitan, kung hindi ay awtomatikong hihinto ang tren. Sa pagpindot sa button, kinukumpirma ng driver na gising siya. Sa palasak na tawag, ang button na ito ay tinatawag na "Sistemang Awtomatikong Papatay kapag Walang Kilos" (dead man's switch), kaya tinawag ding "SleepGuard - dead man's switch" ang app.

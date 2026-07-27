@@ -47,4 +47,4 @@ O SleepGuard é gratuito e continuará a ser gratuito. Se o ajudar, pode apoiar 
 
 A IDÉIA / O NOME
 
-A ideia surge de um sistema de segurança ferroviária: na cabina do maquinista, é necessário premir um botão a intervalos regulares, caso contrário o comboio pára automaticamente — confirmando que o maquinista está acordado. Coloquialmente, isto é um «interruptor do homem morto», e por isso a aplicação também se chama «SleepGuard - homem morto».
+A ideia surge de um sistema de segurança ferroviária: na cabina do maquinista, é necessário premir um botão a intervalos regulares, caso contrário o comboio pára automaticamente — confirmando que o maquinista está acordado. Coloquialmente, isto é um «interruptor do homem morto», e por isso a aplicação também se chama «SleepGuard - i. do homem morto».

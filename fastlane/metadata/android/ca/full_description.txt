@@ -47,4 +47,4 @@ SleepGuard és gratuïta i ho continuarà sent. Si us és útil, podeu donar sup
 
 LA IDEA / EL NOM
 
-La idea de l'aplicació prové d'un sistema de seguretat que s'utilitza als trens. A la cabina del maquinista, hi ha un botó que aquest ha de prémer a intervals regulars; si no ho fa, el tren s'atura automàticament. En prémer el botó, el maquinista confirma que està despert. Col·loquialment, a aquest botó se l'anomena "interruptor d'home mort", i per això l'aplicació també es diu "SleepGuard – interruptor d'home mort".
+La idea de l'aplicació prové d'un sistema de seguretat que s'utilitza als trens. A la cabina del maquinista, hi ha un botó que aquest ha de prémer a intervals regulars; si no ho fa, el tren s'atura automàticament. En prémer el botó, el maquinista confirma que està despert. Col·loquialment, a aquest botó se l'anomena "interruptor d'home mort", i per això l'aplicació també es diu "SleepGuard – int. d'home mort".

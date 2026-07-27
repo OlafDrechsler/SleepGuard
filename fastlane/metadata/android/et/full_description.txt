@@ -47,4 +47,4 @@ SleepGuard on tasuta ja jääb tasuta. Kui see teile abiks on, võite toetada se
 
 IDEED / NIMI
 
-Rakenduse idee pärineb rongides kasutatavast ohutussüsteemist. Juhi kabiinis on nupp, mida juht peab regulaarsete vahedega vajutama, vastasel juhul peatub rong automaatselt. Nuppu vajutades kinnitab juht, et ta on ärkvel. Kõnekeeles nimetatakse seda nuppu „surnud mehe lülitiks“ ja seetõttu kannab rakendus nime „SleepGuard - surnumehe lüliti“. 
+Rakenduse idee pärineb rongides kasutatavast ohutussüsteemist. Juhi kabiinis on nupp, mida juht peab regulaarsete vahedega vajutama, vastasel juhul peatub rong automaatselt. Nuppu vajutades kinnitab juht, et ta on ärkvel. Kõnekeeles nimetatakse seda nuppu „surnumehe lüliti“ ja seetõttu kannab rakendus nime „SleepGuard - surnumehe lüliti“.

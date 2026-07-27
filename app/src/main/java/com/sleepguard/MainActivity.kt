@@ -30,6 +30,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
@@ -59,6 +60,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -118,9 +120,10 @@ class MainActivity : AppCompatActivity() {
         private const val KEY_LANG_INDEX = "language_index"
         private const val KEY_WELCOME_VERSION = "welcome_version"
         // Erhoehen, um nach einem Update den Welcome-Flow (v.a. die Sprachauswahl)
-        // einmalig erneut zu erzwingen. 11 = 20 neue Sprachen + alphabetische
-        // Sortierung: Bestandsnutzer sollen die neue Auswahl praesentiert bekommen.
-        private const val WELCOME_VERSION = 11
+        // einmalig erneut zu erzwingen. 12 = 25 neue Sprachen + komplette
+        // alphabetische Neu-Einsortierung: dadurch aendern sich die Indizes, daher
+        // muessen Bestandsnutzer die Sprachauswahl erneut praesentiert bekommen.
+        private const val WELCOME_VERSION = 12
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -428,8 +431,13 @@ class MainActivity : AppCompatActivity() {
 // CJK, Koreanisch). WICHTIG: Der In-App-Umschalter speichert den LISTEN-INDEX
 // (KEY_LANG_INDEX), nicht den Tag. Wird die Reihenfolge geaendert, waehlen
 // bestehende Nutzer ihre Sprache ggf. neu — bewusst in Kauf genommen.
+// Skript-Gruppen in Unicode-Block-Reihenfolge; innerhalb jeder Gruppe alphabetisch
+// nach dem nativen Namen sortiert. Der Tag muss zum res/values-<tag>-Ordner passen
+// (Android normalisiert Alt-Codes automatisch: he→iw, id→in).
 private val languageEntries: List<Pair<String, String>> = listOf(
     "" to "System",
+    // Lateinisch
+    "az" to "Azərbaycan",
     "ca" to "Català",
     "cs" to "Čeština",
     "da" to "Dansk",
@@ -437,11 +445,14 @@ private val languageEntries: List<Pair<String, String>> = listOf(
     "et" to "Eesti",
     "en" to "English",
     "es" to "Español",
+    "eu" to "Euskara",
+    "fil" to "Filipino",
     "fr" to "Français",
     "ga" to "Gaeilge",
     "gl" to "Galego",
     "hr" to "Hrvatski",
     "id" to "Indonesia",
+    "zu" to "isiZulu",
     "is" to "Íslenska",
     "it" to "Italiano",
     "sw" to "Kiswahili",
@@ -449,11 +460,13 @@ private val languageEntries: List<Pair<String, String>> = listOf(
     "lt" to "Lietuvių",
     "hu" to "Magyar",
     "mt" to "Malti",
+    "ms" to "Melayu",
     "nl" to "Nederlands",
     "nb" to "Norsk",
     "pl" to "Polski",
     "pt" to "Português",
     "ro" to "Română",
+    "rm" to "Rumantsch",
     "sq" to "Shqip",
     "sk" to "Slovenčina",
     "sl" to "Slovenščina",
@@ -461,19 +474,59 @@ private val languageEntries: List<Pair<String, String>> = listOf(
     "sv" to "Svenska",
     "vi" to "Tiếng Việt",
     "tr" to "Türkçe",
+    // Griechisch
     "el" to "Ελληνικά",
+    // Kyrillisch
+    "be" to "Беларуская",
     "bg" to "Български",
+    "ky" to "Кыргызча",
+    "kk" to "Қазақ",
     "mk" to "Македонски",
+    "mn" to "Монгол",
     "ru" to "Русский",
     "sr" to "Српски",
     "uk" to "Українська",
+    // Armenisch
+    "hy" to "Հայերեն",
+    // Hebräisch
+    "he" to "עברית",
+    // Arabisch
     "ur" to "اردو",
     "ar" to "العربية",
+    "fa" to "فارسی",
+    // Devanagari
+    "ne" to "नेपाली",
     "mr" to "मराठी",
     "hi" to "हिन्दी",
+    // Bengali
     "bn" to "বাংলা",
+    // Gurmukhi
+    "pa" to "ਪੰਜਾਬੀ",
+    // Gujarati
+    "gu" to "ગુજરાતી",
+    // Tamil
     "ta" to "தமிழ்",
+    // Telugu
     "te" to "తెలుగు",
+    // Kannada
+    "kn" to "ಕನ್ನಡ",
+    // Malayalam
+    "ml" to "മലയാളം",
+    // Singhalesisch
+    "si" to "සිංහල",
+    // Thai
+    "th" to "ไทย",
+    // Laotisch
+    "lo" to "ລາວ",
+    // Birmanisch
+    "my" to "မြန်မာ",
+    // Georgisch
+    "ka" to "ქართული",
+    // Amharisch
+    "am" to "አማርኛ",
+    // Khmer
+    "km" to "ខ្មែរ",
+    // CJK
     "zh-CN" to "中文 (简体)",
     "zh-TW" to "中文 (繁體)",
     "zh-HK" to "中文 (香港)",
@@ -673,6 +726,10 @@ private fun DropdownField(
     onSelect: (Int) -> Unit
 ) {
     var expanded by remember { mutableStateOf(false) }
+    // Menuehoehe begrenzen: bei ~50 Sprachen fuellt das Menue sonst den ganzen
+    // Bildschirm und die unterste Zeile wird am Rand abgeschnitten. 60 % der
+    // Bildschirmhoehe laesst oben/unten einen Rand -> sauber scrollbar.
+    val maxMenuHeight = (LocalConfiguration.current.screenHeightDp * 0.6f).dp
     Column(modifier = Modifier.fillMaxWidth()) {
         Text(text = label, style = MaterialTheme.typography.labelLarge)
         Spacer(Modifier.height(8.dp))
@@ -687,7 +744,11 @@ private fun DropdownField(
                     textAlign = TextAlign.Start
                 )
             }
-            DropdownMenu(expanded = expanded, onDismissRequest = { expanded = false }) {
+            DropdownMenu(
+                expanded = expanded,
+                onDismissRequest = { expanded = false },
+                modifier = Modifier.heightIn(max = maxMenuHeight)
+            ) {
                 options.forEachIndexed { index, option ->
                     DropdownMenuItem(
                         text = { Text(option) },

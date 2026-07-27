@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Belarusian -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">Інтэрвал (хвіліны)</string>
+    <string name="title_timeout">Таймаут (секунды)</string>
+    <string name="title_position">Пазіцыя кнопкі</string>
+    <string name="title_mode">Рэжым</string>
+    <string name="hint_interval_video">пакуль не з\'явіцца кнопка</string>
+    <string name="hint_interval_audio">пакуль прайграванне не спыніцца</string>
+    <string name="hint_timeout">каб націснуць, перш чым экран заблакуецца</string>
+    <string name="mode_video_desc">З\'яўляецца кнопка, якую вы націскаеце, каб пацвердзіць, што не спіце. Калі не націснеце, экран блакуецца.</string>
+    <string name="mode_audio_desc">Прайграванне проста спыняецца пасля інтэрвалу, нават з выключаным экранам (музыка, аўдыякнігі, падкасты).</string>
+    <string name="onb_mode_title">Выберыце рэжым</string>
+    <string name="title_language">Мова</string>
+    <string name="lang_system">Сістэмная прадвызначаная</string>
+    <string name="btn_start">Пуск</string>
+    <string name="btn_stop">Стоп</string>
+    <string name="btn_support">Падтрымаць распрацоўку</string>
+    <string name="support_no_browser">Не знойдзены браўзер, каб адкрыць спасылку.</string>
+    <string name="status_running">SleepGuard актыўны</string>
+    <string name="status_stopped">SleepGuard спынены</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">Правы край, цэнтр</string>
+    <string name="pos_left_center">Левы край, цэнтр</string>
+    <string name="pos_top_center">Верхні край, цэнтр</string>
+    <string name="pos_bottom_center">Ніжні край, цэнтр</string>
+    <string name="pos_top_right">Верхні правы кут</string>
+    <string name="pos_top_left">Верхні левы кут</string>
+    <string name="pos_bottom_right">Ніжні правы кут</string>
+    <string name="pos_bottom_left">Ніжні левы кут</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">Патрэбны дазвол на накладанне. Калі ласка, дайце яго ў Наладах.</string>
+    <string name="permission_admin_needed">Для блакіроўкі экрана патрэбны дазвол адміністратара прылады.</string>
+    <string name="permission_battery_needed">Калі ласка, адключыце аптымізацыю акумулятара для SleepGuard, каб кнопка надзейна з\'яўлялася ў фоне.</string>
+    <string name="admin_description">SleepGuard патрабуе гэты дазвол выключна для блакіроўкі экрана (як націск кнопкі сілкавання), калі вы засынаеце.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">Служба SleepGuard</string>
+    <string name="notification_title">SleepGuard актыўны</string>
+    <string name="notification_text">Праверка кожныя %d хв</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">Выберыце сваю мову</string>
+    <string name="onb_welcome_title">Сардэчна запрашаем у SleepGuard</string>
+    <string name="onb_welcome_body">SleepGuard блакіруе ваш тэлефон, калі вы засынаеце падчас прагляду відэа — каб да раніцы акумулятар не разрадзіўся і вы ніколі не згубілі сваё месца ў фільме.\n\nSleepGuard будзе працягваць паказваць вам кнопку, якую трэба націснуць. Калі вы яе не націснеце, тэлефон заблакуецца. Вы задаяце інтэрвал паміж кнопкамі ў хвілінах — і колькі часу ў вас ёсць на націск, у секундах.</string>
+    <string name="onb_notif_title">Паказваць апавяшчэнне</string>
+    <string name="onb_notif_body">Дазвольце апавяшчэнні, каб вы заўсёды бачылі, што SleepGuard актыўны, пакуль ён працуе ў фоне.</string>
+    <string name="onb_overlay_title">Паказваць па-над іншымі праграмамі</string>
+    <string name="onb_overlay_body">SleepGuard паказвае маленькую кнопку па-над вашым відэа. Для гэтага яму патрэбны дазвол на адлюстраванне па-над іншымі праграмамі.</string>
+    <string name="onb_overlay_list_hint">Калі вы націснеце «%1$s» і з\'явіцца спіс праграм, прагартайце да SleepGuard і дайце дазвол там.</string>
+    <string name="onb_admin_title">Заблакаваць экран</string>
+    <string name="onb_admin_body">Каб выключаць экран, калі вы засынаеце — гэтак жа, як кнопка сілкавання — SleepGuard патрэбны дазвол адміністратара прылады. Ён выкарыстоўваецца толькі для блакіроўкі экрана.</string>
+    <string name="onb_battery_title">Працаваць надзейна</string>
+    <string name="onb_battery_body">Каб кнопка праверкі своечасова з\'яўлялася, пакуль іншая праграма на пярэднім плане, калі ласка, дазвольце SleepGuard ігнараваць аптымізацыю акумулятара.</string>
+    <string name="onb_done_title">Усё гатова!</string>
+    <string name="onb_done_body">Вы гатовы. Задайце інтэрвал, націсніце Пуск і працягвайце глядзець.</string>
+    <string name="onb_grant">Даць</string>
+    <string name="onb_granted">Дадзена</string>
+    <string name="onb_next">Далей</string>
+    <string name="onb_back">Назад</string>
+    <string name="onb_finish">Пачаць</string>
+</resources>

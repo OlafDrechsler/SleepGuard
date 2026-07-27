@@ -47,4 +47,4 @@ SleepGuard je besplatan i ostat će besplatan. Ako vam pomaže, možete podržat
 
 IDEJA / IMENO
 
-Ideja za aplikaciju potječe iz sigurnosnog sustava koji se koristi u vlakovima. U kabini vozača nalazi se gumb koji vozač mora pritisknuti u redovitim intervalima, inače vlak automatski staje. Pritiskom na gumb vozač potvrđuje da je budan. U kolokvijalnom govoru taj se gumb naziva "prekidač mrtvog čovjeka", pa se aplikacija također naziva "SleepGuard - budnik". 
+Ideja za aplikaciju potječe iz sigurnosnog sustava koji se koristi u vlakovima. U kabini vozača nalazi se gumb koji vozač mora pritisknuti u redovitim intervalima, inače vlak automatski staje. Pritiskom na gumb vozač potvrđuje da je budan. U kolokvijalnom govoru taj se gumb naziva "prekidač mrtvog čovjeka", pa se aplikacija također naziva "SleepGuard - prekidač mrtvog".

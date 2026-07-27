@@ -47,4 +47,4 @@ SleepGuard ni programu ya bure na itaendelea kuwa ya bure. Ikiwa inakusaidia, un
 
 WAZO / JINA
 
-Wazo la programu hii linatokana na mfumo wa usalama unaotumika kwenye treni. Ndani ya kabini ya dereva, kuna kitufe ambacho dereva lazima akibonyeze kwa vipindi vya kawaida, la sivyo treni itasimama kiotomatiki. Kwa kubonyeza kitufe hicho, dereva anathibitisha kuwa yuko macho. Kwa lahaja ya kawaida, kitufe hiki huitwa "swichi ya mtu aliyekufa," na hivyo basi programu pia inaitwa "SleepGuard – swichi ya mtu aliyekufa."
+Wazo la programu hii linatokana na mfumo wa usalama unaotumika kwenye treni. Ndani ya kabini ya dereva, kuna kitufe ambacho dereva lazima akibonyeze kwa vipindi vya kawaida, la sivyo treni itasimama kiotomatiki. Kwa kubonyeza kitufe hicho, dereva anathibitisha kuwa yuko macho. Kwa lahaja ya kawaida, kitufe hiki huitwa "swichi ya mtu aliyekufa" (dead man's switch), na hivyo basi programu pia inaitwa "SleepGuard – dead man's switch".

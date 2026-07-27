@@ -1,0 +1,50 @@
+Telefonda video izləyərkən və ya musiqi dinləyərkən tez-tez yuxuya gedirsiniz? SleepGuard cihazınızın bütün gecə işləməməsini təmin edir.
+
+Seçdiyiniz aralıqda izlədiyiniz şeyin üstündə kiçik qırmızı dairə görünür. Ona toxunsanız, oxutma normal davam edir. Bir neçə saniyə ərzində ona toxunmasanız - çünki yuxuya getmisiniz - SleepGuard ekranı kilidləyir, tıpkı güc düyməsinə basmaq kimi. Videonuz dayanır və telefonunuz gecənin qalanı üçün qorunur.
+
+Musiqi, audiokitab və podkastlar üçün Audio rejimi də var: düymə əvəzinə SleepGuard sadə yuxu taymeri kimi işləyir və seçdiyiniz aralıqdan sonra oxutmanı dayandırır - ekran sönülü olsa belə.
+
+NİYƏ LAZIMDIR
+
+* YouTube və avtomatik oxutmalı digər tətbiqlər: SleepGuard olmadan bir video növbətini, o da növbətini başladır ... səhərə qədər. Ən pis halda batareya boşalır və zəngli saatınız lazım olanda çala bilmir. Siz cavab verməyi dayandıran kimi SleepGuard bu zənciri qırır.
+
+* Netflix, Prime Video və digər striminq tətbiqləri: Epizodun ortasında yuxuya gedirsiniz və harada mürgülədiyinizi bilmədən oyanırsınız. Yeri tapmaq üçün geri sarıyaraq vaxt itirirsiniz - bəzən uzun reklamları təkrar-təkrar izləyirsiniz. SleepGuard cavab vermədiyiniz anda ekranı kilidləyir ki, striminq tətbiqiniz haradan davam edəcəyini bilsin.
+
+NECƏ İŞLƏYİR
+
+1. Yoxlama düyməsinin nə qədər tez-tez görünəcəyini təyin edin (məs. hər 5 dəqiqədən bir).
+2. Ekran kilidlənmədən əvvəl cavab vermək üçün neçə saniyəniz olduğunu təyin edin (məs. 30 saniyə).
+3. Düymənin ekranda harada görünəcəyini seçin.
+4. SleepGuard-ı başladın və izləməyə davam edin.
+
+XÜSUSİYYƏTLƏR
+
+* İki rejim: Video (istənilən tətbiqin üstündə oyanma-yoxlama düyməsi) və Audio (musiqi, audiokitab və podkastlar üçün yuxu taymeri, ekran sönülü olanda da işləyir)
+* Tənzimlənən aralıq və reaksiya vaxtı
+* Seçmək üçün səkkiz düymə mövqeyi
+* Arxa planda da etibarlı vaxtlama (sistem zəngindən istifadə edir)
+* Tamamilə pulsuz, reklamsız, izləmə yox, hesab yox
+
+MƏXFİLİK
+
+SleepGuard-ın ÜMUMİYYƏTLƏ internet icazəsi yoxdur. O, heç bir məlumat göndərə və ya ala bilməz. Yalnız iki şey edir: düymə göstərir və ekranı kilidləyir. Heç nə toplamır.
+
+İCAZƏLƏRİN İZAHI
+
+* Digər tətbiqlərin üstündə göstərmə: videonuzun üstündə qırmızı dairəni göstərmək üçün.
+* Cihaz administratoru (yalnız ekran kilidi): ekranı güc düyməsi kimi kilidləmək üçün.
+* Ön plan xidməti və dəqiq zəng: yoxlama düyməsinin vaxtında görünməsi üçün.
+* Batareya optimallaşdırmasını gözardı et: başqa tətbiq ön planda olarkən də düymənin etibarlı işləməsi üçün.
+* Bildirişlər (Android 13+): davamlı "SleepGuard aktivdir" bildirişini göstərmək üçün.
+
+AÇIQ MƏNBƏ
+
+SleepGuard GNU General Public License v3 altında pulsuz proqram təminatıdır. Tam mənbə kodu əlçatandır ki, hər kəs tətbiqin nə etdiyini dəqiq yoxlaya bilsin: https://github.com/OlafDrechsler/SleepGuard
+
+DƏSTƏK
+
+SleepGuard pulsuzdur və pulsuz qalacaq. Sizə kömək edirsə, tətbiqin içindən könüllü ianə ilə tərtibatçını dəstəkləyə bilərsiniz. Əvəzində bilərəkdən heç nə verilmir - bu sadəcə təşəkkürdür.
+
+İDEYA / AD
+
+Tətbiqin ideyası qatarlarda istifadə olunan təhlükəsizlik sistemindən gəlir. Sürücü kabinəsində sürücünün müntəzəm aralıqlarla basmalı olduğu bir düymə var, əks halda qatar avtomatik dayanır. Düyməni basmaqla sürücü oyaq olduğunu təsdiqləyir. Xalq arasında bu düymə "Oyaqlıq düyməsi" adlanır və buna görə tətbiq də "SleepGuard - Oyaqlıq düyməsi" adlanır.

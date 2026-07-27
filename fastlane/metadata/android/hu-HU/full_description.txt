@@ -47,4 +47,4 @@ A SleepGuard ingyenes, és az is marad. Ha hasznosnak találod, az alkalmazáson
 
 AZ ÖTLET / A NÉV
 
-Az alkalmazás ötlete a vonatokon használt biztonsági rendszerből származik. A mozdonyvezető fülkéjében van egy gomb, amelyet a mozdonyvezetőnek rendszeres időközönként meg kell nyomnia, különben a vonat automatikusan leáll. A gomb megnyomásával a mozdonyvezető megerősíti, hogy ébren van. Köznyelvben ezt a gombot „halott ember kapcsolójának” nevezik, ezért az alkalmazás neve is „SleepGuard - éberségi”. 
+Az alkalmazás ötlete a vonatokon használt biztonsági rendszerből származik. A mozdonyvezető fülkéjében van egy gomb, amelyet a mozdonyvezetőnek rendszeres időközönként meg kell nyomnia, különben a vonat automatikusan leáll. A gomb megnyomásával a mozdonyvezető megerősíti, hogy ébren van. Köznyelvben ezt a gombot „Holtemberkapcsoló” nevezik, ezért az alkalmazás neve is „SleepGuard - Holtemberkapcsoló”.

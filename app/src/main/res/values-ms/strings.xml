@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Malay -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">Selang (minit)</string>
+    <string name="title_timeout">Tamat masa (saat)</string>
+    <string name="title_position">Kedudukan butang</string>
+    <string name="title_mode">Mod</string>
+    <string name="hint_interval_video">sehingga butang muncul</string>
+    <string name="hint_interval_audio">sehingga main balik terhenti</string>
+    <string name="hint_timeout">untuk diketik sebelum skrin dikunci</string>
+    <string name="mode_video_desc">Satu butang muncul yang anda ketik untuk mengesahkan anda berjaga. Jika tidak, skrin akan dikunci.</string>
+    <string name="mode_audio_desc">Main balik hanya berhenti selepas selang, walaupun skrin dimatikan (muzik, buku audio, podcast).</string>
+    <string name="onb_mode_title">Pilih satu mod</string>
+    <string name="title_language">Bahasa</string>
+    <string name="lang_system">Lalai sistem</string>
+    <string name="btn_start">Mula</string>
+    <string name="btn_stop">Henti</string>
+    <string name="btn_support">Sokong pembangunan</string>
+    <string name="support_no_browser">Tiada pelayar ditemui untuk membuka pautan.</string>
+    <string name="status_running">SleepGuard aktif</string>
+    <string name="status_stopped">SleepGuard dihentikan</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">Tepi kanan, tengah</string>
+    <string name="pos_left_center">Tepi kiri, tengah</string>
+    <string name="pos_top_center">Tepi atas, tengah</string>
+    <string name="pos_bottom_center">Tepi bawah, tengah</string>
+    <string name="pos_top_right">Sudut kanan atas</string>
+    <string name="pos_top_left">Sudut kiri atas</string>
+    <string name="pos_bottom_right">Sudut kanan bawah</string>
+    <string name="pos_bottom_left">Sudut kiri bawah</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">Kebenaran tindanan diperlukan. Sila berikan dalam Tetapan.</string>
+    <string name="permission_admin_needed">Kebenaran Pentadbir Peranti diperlukan untuk mengunci skrin.</string>
+    <string name="permission_battery_needed">Sila lumpuhkan pengoptimuman bateri untuk SleepGuard supaya butang muncul dengan boleh dipercayai di latar belakang.</string>
+    <string name="admin_description">SleepGuard memerlukan kebenaran ini semata-mata untuk mengunci skrin (seperti menekan butang kuasa) apabila anda tertidur.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">Perkhidmatan SleepGuard</string>
+    <string name="notification_title">SleepGuard aktif</string>
+    <string name="notification_text">Menyemak setiap %d minit</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">Pilih bahasa anda</string>
+    <string name="onb_welcome_title">Selamat datang ke SleepGuard</string>
+    <string name="onb_welcome_body">SleepGuard mengunci telefon anda apabila anda tertidur semasa menonton video — supaya bateri tidak kehabisan menjelang pagi dan anda tidak pernah hilang tempat anda dalam filem.\n\nSleepGuard akan terus menunjukkan butang yang perlu anda ketik. Jika anda tidak mengetiknya, telefon akan dikunci. Anda menetapkan selang antara butang dalam minit — dan berapa lama masa anda untuk mengetik, dalam saat.</string>
+    <string name="onb_notif_title">Tunjukkan pemberitahuan</string>
+    <string name="onb_notif_body">Benarkan pemberitahuan supaya anda sentiasa dapat melihat SleepGuard aktif semasa ia berjalan di latar belakang.</string>
+    <string name="onb_overlay_title">Tunjukkan di atas apl lain</string>
+    <string name="onb_overlay_body">SleepGuard menunjukkan butang kecil di atas video anda. Untuk itu, ia memerlukan kebenaran untuk dipaparkan di atas apl lain.</string>
+    <string name="onb_overlay_list_hint">Jika anda mengetik “%1$s” dan senarai apl muncul, tatal ke SleepGuard dan berikan kebenaran di sana.</string>
+    <string name="onb_admin_title">Kunci skrin</string>
+    <string name="onb_admin_body">Untuk mematikan skrin apabila anda tertidur — sama seperti butang kuasa — SleepGuard memerlukan kebenaran pentadbir peranti. Ia digunakan hanya untuk mengunci skrin.</string>
+    <string name="onb_battery_title">Berjalan dengan boleh dipercayai</string>
+    <string name="onb_battery_body">Supaya butang semakan masih muncul tepat pada masanya semasa apl lain di latar depan, sila benarkan SleepGuard mengabaikan pengoptimuman bateri.</string>
+    <string name="onb_done_title">Semua sedia!</string>
+    <string name="onb_done_body">Anda sudah bersedia. Tetapkan selang anda, ketik Mula, dan teruskan menonton.</string>
+    <string name="onb_grant">Berikan</string>
+    <string name="onb_granted">Diberikan</string>
+    <string name="onb_next">Seterusnya</string>
+    <string name="onb_back">Kembali</string>
+    <string name="onb_finish">Mula sekarang</string>
+</resources>

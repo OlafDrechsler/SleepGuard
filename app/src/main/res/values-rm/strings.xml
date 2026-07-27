@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Romansh -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">Interval (minutas)</string>
+    <string name="title_timeout">Temp limit (secundas)</string>
+    <string name="title_position">Posiziun dal buttun</string>
+    <string name="title_mode">Modus</string>
+    <string name="hint_interval_video">fin ch\'il buttun cumpara</string>
+    <string name="hint_interval_audio">fin che la reproducziun sa ferma</string>
+    <string name="hint_timeout">per smaccar avant ch\'il visur sa bloccheschia</string>
+    <string name="mode_video_desc">Ün buttun cumpara che Vus smaccais per confermar ch\'i essas svegl. Sche betg, sa bloccheschia il visur.</string>
+    <string name="mode_audio_desc">La reproducziun sa ferma simplamain suenter l\'interval, era cun il visur stizzà (musica, cudeschs audio, podcasts).</string>
+    <string name="onb_mode_title">Tscherner ün modus</string>
+    <string name="title_language">Lingua</string>
+    <string name="lang_system">Standard dal sistem</string>
+    <string name="btn_start">Cumenzar</string>
+    <string name="btn_stop">Fermar</string>
+    <string name="btn_support">Sustegnair il svilup</string>
+    <string name="support_no_browser">Nagin navigatur chattà per avrir la colliaziun.</string>
+    <string name="status_running">SleepGuard è activ</string>
+    <string name="status_stopped">SleepGuard è fermà</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">Ur dretg, center</string>
+    <string name="pos_left_center">Ur sanester, center</string>
+    <string name="pos_top_center">Ur sura, center</string>
+    <string name="pos_bottom_center">Ur sut, center</string>
+    <string name="pos_top_right">Chantun sura dretg</string>
+    <string name="pos_top_left">Chantun sura sanester</string>
+    <string name="pos_bottom_right">Chantun sut dretg</string>
+    <string name="pos_bottom_left">Chantun sut sanester</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">Permissiun da surposiziun necessaria. As plascha da la dar en ils parameters.</string>
+    <string name="permission_admin_needed">Permissiun d\'administratur da l\'apparat necessaria per bloccar il visur.</string>
+    <string name="permission_battery_needed">As plascha da deactivar l\'optimaziun da la battaria per SleepGuard, uschè ch\'il buttun cumpara a moda fidada en il fund.</string>
+    <string name="admin_description">SleepGuard dovra questa permissiun mo per bloccar il visur (sco smaccar il buttun d\'energia) cur che Vus adurmentais.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">Servetsch SleepGuard</string>
+    <string name="notification_title">SleepGuard è activ</string>
+    <string name="notification_text">Controllescha mintga %d minutas</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">Tscherner Vossa lingua</string>
+    <string name="onb_welcome_title">Bainvegni tar SleepGuard</string>
+    <string name="onb_welcome_body">SleepGuard bloccheschia Voss telefon cur che Vus adurmentais durant guardar videos — uschè che la battaria n\'è betg voida la damaun e che Vus na perdais mai Voss lieu en ün film.\n\nSleepGuard As mussa vinavant ün buttun che Vus stuais smaccar. Sche Vus na\'l smaccais betg, vegn il telefon blocca. Vus fixais l\'interval tranter ils buttuns en minutas — e quant ditg che Vus avais per smaccar, en secundas.</string>
+    <string name="onb_notif_title">Mussar la communicaziun</string>
+    <string name="onb_notif_body">Permettai las communicaziuns, uschè che Vus vesais adina che SleepGuard è activ durant ch\'el va en il fund.</string>
+    <string name="onb_overlay_title">Mussar sur autras applicaziuns</string>
+    <string name="onb_overlay_body">SleepGuard mussa ün pitschen buttun sur Voss video. Per quai dovra el la permissiun da vegnir mussà sur autras applicaziuns.</string>
+    <string name="onb_overlay_list_hint">Sche Vus smaccais “%1$s” ed ina glista d\'applicaziuns cumpara, rullai tar SleepGuard e dai la permissiun là.</string>
+    <string name="onb_admin_title">Bloccar il visur</string>
+    <string name="onb_admin_body">Per stizzar il visur cur che Vus adurmentais — precis sco il buttun d\'energia — dovra SleepGuard la permissiun d\'administratur da l\'apparat. Ella vegn duvrada mo per bloccar il visur.</string>
+    <string name="onb_battery_title">Ir a moda fidada</string>
+    <string name="onb_battery_body">Uschè ch\'il buttun da controlla cumpara anc a temp durant ch\'ina autra applicaziun è en il fundament, permettai a SleepGuard d\'ignorar l\'optimaziun da la battaria.</string>
+    <string name="onb_done_title">Tut è pront!</string>
+    <string name="onb_done_body">Vus essas pront. Fixai Voss interval, smaccai Cumenzar e guardai vinavant.</string>
+    <string name="onb_grant">Dar</string>
+    <string name="onb_granted">Dà</string>
+    <string name="onb_next">Vinavant</string>
+    <string name="onb_back">Enavos</string>
+    <string name="onb_finish">Entschaiver</string>
+</resources>

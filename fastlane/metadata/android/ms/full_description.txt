@@ -1,0 +1,50 @@
+Adakah anda sering tertidur semasa menonton video atau mendengar muzik pada telefon? SleepGuard memastikan peranti anda tidak terus berjalan sepanjang malam.
+
+Pada selang masa yang anda pilih, satu bulatan merah kecil muncul di atas apa sahaja yang sedang anda tonton. Ketiknya dan main balik diteruskan seperti biasa. Jika anda tidak mengetiknya dalam beberapa saat - kerana anda telah tertidur - SleepGuard mengunci skrin, sama seperti menekan butang kuasa. Video anda berhenti dan telefon anda terlindung sepanjang baki malam.
+
+Terdapat juga mod Audio untuk muzik, buku audio dan podcast: bukannya butang, SleepGuard berfungsi sebagai pemasa tidur mudah yang menghentikan main balik selepas selang yang anda pilih - walaupun skrin dimatikan.
+
+MENGAPA ANDA MEMERLUKANNYA
+
+* YouTube dan aplikasi lain dengan main auto: Tanpa SleepGuard, satu video memulakan yang seterusnya dan seterusnya ... sehingga pagi. Dalam keadaan terburuk, bateri kehabisan dan penggera anda tidak lagi berbunyi apabila anda memerlukannya. SleepGuard memutuskan rantaian ini sebaik sahaja anda berhenti bertindak balas.
+
+* Netflix, Prime Video dan aplikasi penstriman lain: Anda tertidur di tengah episod dan terjaga tanpa tahu di mana anda terlelap. Anda membazir masa mengundur semula untuk mencari tempat itu - kadangkala terpaksa menonton iklan panjang berulang kali. SleepGuard mengunci skrin tepat apabila anda tidak bertindak balas, jadi aplikasi penstriman anda tahu di mana untuk menyambung.
+
+CARA IANYA BERFUNGSI
+
+1. Tetapkan berapa kerap butang semakan patut muncul (cth. setiap 5 minit).
+2. Tetapkan berapa saat anda ada untuk bertindak balas sebelum skrin mengunci (cth. 30 saat).
+3. Pilih di mana pada skrin butang itu muncul.
+4. Mulakan SleepGuard dan teruskan menonton.
+
+CIRI-CIRI
+
+* Dua mod: Video (butang semakan jaga di atas mana-mana aplikasi) dan Audio (pemasa tidur untuk muzik, buku audio dan podcast, berfungsi juga dengan skrin dimatikan)
+* Selang dan masa tindak balas boleh laras
+* Lapan kedudukan butang untuk dipilih
+* Pemasaan boleh dipercayai walaupun di latar belakang (menggunakan penggera sistem)
+* Percuma sepenuhnya, tiada iklan, tiada penjejakan, tiada akaun
+
+PRIVASI
+
+SleepGuard TIADA langsung kebenaran internet. Ia tidak boleh menghantar atau menerima sebarang data. Ia melakukan tepat dua perkara: memaparkan butang dan mengunci skrin. Ia tidak mengumpul apa-apa.
+
+KEBENARAN DIJELASKAN
+
+* Paparan di atas aplikasi lain: untuk menunjukkan bulatan merah di atas video anda.
+* Pentadbir peranti (kunci skrin sahaja): untuk mengunci skrin seperti butang kuasa.
+* Perkhidmatan latar depan & penggera tepat: supaya butang semakan muncul tepat pada masanya.
+* Abaikan pengoptimuman bateri: supaya butang tetap berfungsi dengan baik semasa aplikasi lain berada di latar depan.
+* Pemberitahuan (Android 13+): untuk memaparkan pemberitahuan "SleepGuard aktif" yang berterusan.
+
+SUMBER TERBUKA
+
+SleepGuard ialah perisian percuma di bawah GNU General Public License v3. Kod sumber penuh tersedia supaya sesiapa sahaja boleh memeriksa dengan tepat apa yang aplikasi ini lakukan: https://github.com/OlafDrechsler/SleepGuard
+
+SOKONGAN
+
+SleepGuard percuma dan akan kekal percuma. Jika ia membantu anda, anda boleh menyokong pembangunnya dengan derma sukarela dari dalam aplikasi. Tiada balasan yang diberikan dengan sengaja - ia hanyalah ucapan terima kasih.
+
+IDEA / NAMA
+
+Idea aplikasi ini datang daripada sistem keselamatan yang digunakan pada kereta api. Di dalam kabin pemandu, ada butang yang mesti ditekan pemandu pada selang masa tetap, jika tidak kereta api akan berhenti secara automatik. Dengan menekan butang itu, pemandu mengesahkan bahawa dia berjaga. Secara bahasa biasa, butang ini dipanggil "Butang Kewaspadaan", dan itulah sebabnya aplikasi ini juga dipanggil "SleepGuard Butang Kewaspadaan".

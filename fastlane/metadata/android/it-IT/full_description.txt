@@ -47,4 +47,4 @@ SleepGuard è gratuito e rimarrà gratuito. Se ti è utile, puoi sostenere lo sv
 
 L’IDEA / IL NOME
 
-L’idea deriva da un sistema di sicurezza ferroviario: nella cabina di guida, è necessario premere un pulsante a intervalli regolari, altrimenti il treno si ferma automaticamente, a conferma che il macchinista sia sveglio. Colloquialmente si tratta di un “interruttore dell’uomo morto” (dead man’s switch), ed è per questo che l’app si chiama anche “SleepGuard - uomo morto”.
+L’idea deriva da un sistema di sicurezza ferroviario: nella cabina di guida, è necessario premere un pulsante a intervalli regolari, altrimenti il treno si ferma automaticamente, a conferma che il macchinista sia sveglio. Colloquialmente si tratta di un “interruttore dell’uomo morto” (dead man’s switch), ed è per questo che l’app si chiama anche “SleepGuard - i dell uomo morto”.

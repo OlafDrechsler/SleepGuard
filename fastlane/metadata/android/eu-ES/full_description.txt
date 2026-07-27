@@ -1,0 +1,50 @@
+Sarritan lokartzen zara telefonoan bideoak ikusten edo musika entzuten? SleepGuard-ek ziurtatzen du zure gailua ez dela gau osoan martxan egongo.
+
+Aukeratzen duzun tartean, zirkulu txiki gorri bat agertzen da ikusten ari zarenaren gainean. Ukitu ezazu eta erreprodukzioak normal jarraituko du. Segundo gutxi batzuetan ukitzen ez baduzu —lokartu zarelako—, SleepGuard-ek pantaila blokeatzen du, pizteko botoia sakatuko bazenu bezalaxe. Zure bideoa gelditu egiten da eta telefonoa babestuta dago gauaren gainerakoan.
+
+Musika, audio-liburu eta podcastetarako Audio modua ere badago: botoi baten ordez, SleepGuard lo-tenporizadore soil gisa aritzen da, aukeratutako tartearen ondoren erreprodukzioa gelditzen duena —pantaila itzalita egon arren.
+
+ZERGATIK BEHAR DUZUN
+
+* YouTube eta erreprodukzio automatikoa duten beste aplikazio batzuk: SleepGuard gabe, bideo batek hurrengoa abiarazten du, eta hurrengoa —goizera arte—. Kasurik txarrenean bateria agortu egiten da eta iratzargailuak ezin izango du jo behar duzunean. SleepGuard-ek katea eteten du erantzuteari uzten diozun bezain laster.
+
+* Netflix, Prime Video eta beste streaming aplikazio batzuk: atal baten erdian lokartu eta esnatzean ez dakizu non hartu zenuen loak. Denbora galtzen duzu atzera egiten —batzuetan iragarki luzeak behin eta berriz ikusiz—. SleepGuard-ek pantaila blokeatzen du erantzuten ez duzunean, zure streaming aplikazioak non jarraitu jakin dezan.
+
+NOLA FUNTZIONATZEN DUEN
+
+1. Ezarri egiaztatze-botoia zenbatero agertu behar den (adib., 5 minuturo).
+2. Ezarri zenbat segundo dituzun erantzuteko pantaila blokeatu baino lehen (adib., 30 segundo).
+3. Aukeratu pantailako non agertuko den botoia.
+4. Abiarazi SleepGuard eta jarraitu ikusten.
+
+EZAUGARRIAK
+
+* Bi modu: Bideoa (esna zauden egiaztatzeko botoia edozein aplikazioren gainean) eta Audioa (lo-tenporizadorea musika, audio-liburu eta podcastetarako, pantaila itzalita ere funtzionatzen du)
+* Tarte eta erantzun-denbora doigarriak
+* Aukeran zortzi botoi-kokapen
+* Denboraren neurketa fidagarria atzeko planoan ere (sistemaren iratzargailua erabiltzen du)
+* Erabat doakoa, iragarkirik gabe, jarraipenik gabe, konturik gabe
+
+PRIBATUTASUNA
+
+SleepGuard-ek EZ dauka inolako Internet baimenik. Ezin du daturik bidali edo jaso. Zehazki bi gauza egiten ditu: botoi bat erakutsi eta pantaila blokeatu. Ez du ezer biltzen.
+
+BAIMENAK AZALDUTA
+
+* Beste aplikazioen gainean bistaratzea: zure bideoaren gainean zirkulu gorria erakusteko.
+* Gailuaren administratzailea (pantaila blokeatzea soilik): pantaila pizteko botoiarekin bezala blokeatzeko.
+* Lehen planoko zerbitzua eta alarma zehatza: egiaztatze-botoia garaiz ager dadin.
+* Bateria-optimizazioari ez ikusia egitea: botoiak fidagarritasunez funtziona dezan beste aplikazio bat lehen planoan dagoenean.
+* Jakinarazpenak (Android 13+): «SleepGuard aktibo dago» jakinarazpen iraunkorra erakusteko.
+
+OPEN SOURCE
+
+SleepGuard software librea da, GNU General Public License v3 lizentziapean. Iturburu-kode osoa eskuragarri dago, edonork zehazki egiazta dezan aplikazioak zer egiten duen: https://github.com/OlafDrechsler/SleepGuard
+
+LAGUNTZA
+
+SleepGuard doakoa da eta doakoa izaten jarraituko du. Lagungarria bazaizu, garatzailea diru-emate boluntario batekin lagundu dezakezu aplikaziotik bertatik. Trukean nahita ez dago inolako saririk —eskerrak ematea baino ez da—.
+
+IDEIA / IZENA
+
+Aplikazioaren ideia trenetan erabiltzen den segurtasun-sistema batetik dator. Gidariaren kabinan botoi bat dago, gidariak aldiro sakatu behar duena; bestela, trena automatikoki gelditzen da. Botoia sakatuz, gidariak esna dagoela baieztatzen du. Hizkera arruntean botoi horri «hildakoaren etengailua» (dead man's switch) esaten zaio, eta horregatik aplikazioari ere «SleepGuard - dead man's switch» deitzen zaio.

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Khmer -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">ចន្លោះពេល (នាទី)</string>
+    <string name="title_timeout">អស់ពេល (វិនាទី)</string>
+    <string name="title_position">ទីតាំងប៊ូតុង</string>
+    <string name="title_mode">របៀប</string>
+    <string name="hint_interval_video">រហូតដល់ប៊ូតុងបង្ហាញ</string>
+    <string name="hint_interval_audio">រហូតដល់ការចាក់ឈប់</string>
+    <string name="hint_timeout">ដើម្បីប៉ះមុនពេលអេក្រង់ចាក់សោ</string>
+    <string name="mode_video_desc">ប៊ូតុងមួយនឹងបង្ហាញ ដែលអ្នកប៉ះដើម្បីបញ្ជាក់ថាអ្នកនៅភ្ញាក់។ បើអ្នកមិនប៉ះទេ អេក្រង់នឹងចាក់សោ។</string>
+    <string name="mode_audio_desc">ការចាក់នឹងឈប់ក្រោយចន្លោះពេល សូម្បីតែពេលអេក្រង់បិទ (តន្ត្រី សៀវភៅសំឡេង ផតខាស្ត)។</string>
+    <string name="onb_mode_title">ជ្រើសរើសរបៀបមួយ</string>
+    <string name="title_language">ភាសា</string>
+    <string name="lang_system">លំនាំដើមប្រព័ន្ធ</string>
+    <string name="btn_start">ចាប់ផ្តើម</string>
+    <string name="btn_stop">បញ្ឈប់</string>
+    <string name="btn_support">គាំទ្រការអភិវឌ្ឍន៍</string>
+    <string name="support_no_browser">រកមិនឃើញកម្មវិធីរុករកដើម្បីបើកតំណ។</string>
+    <string name="status_running">SleepGuard កំពុងដំណើរការ</string>
+    <string name="status_stopped">SleepGuard បានបញ្ឈប់</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">គែមស្តាំ កណ្តាល</string>
+    <string name="pos_left_center">គែមឆ្វេង កណ្តាល</string>
+    <string name="pos_top_center">គែមខាងលើ កណ្តាល</string>
+    <string name="pos_bottom_center">គែមខាងក្រោម កណ្តាល</string>
+    <string name="pos_top_right">ជ្រុងខាងលើស្តាំ</string>
+    <string name="pos_top_left">ជ្រុងខាងលើឆ្វេង</string>
+    <string name="pos_bottom_right">ជ្រុងខាងក្រោមស្តាំ</string>
+    <string name="pos_bottom_left">ជ្រុងខាងក្រោមឆ្វេង</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">តម្រូវឲ្យមានការអនុញ្ញាតត្រួតលើ។ សូមផ្តល់វានៅក្នុងការកំណត់។</string>
+    <string name="permission_admin_needed">តម្រូវឲ្យមានការអនុញ្ញាតអ្នកគ្រប់គ្រងឧបករណ៍ ដើម្បីចាក់សោអេក្រង់។</string>
+    <string name="permission_battery_needed">សូមបិទការបង្កើនប្រសិទ្ធភាពថ្មសម្រាប់ SleepGuard ដើម្បីឲ្យប៊ូតុងបង្ហាញយ៉ាងអាចទុកចិត្តបាននៅផ្ទៃខាងក្រោយ។</string>
+    <string name="admin_description">SleepGuard ត្រូវការការអនុញ្ញាតនេះតែដើម្បីចាក់សោអេក្រង់ (ដូចការចុចប៊ូតុងថាមពល) ពេលអ្នកដេកលក់។</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">សេវាកម្ម SleepGuard</string>
+    <string name="notification_title">SleepGuard កំពុងដំណើរការ</string>
+    <string name="notification_text">ពិនិត្យរៀងរាល់ %d នាទី</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">ជ្រើសរើសភាសារបស់អ្នក</string>
+    <string name="onb_welcome_title">សូមស្វាគមន៍មកកាន់ SleepGuard</string>
+    <string name="onb_welcome_body">SleepGuard ចាក់សោទូរស័ព្ទរបស់អ្នក ពេលអ្នកដេកលក់ខណៈកំពុងមើលវីដេអូ — ដើម្បីកុំឲ្យថ្មអស់ត្រឹមព្រឹក ហើយអ្នកមិនបាត់ទីតាំងក្នុងភាពយន្តឡើយ។\n\nSleepGuard នឹងបន្តបង្ហាញប៊ូតុងដែលអ្នកត្រូវប៉ះ។ បើអ្នកមិនប៉ះទេ ទូរស័ព្ទនឹងចាក់សោ។ អ្នកកំណត់ចន្លោះពេលរវាងប៊ូតុងជានាទី — និងថាអ្នកមានពេលប៉ុន្មានដើម្បីប៉ះ ជាវិនាទី។</string>
+    <string name="onb_notif_title">បង្ហាញការជូនដំណឹង</string>
+    <string name="onb_notif_body">អនុញ្ញាតការជូនដំណឹង ដើម្បីឲ្យអ្នកឃើញជានិច្ចថា SleepGuard កំពុងសកម្ម ខណៈវាដំណើរការនៅផ្ទៃខាងក្រោយ។</string>
+    <string name="onb_overlay_title">បង្ហាញលើកម្មវិធីផ្សេង</string>
+    <string name="onb_overlay_body">SleepGuard បង្ហាញប៊ូតុងតូចមួយលើវីដេអូរបស់អ្នក។ សម្រាប់ការនេះ វាត្រូវការការអនុញ្ញាតបង្ហាញលើកម្មវិធីផ្សេង។</string>
+    <string name="onb_overlay_list_hint">បើអ្នកប៉ះ “%1$s” ហើយបញ្ជីកម្មវិធីបង្ហាញ សូមរំកិលទៅ SleepGuard ហើយផ្តល់ការអនុញ្ញាតនៅទីនោះ។</string>
+    <string name="onb_admin_title">ចាក់សោអេក្រង់</string>
+    <string name="onb_admin_body">ដើម្បីបិទអេក្រង់ពេលអ្នកដេកលក់ — ដូចប៊ូតុងថាមពល — SleepGuard ត្រូវការការអនុញ្ញាតអ្នកគ្រប់គ្រងឧបករណ៍។ វាប្រើសម្រាប់តែចាក់សោអេក្រង់ប៉ុណ្ណោះ។</string>
+    <string name="onb_battery_title">ដំណើរការយ៉ាងអាចទុកចិត្តបាន</string>
+    <string name="onb_battery_body">ដើម្បីឲ្យប៊ូតុងពិនិត្យនៅតែបង្ហាញទាន់ពេល ខណៈកម្មវិធីផ្សេងនៅផ្ទៃខាងមុខ សូមអនុញ្ញាតឲ្យ SleepGuard មិនអើពើនឹងការបង្កើនប្រសិទ្ធភាពថ្ម។</string>
+    <string name="onb_done_title">រួចរាល់ហើយ!</string>
+    <string name="onb_done_body">អ្នករួចរាល់ហើយ។ កំណត់ចន្លោះពេលរបស់អ្នក ប៉ះ ចាប់ផ្តើម ហើយបន្តមើល។</string>
+    <string name="onb_grant">ផ្តល់</string>
+    <string name="onb_granted">បានផ្តល់</string>
+    <string name="onb_next">បន្ទាប់</string>
+    <string name="onb_back">ថយក្រោយ</string>
+    <string name="onb_finish">ចាប់ផ្តើម</string>
+</resources>

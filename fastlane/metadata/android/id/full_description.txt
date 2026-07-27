@@ -47,4 +47,4 @@ SleepGuard gratis dan akan tetap gratis. Jika aplikasi ini membantu Anda, Anda d
 
 IDE / NAMA
 
-Ide aplikasi ini berasal dari sistem keselamatan yang digunakan di kereta api. Di kabin masinis, terdapat tombol yang harus ditekan oleh masinis secara berkala; jika tidak, kereta akan berhenti secara otomatis. Dengan menekan tombol tersebut, masinis menegaskan bahwa ia sedang terjaga. Dalam bahasa sehari-hari, tombol ini disebut "dead man's switch," sehingga aplikasi ini juga dinamai "SleepGuard – Dead Man's Switch".
+Ide aplikasi ini berasal dari sistem keselamatan yang digunakan di kereta api. Di kabin masinis, terdapat tombol yang harus ditekan oleh masinis secara berkala; jika tidak, kereta akan berhenti secara otomatis. Dengan menekan tombol tersebut, masinis menegaskan bahwa ia sedang terjaga. Dalam bahasa sehari-hari, tombol ini disebut "Sakelar pengaman", sehingga aplikasi ini juga dinamai "SleepGuard – Sakelar pengaman".

@@ -47,4 +47,4 @@ SleepGuard ücretsizdir ve ücretsiz kalacaktır. Uygulama size yardımcı oluyo
 
 FİKİR / İSİM
 
-Uygulamanın fikri, trenlerde kullanılan bir güvenlik sisteminden gelmektedir. Sürücü kabininde, sürücünün belirli aralıklarla basması gereken bir düğme bulunur; aksi takdirde tren otomatik olarak durur. Sürücü, bu düğmeye basarak uyanık olduğunu teyit eder. Bu düğme halk arasında “ölü adam düğmesi” olarak adlandırılır; bu nedenle uygulamaya da “SleepGuard - ölü adam butonu” adı verilmiştir. 
+Uygulamanın fikri, trenlerde kullanılan bir güvenlik sisteminden gelmektedir. Sürücü kabininde, sürücünün belirli aralıklarla basması gereken bir düğme bulunur; aksi takdirde tren otomatik olarak durur. Sürücü, bu düğmeye basarak uyanık olduğunu teyit eder. Bu düğme halk arasında “ölü adam düğmesi” olarak adlandırılır; bu nedenle uygulamaya da “SleepGuard - ölü adam düğmesi” adı verilmiştir.

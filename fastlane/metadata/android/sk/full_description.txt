@@ -47,4 +47,4 @@ SleepGuard je bezplatný a zostane bezplatný. Ak vám pomáha, môžete jeho v�
 
 NÁPAD / NÁZOV
 
-Nápad na túto aplikáciu vychádza z bezpečnostného systému používaného vo vlakoch. V kabíne rušňovodiča sa nachádza tlačidlo, ktoré musí rušňovodič stláčať v pravidelných intervaloch, inak sa vlak automaticky zastaví. Stlačením tlačidla rušňovodič potvrdzuje, že je pri vedomí. V bežnej reči sa toto tlačidlo nazýva „mŕtvy mužov spínač“, a preto sa aplikácia nazýva „SleepGuard - mŕtvy muž“. 
+Nápad na túto aplikáciu vychádza z bezpečnostného systému používaného vo vlakoch. V kabíne rušňovodiča sa nachádza tlačidlo, ktoré musí rušňovodič stláčať v pravidelných intervaloch, inak sa vlak automaticky zastaví. Stlačením tlačidla rušňovodič potvrdzuje, že je pri vedomí. V bežnej reči sa toto tlačidlo nazýva „Spínač mŕtveho muža“, a preto sa aplikácia nazýva „SleepGuard - Spínač mŕtveho muža“.
