@@ -1,1 +1,1 @@
-SleepGuard - ปุ่มตรวจสอบความตื่นตัว
+SleepGuard - dead man's switch

@@ -120,10 +120,10 @@ class MainActivity : AppCompatActivity() {
         private const val KEY_LANG_INDEX = "language_index"
         private const val KEY_WELCOME_VERSION = "welcome_version"
         // Erhoehen, um nach einem Update den Welcome-Flow (v.a. die Sprachauswahl)
-        // einmalig erneut zu erzwingen. 12 = 25 neue Sprachen + komplette
-        // alphabetische Neu-Einsortierung: dadurch aendern sich die Indizes, daher
-        // muessen Bestandsnutzer die Sprachauswahl erneut praesentiert bekommen.
-        private const val WELCOME_VERSION = 12
+        // einmalig erneut zu erzwingen. 13 = Afrikaans alphabetisch vor allen
+        // lateinischen Namen eingefuegt: dadurch verschieben sich saemtliche Indizes,
+        // daher muessen Bestandsnutzer die Sprachauswahl erneut praesentiert bekommen.
+        private const val WELCOME_VERSION = 13
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -437,6 +437,7 @@ class MainActivity : AppCompatActivity() {
 private val languageEntries: List<Pair<String, String>> = listOf(
     "" to "System",
     // Lateinisch
+    "af" to "Afrikaans",
     "az" to "Azərbaycan",
     "ca" to "Català",
     "cs" to "Čeština",

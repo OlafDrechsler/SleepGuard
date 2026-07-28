@@ -1,0 +1,50 @@
+Raak jy dikwels aan die slaap terwyl jy video's kyk of na musiek luister op jou foon? SleepGuard maak seker jou toestel loop nie die hele nag deur nie.
+
+Teen 'n interval wat jy kies, verskyn 'n klein rooi sirkel bo-oor wat jy ook al kyk. Tik dit en die terugspeel gaan normaal voort. Tik dit nie binne 'n paar sekondes nie — omdat jy aan die slaap geraak het — en SleepGuard sluit die skerm, net soos om die kragknoppie te druk. Jou video stop en jou foon is vir die res van die nag beskerm.
+
+Daar is ook 'n Oudio-modus vir musiek, oudioboeke en podsendings: in plaas van 'n knoppie werk SleepGuard as 'n eenvoudige slaaptydhouer wat terugspeel stop ná jou gekose interval — selfs met die skerm af.
+
+HOEKOM JY DIT NODIG HET
+
+* YouTube en ander programme met outomatiese speel: Sonder SleepGuard begin een video die volgende en die volgende en die volgende ... tot die oggend. In die ergste geval is die battery pap en jou wekker kan nie meer afgaan wanneer jy dit nodig het nie. SleepGuard stop die ketting sodra jy ophou reageer.
+
+* Netflix, Prime Video en ander stroomprogramme: Raak jy in die middel van 'n episode aan die slaap, word jy wakker sonder om te weet waar jy weggeraak het. Jy mors tyd om terug te soek na die plek — soms deur lang advertensies oor en oor. SleepGuard sluit die skerm net wanneer jy nie reageer nie, sodat jou stroomprogram weet waar om voort te gaan.
+
+HOE DIT WERK
+
+1. Stel hoe gereeld die kontroleknoppie moet verskyn (bv. elke 5 minute).
+2. Stel hoeveel sekondes jy het om te reageer voordat die skerm sluit (bv. 30 sekondes).
+3. Kies waar op die skerm die knoppie verskyn.
+4. Begin SleepGuard en kyk verder.
+
+KENMERKE
+
+* Twee modusse: Video (wakker-kontroleknoppie oor enige program) en Oudio (slaaptydhouer vir musiek, oudioboeke en podsendings, werk ook met die skerm af)
+* Verstelbare interval en reaksietyd
+* Agt knoppie-posisies om van te kies
+* Betroubare tydsberekening selfs in die agtergrond (gebruik die stelselwekker)
+* Heeltemal gratis, geen advertensies, geen dophouding, geen rekeninge nie
+
+PRIVAATHEID
+
+SleepGuard het GEEN internet-toestemming hoegenaamd nie. Dit kan geen data stuur of ontvang nie. Dit doen presies twee dinge: 'n knoppie wys en die skerm sluit. Dit versamel niks.
+
+TOESTEMMINGS VERDUIDELIK
+
+* Vertoon oor ander programme: om die rooi sirkel bo-oor jou video te wys.
+* Toesteladministrateur (net skermsluiting): om die skerm soos die kragknoppie te sluit.
+* Voorgronddiens en presiese wekker: om die kontroleknoppie betyds te laat verskyn.
+* Ignoreer batteryoptimalisering: sodat die knoppie steeds betroubaar werk terwyl 'n ander program op die voorgrond is.
+* Kennisgewings (Android 13+): om die deurlopende "SleepGuard is aktief"-kennisgewing te wys.
+
+OOPBRON
+
+SleepGuard is vrye sagteware, gelisensieer onder die GNU General Public License v3. Die volledige bronkode is beskikbaar sodat enigeen presies kan nagaan wat die program doen: https://github.com/OlafDrechsler/SleepGuard
+
+ONDERSTEUNING
+
+SleepGuard is gratis en sal gratis bly. As dit jou help, kan jy sy ontwikkelaar met 'n vrywillige skenking van binne die program ondersteun. Daar is doelbewus geen beloning in ruil nie — dit is bloot 'n dankie.
+
+DIE IDEE / DIE NAAM
+
+Die idee vir die program kom van 'n veiligheidstelsel wat op treine gebruik word. In die bestuurderskajuit is daar 'n knoppie wat die bestuurder gereeld moet druk, anders stop die trein outomaties. Deur die knoppie te druk, bevestig die bestuurder dat hy of sy wakker is. In die volksmond word hierdie knoppie 'n "dodemanknoppie" genoem, en daarom heet die program ook "SleepGuard – dodemanknoppie."

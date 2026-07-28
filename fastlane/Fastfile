@@ -168,4 +168,86 @@ platform :android do
 
     UI.success("Release '#{File.basename(aab)}' auf Track '#{track}' hochgeladen (Status: #{status}).")
   end
+
+  desc "Nur GEAENDERTE/NEUE Store-Listings hochladen (git-diff seit dem letzten Tag)."
+  desc "Fuer Einzelkorrekturen: eine full_description fixen, ohne alle 74 Sprachen zu senden."
+  desc "Standard = nur Validierung + nur Texte (keine Screenshots)."
+  desc "Beispiele:"
+  desc "  fastlane upload_metadata_changed track:\"alpha\" version_code:12                (Trockenlauf)"
+  desc "  fastlane upload_metadata_changed track:\"alpha\" version_code:12 validate:false  (echter Upload)"
+  desc "  ... since:v1.5.0     Vergleichsbasis explizit setzen (statt letztem Tag)"
+  desc "  ... images:true      auch Icon/FeatureGraphic/Screenshots der geaenderten Locales senden"
+  lane :upload_metadata_changed do |options|
+    ENV["LANG"]   = "en_US.UTF-8"
+    ENV["LC_ALL"] = "en_US.UTF-8"
+
+    validate     = options.fetch(:validate, true)
+    images       = options.fetch(:images, false)   # default: nur Texte, keine Bilder erneut hochladen
+    track        = options.fetch(:track, "production")
+    version_code = options[:version_code]&.to_s
+    UI.user_error!("Bitte version_code:<Nummer> und ggf. track:\"<Track-Name>\" angeben " \
+                   "(Versionscode eines vorhandenen Releases).") if version_code.nil? || version_code.empty?
+
+    metadata_dir = resolve_metadata_dir
+    UI.user_error!("Metadaten-Ordner nicht gefunden (cwd=#{Dir.pwd}).") if metadata_dir.nil?
+    repo_root = File.expand_path(File.join(metadata_dir, "..", "..", ".."))
+    rel       = "fastlane/metadata/android"
+
+    # Vergleichsbasis: explizit via since:, sonst letzter Tag.
+    base = (options[:since] || `git -C "#{repo_root}" describe --tags --abbrev=0`.strip).to_s
+    UI.user_error!("Keine Vergleichsbasis gefunden (kein Tag?). Bitte since:<ref> angeben.") if base.empty?
+    UI.message("Vergleiche Metadaten gegen: #{base}")
+
+    # Geaenderte (committed + uncommitted) und neue (untracked) Dateien unter rel.
+    diff      = `git -C "#{repo_root}" diff --name-only #{base} -- #{rel}`.split("\n")
+    untracked = `git -C "#{repo_root}" ls-files --others --exclude-standard -- #{rel}`.split("\n")
+    files     = (diff + untracked).map(&:strip).reject(&:empty?).uniq
+
+    prefix  = "#{rel}/"
+    locales = files.map { |f| f.start_with?(prefix) ? f[prefix.length..-1].split("/").first : nil }
+                   .compact.uniq
+    locales -= UNSUPPORTED_PLAY_LOCALES          # ga/mt: Play kennt sie nicht
+    locales.reject! { |l| l.nil? || l.strip.empty? }
+
+    if locales.empty?
+      UI.success("Keine geaenderten Play-Locales seit #{base} - nichts zu tun.")
+      next
+    end
+    UI.message("Geaenderte Locales (#{locales.size}): #{locales.sort.join(', ')}")
+
+    # Temporaeren Metadaten-Ordner NUR mit den geaenderten Locales bauen und
+    # supply darauf zeigen lassen -> alle anderen Sprachen bleiben unangetastet.
+    require "tmpdir"
+    tmp = Dir.mktmpdir("play_meta_changed_")
+    locales.each do |loc|
+      src = File.join(metadata_dir, loc)
+      FileUtils.cp_r(src, File.join(tmp, loc)) if Dir.exist?(src)
+    end
+    # Changelogs entfernen: Release-Notes brauchen ein Release und werden hier bewusst nicht gesendet.
+    Dir.glob(File.join(tmp, "*", "changelogs")).each { |d| FileUtils.rm_rf(d) }
+
+    begin
+      supply(
+        metadata_path:           tmp,
+        track:                   track,
+        version_code:            version_code,
+        validate_only:           validate,
+        skip_upload_apk:         true,
+        skip_upload_aab:         true,
+        skip_upload_changelogs:  true,
+        skip_upload_images:      !images,
+        skip_upload_screenshots: !images
+      )
+    ensure
+      FileUtils.rm_rf(tmp)
+    end
+
+    if validate
+      UI.success("Validierung ok fuer: #{locales.sort.join(', ')}. " \
+                 "Echter Upload:  bundle exec fastlane upload_metadata_changed track:\"#{track}\" version_code:#{version_code} validate:false")
+    else
+      what = images ? "Texte + Bilder" : "nur Texte"
+      UI.success("Hochgeladen (#{what}) fuer geaenderte Locales: #{locales.sort.join(', ')}.")
+    end
+  end
 end

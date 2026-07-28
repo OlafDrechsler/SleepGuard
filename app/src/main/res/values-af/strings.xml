@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Afrikaans -->
+    <string name="app_name">SleepGuard</string>
+
+    <!-- Main screen -->
+    <string name="title_interval">Interval (minute)</string>
+    <string name="title_timeout">Wagtyd (sekondes)</string>
+    <string name="title_position">Knoppie-posisie</string>
+    <string name="title_mode">Modus</string>
+    <string name="hint_interval_video">totdat die knoppie verskyn</string>
+    <string name="hint_interval_audio">totdat terugspeel onderbreek</string>
+    <string name="hint_timeout">om te tik voordat die skerm sluit</string>
+    <string name="mode_video_desc">\'n Knoppie verskyn wat jy tik om te bevestig dat jy wakker is. As jy dit nie doen nie, sluit die skerm.</string>
+    <string name="mode_audio_desc">Terugspeel stop eenvoudig ná die interval, ook met die skerm af (musiek, oudioboeke, podsendings).</string>
+    <string name="onb_mode_title">Kies \'n modus</string>
+    <string name="title_language">Taal</string>
+    <string name="lang_system">Stelselverstek</string>
+    <string name="btn_start">Begin</string>
+    <string name="btn_stop">Stop</string>
+    <string name="btn_support">Ondersteun ontwikkeling</string>
+    <string name="support_no_browser">Geen blaaier gevind om die skakel oop te maak nie.</string>
+    <string name="status_running">SleepGuard is aktief</string>
+    <string name="status_stopped">SleepGuard is gestop</string>
+
+    <!-- Positions -->
+    <string name="pos_right_center">Regterkant, middel</string>
+    <string name="pos_left_center">Linkerkant, middel</string>
+    <string name="pos_top_center">Bokant, middel</string>
+    <string name="pos_bottom_center">Onderkant, middel</string>
+    <string name="pos_top_right">Regs bo</string>
+    <string name="pos_top_left">Links bo</string>
+    <string name="pos_bottom_right">Regs onder</string>
+    <string name="pos_bottom_left">Links onder</string>
+
+    <!-- Permissions -->
+    <string name="permission_overlay_needed">Oorvleuel-toestemming word vereis. Ken dit asseblief in Instellings toe.</string>
+    <string name="permission_admin_needed">Toesteladministrateur-toestemming word vereis om die skerm te sluit.</string>
+    <string name="permission_battery_needed">Deaktiveer asseblief batteryoptimalisering vir SleepGuard sodat die knoppie betroubaar in die agtergrond verskyn.</string>
+    <string name="admin_description">SleepGuard benodig hierdie toestemming slegs om die skerm te sluit (soos om die kragknoppie te druk) wanneer jy aan die slaap raak.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel">SleepGuard-diens</string>
+    <string name="notification_title">SleepGuard is aktief</string>
+    <string name="notification_text">Monitor elke %d minute</string>
+
+    <!-- Onboarding -->
+    <string name="onb_language_title">Kies jou taal</string>
+    <string name="onb_welcome_title">Welkom by SleepGuard</string>
+    <string name="onb_welcome_body">SleepGuard sluit jou foon wanneer jy aan die slaap raak terwyl jy video\'s kyk — sodat die battery teen die oggend nie pap is nie en jy nooit jou plek in \'n fliek verloor nie.\n\nSleepGuard sal aanhou om vir jou \'n knoppie te wys wat jy moet tik. As jy dit nie tik nie, word die foon gesluit. Jy stel die interval tussen die knoppies in minute — en hoe lank jy het om te tik, in sekondes.</string>
+    <string name="onb_notif_title">Wys kennisgewing</string>
+    <string name="onb_notif_body">Laat kennisgewings toe sodat jy altyd kan sien dat SleepGuard aktief is terwyl dit in die agtergrond loop.</string>
+    <string name="onb_overlay_title">Wys oor ander programme</string>
+    <string name="onb_overlay_body">SleepGuard wys \'n klein knoppie bo-oor jou video. Daarvoor benodig dit toestemming om oor ander programme te vertoon.</string>
+    <string name="onb_overlay_list_hint">As jy “%1$s” tik en \'n lys programme verskyn, rol na SleepGuard en gee dit daar die toestemming.</string>
+    <string name="onb_admin_title">Sluit die skerm</string>
+    <string name="onb_admin_body">Om die skerm af te skakel wanneer jy aan die slaap raak — net soos die kragknoppie — benodig SleepGuard toesteladministrateur-toestemming. Dit word slegs gebruik om die skerm te sluit.</string>
+    <string name="onb_battery_title">Loop betroubaar</string>
+    <string name="onb_battery_body">Sodat die kontroleknoppie steeds betyds verskyn terwyl \'n ander program op die voorgrond is, laat SleepGuard asseblief toe om batteryoptimalisering te ignoreer.</string>
+    <string name="onb_done_title">Alles gereed!</string>
+    <string name="onb_done_body">Jy is gereed. Stel jou interval, tik Begin, en kyk verder.</string>
+    <string name="onb_grant">Ken toe</string>
+    <string name="onb_granted">Toegeken</string>
+    <string name="onb_next">Volgende</string>
+    <string name="onb_back">Terug</string>
+    <string name="onb_finish">Kom ons begin</string>
+</resources>
