@@ -1,0 +1,1 @@
+Stopp-Button in der Benachrichtigung hinzugefügt.
