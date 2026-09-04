@@ -72,6 +72,8 @@ class OverlayService : Service() {
 
         // Action, mit der der AlarmManager den Dienst weckt, um den Kreis anzuzeigen
         const val ACTION_SHOW_OVERLAY = "com.sleepguard.action.SHOW_OVERLAY"
+        // Action des "Stop"-Buttons in der Foreground-Notification
+        const val ACTION_STOP = "com.sleepguard.action.STOP"
         private const val ALARM_REQUEST_CODE = 100
     }
 
@@ -83,6 +85,11 @@ class OverlayService : Service() {
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        if (intent?.action == ACTION_STOP) {
+            stopSelf()
+            return START_NOT_STICKY
+        }
+
         // Parameter aus dem Intent lesen. Die Defaults sind die aktuellen
         // Feldwerte, damit ein erneuter Start ohne Extras (z.B. durch den
         // AlarmManager nach einem Prozess-Neustart) die Einstellungen behaelt.
@@ -449,11 +456,21 @@ class OverlayService : Service() {
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
         )
 
+        // "Stop"-Aktion: schickt ACTION_STOP direkt an diesen Dienst
+        val stopIntent = Intent(this, OverlayService::class.java).apply {
+            action = ACTION_STOP
+        }
+        val stopPendingIntent = PendingIntent.getService(
+            this, 0, stopIntent,
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+        )
+
         return NotificationCompat.Builder(this, CHANNEL_ID)
             .setContentTitle(getString(R.string.notification_title))
             .setContentText(getString(R.string.notification_text, intervalMinutes))
             .setSmallIcon(android.R.drawable.ic_lock_idle_alarm)
             .setContentIntent(pendingIntent)
+            .addAction(android.R.drawable.ic_menu_close_clear_cancel, getString(R.string.btn_stop), stopPendingIntent)
             .setOngoing(true) // Kann nicht weggewischt werden
             .build()
     }
