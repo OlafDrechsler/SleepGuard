@@ -21,8 +21,8 @@ android {
         applicationId "com.sleepguard"
         minSdk 26
         targetSdk 36
-        versionCode 14
-        versionName "1.6.2"
+        versionCode 15
+        versionName "1.7.0"
     }
 
     // Entfernt den von AGP eingefuegten "Dependency metadata"-Signaturblock.
@@ -46,7 +46,8 @@ android {
 
     buildTypes {
         release {
-            minifyEnabled false
+            minifyEnabled true
+            shrinkResources true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
             // Nur signieren, wenn ein Keystore vorliegt (Play / GitHub-Release).
             if (keystorePropertiesFile.exists()) {
