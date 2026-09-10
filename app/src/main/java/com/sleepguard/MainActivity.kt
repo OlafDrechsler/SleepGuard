@@ -210,6 +210,21 @@ class MainActivity : AppCompatActivity() {
     }
 
     /**
+     * Solange die Activity sichtbar ist, direkt auf Statusaenderungen des
+     * Dienstes reagieren (z.B. Stop-Button in der Notification), statt erst
+     * beim naechsten onResume().
+     */
+    override fun onStart() {
+        super.onStart()
+        OverlayService.onStateChanged = { isRunning = it }
+    }
+
+    override fun onStop() {
+        super.onStop()
+        OverlayService.onStateChanged = null
+    }
+
+    /**
      * Gleicht die Anzeige bei jedem Sichtbarwerden mit dem echten Dienst-Status
      * ab (der Dienst beendet sich nach dem Sperren selbst).
      */

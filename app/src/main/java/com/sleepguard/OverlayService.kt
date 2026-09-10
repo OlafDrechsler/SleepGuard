@@ -65,7 +65,15 @@ class OverlayService : Service() {
     companion object {
         // Damit die MainActivity pruefen kann, ob der Dienst laeuft
         var isRunning = false
-            private set
+            private set(value) {
+                field = value
+                onStateChanged?.invoke(value)
+            }
+
+        // Von der MainActivity gesetzt (nur waehrend sie sichtbar ist), um live
+        // von Statusaenderungen zu erfahren, z.B. wenn der Dienst ueber den
+        // Stop-Button der Notification beendet wird, waehrend die App offen ist.
+        var onStateChanged: ((Boolean) -> Unit)? = null
 
         private const val NOTIFICATION_ID = 1
         private const val CHANNEL_ID = "sleepguard_channel"
