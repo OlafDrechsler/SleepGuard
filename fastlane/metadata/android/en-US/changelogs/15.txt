@@ -1,0 +1,1 @@
+Smaller download size. Fixed the Start/Stop button not updating right away when the notification's Stop button is used.

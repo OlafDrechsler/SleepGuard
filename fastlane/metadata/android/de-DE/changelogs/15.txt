@@ -1,0 +1,1 @@
+Kleinere Downloadgröße. Behoben: Start/Stopp-Button aktualisierte sich nicht sofort, wenn über den Stop-Button der Benachrichtigung gestoppt wurde.
