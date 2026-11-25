@@ -11,6 +11,9 @@
     <string name="hint_interval_video">товч гарч ирэх хүртэл</string>
     <string name="hint_interval_audio">тоглуулалт зогсох хүртэл</string>
     <string name="hint_timeout">дэлгэц түгжигдэхээс өмнө товших</string>
+    <string name="title_grace">Нэмэлт хугацаа (минут)</string>
+    <string name="hint_grace">түгжигдсэний дараа нээхэд</string>
+    <string name="desc_grace">Сэрүүн байсан ч товчийг анзаарсангүй юу? Энэ хугацаанд утсаа нээвэл SleepGuard үргэлжлүүлэн ажиллана. 0 = шууд зогсоох.</string>
     <string name="mode_video_desc">Та сэрүүн байгаагаа баталгаажуулахын тулд товших товч гарч ирнэ. Хэрэв товшихгүй бол дэлгэц түгжигдэнэ.</string>
     <string name="mode_audio_desc">Тоглуулалт интервалын дараа зүгээр л зогсоно, дэлгэц унтарсан ч (хөгжим, аудио ном, подкаст).</string>
     <string name="onb_mode_title">Горим сонгоно уу</string>

@@ -11,6 +11,9 @@
     <string name="hint_interval_video">док се не појави дугме</string>
     <string name="hint_interval_audio">док се репродукција не паузира</string>
     <string name="hint_timeout">да додирнете пре него што се екран закључа</string>
+    <string name="title_grace">Додатно време (минуте)</string>
+    <string name="hint_grace">за откључавање после закључавања</string>
+    <string name="desc_grace">Пропустили сте дугме иако сте будни? Откључајте телефон у овом времену и SleepGuard наставља да ради. 0 = одмах заустави.</string>
     <string name="mode_video_desc">Појављује се дугме које додирнете да потврдите да сте будни. Ако то не урадите, екран се закључава.</string>
     <string name="mode_audio_desc">Репродукција се једноставно зауставља након интервала, и када је екран искључен (музика, аудио-књиге, подкасти).</string>
     <string name="onb_mode_title">Изаберите режим</string>

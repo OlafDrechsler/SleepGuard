@@ -64,4 +64,7 @@
     <string name="hint_interval_video">finché non compare il pulsante</string>
     <string name="hint_interval_audio">finché la riproduzione non si mette in pausa</string>
     <string name="hint_timeout">da toccare prima che lo schermo si blocchi</string>
+    <string name="title_grace">Tempo di tolleranza (minuti)</string>
+    <string name="hint_grace">per sbloccare dopo il blocco</string>
+    <string name="desc_grace">Non hai visto il pulsante pur essendo sveglio? Sblocca il telefono entro questo tempo e SleepGuard continua a funzionare. 0 = interrompi subito.</string>
 </resources>

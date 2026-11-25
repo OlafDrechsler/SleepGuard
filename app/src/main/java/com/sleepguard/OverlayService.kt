@@ -13,9 +13,11 @@ import android.app.NotificationManager
 import android.app.PendingIntent
 import android.app.Service
 import android.app.admin.DevicePolicyManager
+import android.content.BroadcastReceiver
 import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
+import android.content.IntentFilter
 import android.graphics.PixelFormat
 import android.media.AudioAttributes
 import android.media.AudioFocusRequest
@@ -31,6 +33,7 @@ import android.view.View
 import android.view.WindowManager
 import android.widget.ImageView
 import androidx.core.app.NotificationCompat
+import androidx.core.content.ContextCompat
 
 /**
  * Kern-Dienst der SleepGuard-App.
@@ -42,7 +45,8 @@ import androidx.core.app.NotificationCompat
  *    -> Kreis verschwindet, Timer startet neu ab Schritt 1.
  * 4. Wenn der Benutzer NICHT tippt (eingeschlafen):
  *    -> Bildschirm wird gesperrt (wie Power-Taste).
- *    -> Dienst beendet sich selbst.
+ *    -> Nachlaufzeit [graceMinutes]: Entsperrt der Benutzer in dieser Zeit,
+ *       geht es mit Schritt 1 weiter; sonst beendet sich der Dienst.
  *
  * SICHERHEITSHINWEIS:
  * Dieser Dienst verwendet keine Internet-APIs.
@@ -53,6 +57,9 @@ class OverlayService : Service() {
 
     private var intervalMinutes = 5
     private var timeoutSeconds = 15
+    // Nachlaufzeit nach der Sperre: Entsperrt der Benutzer innerhalb dieser
+    // Zeit, laeuft SleepGuard weiter (z.B. Kreis nur uebersehen). 0 = sofort beenden.
+    private var graceMinutes = 5
     private var position = "right_center"
     // false = Video (Button + Sperre), true = Audio (Einschlaf-Timer: pausiert
     // nach dem Intervall die Wiedergabe, auch bei ausgeschaltetem Bildschirm).
@@ -61,6 +68,9 @@ class OverlayService : Service() {
     private lateinit var windowManager: WindowManager
     private var overlayView: View? = null
     private var countdownTimer: CountDownTimer? = null
+
+    // Waehrend der Nachlaufzeit registriert: Entsperren -> neues Intervall.
+    private var unlockReceiver: BroadcastReceiver? = null
 
     companion object {
         // Damit die MainActivity pruefen kann, ob der Dienst laeuft
@@ -82,7 +92,10 @@ class OverlayService : Service() {
         const val ACTION_SHOW_OVERLAY = "com.sleepguard.action.SHOW_OVERLAY"
         // Action des "Stop"-Buttons in der Foreground-Notification
         const val ACTION_STOP = "com.sleepguard.action.STOP"
+        // Action des Alarms, der das Ende der Nachlaufzeit markiert
+        const val ACTION_GRACE_EXPIRED = "com.sleepguard.action.GRACE_EXPIRED"
         private const val ALARM_REQUEST_CODE = 100
+        private const val GRACE_REQUEST_CODE = 101
     }
 
     override fun onBind(intent: Intent?): IBinder? = null
@@ -93,7 +106,7 @@ class OverlayService : Service() {
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
-        if (intent?.action == ACTION_STOP) {
+        if (intent?.action == ACTION_STOP || intent?.action == ACTION_GRACE_EXPIRED) {
             stopSelf()
             return START_NOT_STICKY
         }
@@ -104,6 +117,7 @@ class OverlayService : Service() {
         intent?.let {
             intervalMinutes = it.getIntExtra("interval_minutes", intervalMinutes)
             timeoutSeconds = it.getIntExtra("timeout_seconds", timeoutSeconds)
+            graceMinutes = it.getIntExtra("grace_minutes", graceMinutes)
             position = it.getStringExtra("position") ?: position
             audioMode = it.getBooleanExtra("audio_mode", audioMode)
         }
@@ -132,7 +146,9 @@ class OverlayService : Service() {
                 scheduleOverlay()
             }
         } else {
-            // Normaler Start -> naechste Anzeige planen.
+            // Normaler Start -> evtl. laufende Nachlaufzeit beenden und
+            // naechste Anzeige planen.
+            endGracePeriod()
             scheduleOverlay()
         }
 
@@ -206,6 +222,7 @@ class OverlayService : Service() {
             action = ACTION_SHOW_OVERLAY
             putExtra("interval_minutes", intervalMinutes)
             putExtra("timeout_seconds", timeoutSeconds)
+            putExtra("grace_minutes", graceMinutes)
             putExtra("position", position)
             putExtra("audio_mode", audioMode)
         }
@@ -343,9 +360,75 @@ class OverlayService : Service() {
                 pauseViaMediaButton() // echtes Pause-Kommando an Prime/Netflix/...
                 pauseOtherMedia()     // zusaetzlich Audio-Fokus entziehen
                 lockScreen()          // dann den Bildschirm sperren
-                stopSelf()            // Dienst beenden
+                if (graceMinutes > 0) {
+                    startGracePeriod() // noch kurz auf Entsperren warten
+                } else {
+                    stopSelf()         // Dienst beenden
+                }
             }
         }.start()
+    }
+
+    /**
+     * Nachlaufzeit nach der Sperre: Entsperrt der Benutzer das Handy innerhalb
+     * von [graceMinutes] Minuten (er hat den Kreis z.B. nur uebersehen), beginnt
+     * ein neues Intervall. Sonst beendet der Alarm [ACTION_GRACE_EXPIRED] den
+     * Dienst. Der Alarm liegt (wie beim Overlay) im System, damit er auch bei
+     * eingefrorenem Prozess zuverlaessig feuert.
+     */
+    private fun startGracePeriod() {
+        val receiver = object : BroadcastReceiver() {
+            override fun onReceive(context: Context?, intent: Intent?) {
+                if (intent?.action == Intent.ACTION_USER_PRESENT) {
+                    endGracePeriod()
+                    scheduleOverlay()
+                }
+            }
+        }
+        ContextCompat.registerReceiver(
+            this, receiver, IntentFilter(Intent.ACTION_USER_PRESENT),
+            ContextCompat.RECEIVER_NOT_EXPORTED
+        )
+        unlockReceiver = receiver
+
+        val alarmManager = getSystemService(Context.ALARM_SERVICE) as AlarmManager
+        val triggerAt = SystemClock.elapsedRealtime() + graceMinutes * 60 * 1000L
+        val pendingIntent = graceAlarmPendingIntent()
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S && !alarmManager.canScheduleExactAlarms()) {
+            alarmManager.setAndAllowWhileIdle(
+                AlarmManager.ELAPSED_REALTIME_WAKEUP, triggerAt, pendingIntent
+            )
+        } else {
+            alarmManager.setExactAndAllowWhileIdle(
+                AlarmManager.ELAPSED_REALTIME_WAKEUP, triggerAt, pendingIntent
+            )
+        }
+    }
+
+    /**
+     * Beendet die Nachlaufzeit (Empfaenger abmelden, Alarm abbrechen).
+     */
+    private fun endGracePeriod() {
+        unlockReceiver?.let {
+            try {
+                unregisterReceiver(it)
+            } catch (e: Exception) {
+                // bereits abgemeldet — ignorieren
+            }
+        }
+        unlockReceiver = null
+        val alarmManager = getSystemService(Context.ALARM_SERVICE) as AlarmManager
+        alarmManager.cancel(graceAlarmPendingIntent())
+    }
+
+    private fun graceAlarmPendingIntent(): PendingIntent {
+        val intent = Intent(this, OverlayService::class.java).apply {
+            action = ACTION_GRACE_EXPIRED
+        }
+        return PendingIntent.getService(
+            this, GRACE_REQUEST_CODE, intent,
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+        )
     }
 
     /**
@@ -486,6 +569,7 @@ class OverlayService : Service() {
     override fun onDestroy() {
         super.onDestroy()
         cancelScheduledOverlay()
+        endGracePeriod()
         cancelCountdown()
         removeOverlay()
         isRunning = false

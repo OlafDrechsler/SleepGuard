@@ -64,4 +64,7 @@
     <string name="hint_interval_video">totdat de knop verschijnt</string>
     <string name="hint_interval_audio">totdat het afspelen wordt gepauzeerd</string>
     <string name="hint_timeout">om op te tikken voordat het scherm wordt vergrendeld</string>
+    <string name="title_grace">Uitsteltijd (minuten)</string>
+    <string name="hint_grace">om te ontgrendelen na het vergrendelen</string>
+    <string name="desc_grace">Knop gemist terwijl je wakker bent? Ontgrendel de telefoon binnen deze tijd en SleepGuard blijft actief. 0 = meteen stoppen.</string>
 </resources>

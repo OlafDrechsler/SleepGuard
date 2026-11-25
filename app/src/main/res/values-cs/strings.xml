@@ -59,4 +59,7 @@
     <string name="hint_interval_video">dokud se nezobrazí tlačítko</string>
     <string name="hint_interval_audio">dokud se přehrávání nezastaví</string>
     <string name="hint_timeout">klepnout před uzamčením obrazovky</string>
+    <string name="title_grace">Doba odkladu (minuty)</string>
+    <string name="hint_grace">k odemčení po uzamčení</string>
+    <string name="desc_grace">Přehlédli jste tlačítko, i když nespíte? Odemkněte telefon během této doby a SleepGuard poběží dál. 0 = ukončit hned.</string>
 </resources>

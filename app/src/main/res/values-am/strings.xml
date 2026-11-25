@@ -11,6 +11,9 @@
     <string name="hint_interval_video">ቁልፉ እስኪታይ ድረስ</string>
     <string name="hint_interval_audio">ጨዋታው እስኪቆም ድረስ</string>
     <string name="hint_timeout">ማያ ገጹ ከመቆለፉ በፊት ለመንካት</string>
+    <string name="title_grace">ተጨማሪ ጊዜ (ደቂቃ)</string>
+    <string name="hint_grace">ከተቆለፈ በኋላ ለመክፈት</string>
+    <string name="desc_grace">ነቅተው ሳሉ አዝራሩን አመለጠዎት? በዚህ ጊዜ ውስጥ ስልኩን ይክፈቱ እና SleepGuard መሥራቱን ይቀጥላል። 0 = ወዲያውኑ አቁም።</string>
     <string name="mode_video_desc">ንቁ መሆንዎን ለማረጋገጥ የሚነኩት ቁልፍ ይታያል። ካልነኩት ማያ ገጹ ይቆለፋል።</string>
     <string name="mode_audio_desc">ጨዋታው ከክፍተቱ በኋላ በቀላሉ ይቆማል፣ ማያ ገጹ ጠፍቶም ቢሆን (ሙዚቃ፣ ኦዲዮ መጻሕፍት፣ ፖድካስቶች)።</string>
     <string name="onb_mode_title">ሁነታ ይምረጡ</string>

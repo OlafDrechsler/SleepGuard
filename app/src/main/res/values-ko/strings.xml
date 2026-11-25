@@ -11,6 +11,9 @@
     <string name="hint_interval_video">버튼이 나타날 때까지</string>
     <string name="hint_interval_audio">재생이 일시정지될 때까지</string>
     <string name="hint_timeout">화면이 잠기기 전에 탭할 시간</string>
+    <string name="title_grace">유예 시간(분)</string>
+    <string name="hint_grace">잠금 후 해제까지</string>
+    <string name="desc_grace">깨어 있는데 버튼을 놓쳤나요? 이 시간 안에 잠금을 해제하면 SleepGuard가 계속 실행됩니다. 0 = 즉시 중지.</string>
     <string name="mode_video_desc">깨어 있음을 확인하기 위해 탭하는 버튼이 나타납니다. 탭하지 않으면 화면이 잠깁니다.</string>
     <string name="mode_audio_desc">설정한 간격 후에 재생이 그냥 멈춥니다. 화면이 꺼져 있어도 작동합니다 (음악, 오디오북, 팟캐스트).</string>
     <string name="onb_mode_title">모드 선택</string>

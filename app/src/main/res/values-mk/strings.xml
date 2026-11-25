@@ -11,6 +11,9 @@
     <string name="hint_interval_video">додека не се појави копчето</string>
     <string name="hint_interval_audio">додека репродукцијата не се паузира</string>
     <string name="hint_timeout">за да допрете пред екранот да се заклучи</string>
+    <string name="title_grace">Дополнително време (минути)</string>
+    <string name="hint_grace">за отклучување по заклучувањето</string>
+    <string name="desc_grace">Го пропуштивте копчето иако сте будни? Отклучете го телефонот во ова време и SleepGuard продолжува да работи. 0 = веднаш запри.</string>
     <string name="mode_video_desc">Се појавува копче што го допирате за да потврдите дека сте будни. Ако не го направите тоа, екранот се заклучува.</string>
     <string name="mode_audio_desc">Репродукцијата едноставно застанува по интервалот, и кога екранот е исклучен (музика, аудиокниги, подкасти).</string>
     <string name="onb_mode_title">Изберете режим</string>

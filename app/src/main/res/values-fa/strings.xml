@@ -11,6 +11,9 @@
     <string name="hint_interval_video">تا زمانی که دکمه ظاهر شود</string>
     <string name="hint_interval_audio">تا زمانی که پخش متوقف شود</string>
     <string name="hint_timeout">برای ضربه زدن پیش از قفل شدن صفحه</string>
+    <string name="title_grace">زمان اضافه (دقیقه)</string>
+    <string name="hint_grace">برای باز کردن قفل پس از قفل شدن</string>
+    <string name="desc_grace">با اینکه بیدارید دکمه را ندیدید؟ در این مدت قفل گوشی را باز کنید تا SleepGuard به کار ادامه دهد. 0 = توقف فوری.</string>
     <string name="mode_video_desc">دکمه‌ای ظاهر می‌شود که برای تأیید بیدار بودنتان روی آن ضربه می‌زنید. اگر ضربه نزنید، صفحه قفل می‌شود.</string>
     <string name="mode_audio_desc">پخش صرفاً پس از بازه متوقف می‌شود، حتی با صفحه خاموش (موسیقی، کتاب‌های صوتی، پادکست‌ها).</string>
     <string name="onb_mode_title">یک حالت انتخاب کنید</string>

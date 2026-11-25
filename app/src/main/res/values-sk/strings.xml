@@ -59,4 +59,7 @@
     <string name="hint_interval_video">kým sa nezobrazí tlačidlo</string>
     <string name="hint_interval_audio">kým sa prehrávanie nezastaví</string>
     <string name="hint_timeout">ťuknúť skôr, ako sa obrazovka zablokuje</string>
+    <string name="title_grace">Doba odkladu (minúty)</string>
+    <string name="hint_grace">na odomknutie po uzamknutí</string>
+    <string name="desc_grace">Prehliadli ste tlačidlo, hoci nespíte? Odomknite telefón počas tohto času a SleepGuard pobeží ďalej. 0 = ukončiť hneď.</string>
 </resources>

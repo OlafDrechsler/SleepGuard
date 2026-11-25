@@ -11,6 +11,9 @@
     <string name="hint_interval_video">බොත්තම දිස්වන තෙක්</string>
     <string name="hint_interval_audio">වාදනය නවතින තෙක්</string>
     <string name="hint_timeout">තිරය අගුළු වැටීමට පෙර තට්ටු කිරීමට</string>
+    <string name="title_grace">අමතර කාලය (මිනිත්තු)</string>
+    <string name="hint_grace">අගුළු දැමූ පසු අගුළු හැරීමට</string>
+    <string name="desc_grace">අවදියෙන් සිටියදීත් බොත්තම මඟ හැරුණාද? මෙම කාලය තුළ දුරකථනයේ අගුළු හරින්න, SleepGuard දිගටම ක්‍රියා කරයි. 0 = වහාම නවත්වන්න.</string>
     <string name="mode_video_desc">ඔබ අවදියෙන් සිටින බව තහවුරු කිරීමට තට්ටු කරන බොත්තමක් දිස්වේ. ඔබ තට්ටු නොකළහොත් තිරය අගුළු වැටේ.</string>
     <string name="mode_audio_desc">පරතරයෙන් පසු වාදනය සරලවම නවතී, තිරය නිවා තිබුණත් (සංගීතය, ශ්‍රව්‍ය පොත්, පොඩ්කාස්ට්).</string>
     <string name="onb_mode_title">ප්‍රකාරයක් තෝරන්න</string>

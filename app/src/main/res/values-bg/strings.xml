@@ -59,4 +59,7 @@
     <string name="hint_interval_video">докато се появи бутонът</string>
     <string name="hint_interval_audio">докато възпроизвеждането се прекъсне</string>
     <string name="hint_timeout">да натиснете, преди екранът да се заключи</string>
+    <string name="title_grace">Допълнително време (минути)</string>
+    <string name="hint_grace">за отключване след заключване</string>
+    <string name="desc_grace">Пропуснахте бутона, макар да сте будни? Отключете телефона в рамките на това време и SleepGuard продължава да работи. 0 = спиране веднага.</string>
 </resources>

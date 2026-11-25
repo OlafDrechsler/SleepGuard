@@ -11,6 +11,9 @@
     <string name="hint_interval_video">fins que aparegui el botó</string>
     <string name="hint_interval_audio">fins que es pausi la reproducció</string>
     <string name="hint_timeout">per tocar abans que la pantalla es bloquegi</string>
+    <string name="title_grace">Temps de gràcia (minuts)</string>
+    <string name="hint_grace">per desbloquejar després del bloqueig</string>
+    <string name="desc_grace">No has vist el botó tot i estar despert? Desbloqueja el mòbil dins d\'aquest temps i SleepGuard continua funcionant. 0 = aturar de seguida.</string>
     <string name="mode_video_desc">Apareix un botó que toques per confirmar que estàs despert. Si no ho fas, la pantalla es bloqueja.</string>
     <string name="mode_audio_desc">La reproducció simplement s\'atura després de l\'interval, també amb la pantalla apagada (música, audiollibres, podcasts).</string>
     <string name="onb_mode_title">Tria un mode</string>

@@ -11,6 +11,9 @@
     <string name="hint_interval_video">totdat die knoppie verskyn</string>
     <string name="hint_interval_audio">totdat terugspeel onderbreek</string>
     <string name="hint_timeout">om te tik voordat die skerm sluit</string>
+    <string name="title_grace">Ekstra tyd (minute)</string>
+    <string name="hint_grace">om na sluiting te ontsluit</string>
+    <string name="desc_grace">Die knoppie gemis hoewel jy wakker is? Ontsluit die foon binne hierdie tyd en SleepGuard hou aan werk. 0 = stop dadelik.</string>
     <string name="mode_video_desc">\'n Knoppie verskyn wat jy tik om te bevestig dat jy wakker is. As jy dit nie doen nie, sluit die skerm.</string>
     <string name="mode_audio_desc">Terugspeel stop eenvoudig ná die interval, ook met die skerm af (musiek, oudioboeke, podsendings).</string>
     <string name="onb_mode_title">Kies \'n modus</string>

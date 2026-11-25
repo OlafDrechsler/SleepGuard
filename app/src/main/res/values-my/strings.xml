@@ -11,6 +11,9 @@
     <string name="hint_interval_video">ခလုတ်ပေါ်လာသည်အထိ</string>
     <string name="hint_interval_audio">ဖွင့်ခြင်းရပ်သည်အထိ</string>
     <string name="hint_timeout">ဖန်သားပြင်မလော့ခ်မီ တို့ရန်</string>
+    <string name="title_grace">အပိုအချိန် (မိနစ်)</string>
+    <string name="hint_grace">လော့ခ်ချပြီးနောက် ဖွင့်ရန်</string>
+    <string name="desc_grace">နိုးနေသော်လည်း ခလုတ်ကို လွတ်သွားပါသလား။ ဤအချိန်အတွင်း ဖုန်းကို လော့ခ်ဖွင့်ပါက SleepGuard ဆက်လက်အလုပ်လုပ်ပါမည်။ 0 = ချက်ချင်းရပ်ပါ။</string>
     <string name="mode_video_desc">သင်နိုးနေကြောင်း အတည်ပြုရန် တို့ရမည့် ခလုတ်တစ်ခု ပေါ်လာသည်။ မတို့ပါက ဖန်သားပြင် လော့ခ်ကျသည်။</string>
     <string name="mode_audio_desc">ကြားကာလပြီးနောက် ဖွင့်ခြင်းသည် ဖန်သားပြင်ပိတ်ထားသော်လည်း ရုတ်တရက်ရပ်သွားသည် (ဂီတ၊ အသံစာအုပ်၊ ပေါ့ဒ်ကာစ်)။</string>
     <string name="onb_mode_title">မုဒ်တစ်ခုရွေးပါ</string>

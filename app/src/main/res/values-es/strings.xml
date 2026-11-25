@@ -64,4 +64,7 @@
     <string name="hint_interval_video">hasta que aparezca el botón</string>
     <string name="hint_interval_audio">hasta que se pause la reproducción</string>
     <string name="hint_timeout">para tocar la pantalla antes de que se bloquee</string>
+    <string name="title_grace">Tiempo de gracia (minutos)</string>
+    <string name="hint_grace">para desbloquear tras el bloqueo</string>
+    <string name="desc_grace">¿No viste el botón aunque estás despierto? Desbloquea el móvil dentro de este tiempo y SleepGuard sigue funcionando. 0 = detener al instante.</string>
 </resources>

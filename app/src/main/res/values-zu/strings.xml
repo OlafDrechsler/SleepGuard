@@ -11,6 +11,9 @@
     <string name="hint_interval_video">kuze kuvele inkinobho</string>
     <string name="hint_interval_audio">kuze kume ukudlala</string>
     <string name="hint_timeout">ukuze uthinte ngaphambi kokuba isikrini sikhiye</string>
+    <string name="title_grace">Isikhathi esengeziwe (amaminithi)</string>
+    <string name="hint_grace">ukuvula ngemuva kokukhiya</string>
+    <string name="desc_grace">Uphuthelwe inkinobho nakuba uphapheme? Vula ifoni kulesi sikhathi futhi i-SleepGuard izoqhubeka isebenza. 0 = misa ngokushesha.</string>
     <string name="mode_video_desc">Kuvela inkinobho oyithintayo ukuqinisekisa ukuthi uphapheme. Uma ungayithinti, isikrini siyakhiya.</string>
     <string name="mode_audio_desc">Ukudlala kuyama nje ngemva kwesikhawu, ngisho nesikrini sicimile (umculo, ama-audiobook, ama-podcast).</string>
     <string name="onb_mode_title">Khetha imodi</string>

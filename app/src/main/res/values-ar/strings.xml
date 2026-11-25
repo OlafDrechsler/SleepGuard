@@ -11,6 +11,9 @@
     <string name="hint_interval_video">حتى يظهر الزر</string>
     <string name="hint_interval_audio">حتى يتوقف التشغيل مؤقتًا</string>
     <string name="hint_timeout">للنقر قبل أن تُقفل الشاشة</string>
+    <string name="title_grace">مهلة إضافية (دقائق)</string>
+    <string name="hint_grace">لفتح القفل بعد القفل</string>
+    <string name="desc_grace">هل فاتك الزر رغم أنك مستيقظ؟ افتح قفل الهاتف خلال هذه المدة وسيستمر SleepGuard في العمل. 0 = إيقاف فوري.</string>
     <string name="mode_video_desc">يظهر زر تنقر عليه لتأكيد أنك مستيقظ. إذا لم تفعل، تُقفل الشاشة.</string>
     <string name="mode_audio_desc">يتوقف التشغيل ببساطة بعد الفاصل الزمني، حتى عندما تكون الشاشة مطفأة (الموسيقى، الكتب الصوتية، البودكاست).</string>
     <string name="onb_mode_title">اختر وضعًا</string>

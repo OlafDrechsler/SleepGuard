@@ -11,6 +11,9 @@
     <string name="hint_interval_video">fin ch\'il buttun cumpara</string>
     <string name="hint_interval_audio">fin che la reproducziun sa ferma</string>
     <string name="hint_timeout">per smaccar avant ch\'il visur sa bloccheschia</string>
+    <string name="title_grace">Temp supplementar (minutas)</string>
+    <string name="hint_grace">per debloccar suenter il bloccar</string>
+    <string name="desc_grace">Has ti survis il buttun, schebain che ti es dasdà? Debloccar il telefon entaifer quest temp e SleepGuard cuntinuescha. 0 = fermar immediatamain.</string>
     <string name="mode_video_desc">Ün buttun cumpara che Vus smaccais per confermar ch\'i essas svegl. Sche betg, sa bloccheschia il visur.</string>
     <string name="mode_audio_desc">La reproducziun sa ferma simplamain suenter l\'interval, era cun il visur stizzà (musica, cudeschs audio, podcasts).</string>
     <string name="onb_mode_title">Tscherner ün modus</string>

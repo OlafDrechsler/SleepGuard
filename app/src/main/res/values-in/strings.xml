@@ -11,6 +11,9 @@
     <string name="hint_interval_video">hingga tombol muncul</string>
     <string name="hint_interval_audio">hingga pemutaran dijeda</string>
     <string name="hint_timeout">untuk menekan sebelum layar terkunci</string>
+    <string name="title_grace">Waktu tenggang (menit)</string>
+    <string name="hint_grace">untuk membuka kunci setelah layar terkunci</string>
+    <string name="desc_grace">Terlewat tombolnya padahal masih terjaga? Buka kunci ponsel dalam waktu ini dan SleepGuard tetap berjalan. 0 = langsung berhenti.</string>
     <string name="mode_video_desc">Sebuah tombol muncul yang Anda tekan untuk memastikan Anda terjaga. Jika tidak, layar akan terkunci.</string>
     <string name="mode_audio_desc">Pemutaran cukup berhenti setelah interval, juga saat layar mati (musik, buku audio, podcast).</string>
     <string name="onb_mode_title">Pilih mode</string>

@@ -59,4 +59,7 @@
     <string name="hint_interval_video">kuni nupp ilmub</string>
     <string name="hint_interval_audio">kuni taasesitus peatub</string>
     <string name="hint_timeout">et puudutada enne ekraani lukustumist</string>
+    <string name="title_grace">Lisaaeg (minutid)</string>
+    <string name="hint_grace">lukustuse järel avamiseks</string>
+    <string name="desc_grace">Jäi nupp märkamata, kuigi oled ärkvel? Ava telefon selle aja jooksul ja SleepGuard töötab edasi. 0 = peata kohe.</string>
 </resources>

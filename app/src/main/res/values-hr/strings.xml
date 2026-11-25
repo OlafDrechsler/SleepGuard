@@ -59,4 +59,7 @@
     <string name="hint_interval_video">dok se ne pojavi gumb</string>
     <string name="hint_interval_audio">dok se reprodukcija ne pauzira</string>
     <string name="hint_timeout">da se dodirne prije zaključavanja zaslona</string>
+    <string name="title_grace">Dodatno vrijeme (minute)</string>
+    <string name="hint_grace">za otključavanje nakon zaključavanja</string>
+    <string name="desc_grace">Propustili ste gumb iako ste budni? Otključajte telefon unutar tog vremena i SleepGuard nastavlja raditi. 0 = odmah zaustavi.</string>
 </resources>

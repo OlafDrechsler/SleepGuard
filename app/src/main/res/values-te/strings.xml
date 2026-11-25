@@ -11,6 +11,9 @@
     <string name="hint_interval_video">బటన్ కనిపించే వరకు</string>
     <string name="hint_interval_audio">ప్లేబ్యాక్ ఆగే వరకు</string>
     <string name="hint_timeout">స్క్రీన్ లాక్ అయ్యే ముందు నొక్కడానికి</string>
+    <string name="title_grace">అదనపు సమయం (నిమిషాలు)</string>
+    <string name="hint_grace">లాక్ అయిన తర్వాత అన్‌లాక్ చేయడానికి</string>
+    <string name="desc_grace">మేల్కొని ఉన్నా బటన్‌ను గమనించలేదా? ఈ సమయంలోపు ఫోన్‌ను అన్‌లాక్ చేస్తే SleepGuard పని చేస్తూనే ఉంటుంది. 0 = వెంటనే ఆపు.</string>
     <string name="mode_video_desc">మీరు మేల్కొని ఉన్నారని నిర్ధారించడానికి నొక్కే బటన్ కనిపిస్తుంది. నొక్కకపోతే స్క్రీన్ లాక్ అవుతుంది.</string>
     <string name="mode_audio_desc">విరామం తర్వాత ప్లేబ్యాక్ కేవలం ఆగిపోతుంది, స్క్రీన్ ఆఫ్‌లో ఉన్నా కూడా (సంగీతం, ఆడియోబుక్‌లు, పాడ్‌కాస్ట్‌లు).</string>
     <string name="onb_mode_title">ఒక మోడ్‌ను ఎంచుకోండి</string>

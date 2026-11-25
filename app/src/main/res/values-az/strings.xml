@@ -11,6 +11,9 @@
     <string name="hint_interval_video">düymə görünənə qədər</string>
     <string name="hint_interval_audio">səsləndirmə dayanana qədər</string>
     <string name="hint_timeout">ekran kilidlənməzdən əvvəl toxunmaq üçün</string>
+    <string name="title_grace">Əlavə vaxt (dəqiqə)</string>
+    <string name="hint_grace">kilidləndikdən sonra açmaq üçün</string>
+    <string name="desc_grace">Oyaq olduğun halda düyməni gözdən qaçırdın? Bu müddət ərzində telefonun kilidini aç və SleepGuard işləməyə davam edəcək. 0 = dərhal dayandır.</string>
     <string name="mode_video_desc">Oyaq olduğunuzu təsdiqləmək üçün toxunduğunuz bir düymə görünür. Toxunmasanız, ekran kilidlənir.</string>
     <string name="mode_audio_desc">Səsləndirmə interval bitdikdən sonra, ekran sönülü olsa belə, sadəcə dayanır (musiqi, audiokitablar, podkastlar).</string>
     <string name="onb_mode_title">Rejim seçin</string>

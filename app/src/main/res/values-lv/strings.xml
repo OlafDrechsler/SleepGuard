@@ -59,4 +59,7 @@
     <string name="hint_interval_video">līdz parādās poga</string>
     <string name="hint_interval_audio">līdz atskaņošana tiek apturēta</string>
     <string name="hint_timeout">jāpieskaras, pirms ekrāns tiek bloķēts</string>
+    <string name="title_grace">Papildu laiks (minūtes)</string>
+    <string name="hint_grace">lai atbloķētu pēc bloķēšanas</string>
+    <string name="desc_grace">Nepamanījāt pogu, lai gan esat nomodā? Atbloķējiet tālruni šajā laikā, un SleepGuard turpinās darboties. 0 = apturēt uzreiz.</string>
 </resources>

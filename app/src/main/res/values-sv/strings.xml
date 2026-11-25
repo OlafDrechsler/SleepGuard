@@ -59,4 +59,7 @@
     <string name="hint_interval_video">tills knappen visas</string>
     <string name="hint_interval_audio">tills uppspelningen pausas</string>
     <string name="hint_timeout">för att trycka innan skärmen låses</string>
+    <string name="title_grace">Extra tid (minuter)</string>
+    <string name="hint_grace">för att låsa upp efter låsning</string>
+    <string name="desc_grace">Missade du knappen fast du är vaken? Lås upp telefonen inom den här tiden så fortsätter SleepGuard att köras. 0 = stoppa direkt.</string>
 </resources>

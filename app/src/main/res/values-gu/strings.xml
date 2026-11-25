@@ -11,6 +11,9 @@
     <string name="hint_interval_video">બટન દેખાય ત્યાં સુધી</string>
     <string name="hint_interval_audio">પ્લેબૅક બંધ થાય ત્યાં સુધી</string>
     <string name="hint_timeout">સ્ક્રીન લૉક થાય તે પહેલાં ટૅપ કરવા</string>
+    <string name="title_grace">વધારાનો સમય (મિનિટ)</string>
+    <string name="hint_grace">લોક થયા પછી અનલોક કરવા માટે</string>
+    <string name="desc_grace">જાગતા હોવા છતાં બટન ચૂકી ગયા? આ સમયમાં ફોન અનલોક કરો અને SleepGuard ચાલુ રહેશે. 0 = તરત બંધ કરો.</string>
     <string name="mode_video_desc">તમે જાગૃત છો તેની પુષ્ટિ કરવા તમે ટૅપ કરો એવું બટન દેખાય છે. જો તમે ટૅપ ન કરો, તો સ્ક્રીન લૉક થઈ જાય છે.</string>
     <string name="mode_audio_desc">અંતરાલ પછી પ્લેબૅક ફક્ત બંધ થઈ જાય છે, સ્ક્રીન બંધ હોય તો પણ (સંગીત, ઑડિયોબુક, પૉડકાસ્ટ).</string>
     <string name="onb_mode_title">એક મોડ પસંદ કરો</string>

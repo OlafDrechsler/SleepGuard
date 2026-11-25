@@ -11,6 +11,9 @@
     <string name="hint_interval_video">until the button appears</string>
     <string name="hint_interval_audio">until playback pauses</string>
     <string name="hint_timeout">to tap before the screen locks</string>
+    <string name="title_grace">Grace period (minutes)</string>
+    <string name="hint_grace">to unlock after locking</string>
+    <string name="desc_grace">Missed the button although you are awake? Unlock the phone within this time and SleepGuard keeps running. 0 = stop right away.</string>
     <string name="mode_video_desc">A button appears that you tap to confirm you are awake. If you don\'t, the screen locks.</string>
     <string name="mode_audio_desc">Playback simply stops after the interval, also with the screen off (music, audiobooks, podcasts).</string>
     <string name="onb_mode_title">Choose a mode</string>

@@ -11,6 +11,9 @@
     <string name="hint_interval_video">பொத்தான் தோன்றும் வரை</string>
     <string name="hint_interval_audio">இயக்கம் இடைநிறுத்தப்படும் வரை</string>
     <string name="hint_timeout">திரை பூட்டப்படுவதற்கு முன் தட்ட</string>
+    <string name="title_grace">கூடுதல் நேரம் (நிமிடங்கள்)</string>
+    <string name="hint_grace">பூட்டிய பிறகு திறக்க</string>
+    <string name="desc_grace">விழித்திருந்தும் பொத்தானைத் தவறவிட்டீர்களா? இந்த நேரத்திற்குள் ஃபோனைத் திறந்தால் SleepGuard தொடர்ந்து இயங்கும். 0 = உடனே நிறுத்து.</string>
     <string name="mode_video_desc">நீங்கள் விழித்திருப்பதை உறுதிப்படுத்த தட்டும் ஒரு பொத்தான் தோன்றும். தட்டவில்லை என்றால் திரை பூட்டப்படும்.</string>
     <string name="mode_audio_desc">இடைவெளிக்குப் பிறகு இயக்கம் வெறுமனே நிற்கும், திரை அணைந்திருந்தாலும் கூட (இசை, ஆடியோபுக், பாட்காஸ்ட்).</string>
     <string name="onb_mode_title">ஒரு பயன்முறையைத் தேர்வுசெய்க</string>

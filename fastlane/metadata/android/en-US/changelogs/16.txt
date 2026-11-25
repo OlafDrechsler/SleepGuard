@@ -1,0 +1,1 @@
+New: grace period. If you missed the button although you are awake, unlock the phone within the set time and SleepGuard simply keeps running.

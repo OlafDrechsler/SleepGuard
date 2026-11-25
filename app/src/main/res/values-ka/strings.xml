@@ -11,6 +11,9 @@
     <string name="hint_interval_video">სანამ ღილაკი გამოჩნდება</string>
     <string name="hint_interval_audio">სანამ დაკვრა შეჩერდება</string>
     <string name="hint_timeout">ეკრანის ჩაკეტვამდე შესახებად</string>
+    <string name="title_grace">დამატებითი დრო (წუთი)</string>
+    <string name="hint_grace">დაბლოკვის შემდეგ განბლოკვისთვის</string>
+    <string name="desc_grace">ღილაკი გამოგრჩათ, თუმცა ფხიზლად ხართ? განბლოკეთ ტელეფონი ამ დროში და SleepGuard გააგრძელებს მუშაობას. 0 = მაშინვე შეჩერება.</string>
     <string name="mode_video_desc">გამოჩნდება ღილაკი, რომელსაც ეხებით იმის დასადასტურებლად, რომ ღვიძავთ. თუ არ შეეხებით, ეკრანი იბლოკება.</string>
     <string name="mode_audio_desc">დაკვრა უბრალოდ ჩერდება ინტერვალის შემდეგ, ჩამქრალი ეკრანითაც კი (მუსიკა, აუდიოწიგნები, პოდკასტები).</string>
     <string name="onb_mode_title">აირჩიეთ რეჟიმი</string>

@@ -59,4 +59,7 @@
     <string name="hint_interval_video">ボタンが表示されるまで</string>
     <string name="hint_interval_audio">再生が一時停止するまで</string>
     <string name="hint_timeout">画面がロックされる前にタップする</string>
+    <string name="title_grace">猶予時間（分）</string>
+    <string name="hint_grace">ロック後に解除するまで</string>
+    <string name="desc_grace">起きているのにボタンを見逃した場合は、この時間内にロックを解除すると SleepGuard は動作を続けます。0 = すぐに停止。</string>
 </resources>

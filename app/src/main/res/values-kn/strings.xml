@@ -11,6 +11,9 @@
     <string name="hint_interval_video">ಬಟನ್ ಕಾಣಿಸುವವರೆಗೆ</string>
     <string name="hint_interval_audio">ಪ್ಲೇಬ್ಯಾಕ್ ನಿಲ್ಲುವವರೆಗೆ</string>
     <string name="hint_timeout">ಪರದೆ ಲಾಕ್ ಆಗುವ ಮೊದಲು ಟ್ಯಾಪ್ ಮಾಡಲು</string>
+    <string name="title_grace">ಹೆಚ್ಚುವರಿ ಸಮಯ (ನಿಮಿಷಗಳು)</string>
+    <string name="hint_grace">ಲಾಕ್ ಆದ ನಂತರ ಅನ್‌ಲಾಕ್ ಮಾಡಲು</string>
+    <string name="desc_grace">ಎಚ್ಚರವಾಗಿದ್ದರೂ ಬಟನ್ ಗಮನಿಸಲಿಲ್ಲವೇ? ಈ ಸಮಯದೊಳಗೆ ಫೋನ್ ಅನ್‌ಲಾಕ್ ಮಾಡಿದರೆ SleepGuard ಮುಂದುವರಿಯುತ್ತದೆ. 0 = ತಕ್ಷಣ ನಿಲ್ಲಿಸಿ.</string>
     <string name="mode_video_desc">ನೀವು ಎಚ್ಚರವಾಗಿದ್ದೀರಿ ಎಂದು ದೃಢೀಕರಿಸಲು ನೀವು ಟ್ಯಾಪ್ ಮಾಡುವ ಬಟನ್ ಕಾಣಿಸುತ್ತದೆ. ಟ್ಯಾಪ್ ಮಾಡದಿದ್ದರೆ, ಪರದೆ ಲಾಕ್ ಆಗುತ್ತದೆ.</string>
     <string name="mode_audio_desc">ಮಧ್ಯಂತರದ ನಂತರ ಪ್ಲೇಬ್ಯಾಕ್ ಸರಳವಾಗಿ ನಿಲ್ಲುತ್ತದೆ, ಪರದೆ ಆಫ್ ಆಗಿದ್ದರೂ ಸಹ (ಸಂಗೀತ, ಆಡಿಯೊಬುಕ್, ಪಾಡ್‌ಕಾಸ್ಟ್).</string>
     <string name="onb_mode_title">ಒಂದು ಮೋಡ್ ಆಯ್ಕೆಮಾಡಿ</string>

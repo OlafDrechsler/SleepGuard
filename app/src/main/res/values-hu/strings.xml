@@ -59,4 +59,7 @@
     <string name="hint_interval_video">amíg meg nem jelenik a gomb</string>
     <string name="hint_interval_audio">amíg a lejátszás szünetbe nem kerül</string>
     <string name="hint_timeout">hogy megérintsd, mielőtt a képernyő lezárulna</string>
+    <string name="title_grace">Türelmi idő (perc)</string>
+    <string name="hint_grace">a feloldásra a lezárás után</string>
+    <string name="desc_grace">Nem vetted észre a gombot, pedig ébren vagy? Oldd fel a telefont ezen időn belül, és a SleepGuard tovább fut. 0 = azonnali leállítás.</string>
 </resources>

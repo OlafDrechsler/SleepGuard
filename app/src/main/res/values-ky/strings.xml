@@ -11,6 +11,9 @@
     <string name="hint_interval_video">баскыч пайда болгонго чейин</string>
     <string name="hint_interval_audio">ойнотуу токтогонго чейин</string>
     <string name="hint_timeout">экран кулпуланганга чейин басуу үчүн</string>
+    <string name="title_grace">Кошумча убакыт (мүнөт)</string>
+    <string name="hint_grace">кулпулангандан кийин ачуу үчүн</string>
+    <string name="desc_grace">Ойгоо болсоң да баскычты байкабай калдыңбы? Ушул убакыттын ичинде телефондун кулпусун ач, SleepGuard иштей берет. 0 = дароо токтотуу.</string>
     <string name="mode_video_desc">Сергек экениңизди ырастоо үчүн басчу баскыч пайда болот. Баспасаңыз, экран кулпуланат.</string>
     <string name="mode_audio_desc">Ойнотуу аралыктан кийин жөн эле токтойт, атүгүл экран өчүк болсо да (музыка, аудиокитептер, подкасттар).</string>
     <string name="onb_mode_title">Режимди тандаңыз</string>

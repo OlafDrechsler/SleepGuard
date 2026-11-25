@@ -64,4 +64,7 @@
     <string name="hint_interval_video">dopóki nie pojawi się przycisk</string>
     <string name="hint_interval_audio">dopóki odtwarzanie się nie zatrzyma</string>
     <string name="hint_timeout">żeby dotknąć, zanim ekran się zablokuje</string>
+    <string name="title_grace">Czas na odblokowanie (minuty)</string>
+    <string name="hint_grace">po zablokowaniu ekranu</string>
+    <string name="desc_grace">Przegapiłeś przycisk, choć nie śpisz? Odblokuj telefon w tym czasie, a SleepGuard będzie działać dalej. 0 = zatrzymaj od razu.</string>
 </resources>

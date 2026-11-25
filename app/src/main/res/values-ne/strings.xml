@@ -11,6 +11,9 @@
     <string name="hint_interval_video">बटन देखा नपरेसम्म</string>
     <string name="hint_interval_audio">प्लेब्याक नरोकिएसम्म</string>
     <string name="hint_timeout">स्क्रिन लक हुनुअघि ट्याप गर्न</string>
+    <string name="title_grace">थप समय (मिनेट)</string>
+    <string name="hint_grace">लक भएपछि अनलक गर्न</string>
+    <string name="desc_grace">ब्युँझिएकै भए पनि बटन छुट्यो? यो समयभित्र फोन अनलक गर्नुहोस्, SleepGuard चलिरहन्छ। 0 = तुरुन्तै रोक्नुहोस्।</string>
     <string name="mode_video_desc">तपाईं जागा हुनुहुन्छ भनी पुष्टि गर्न ट्याप गर्ने बटन देखा पर्छ। ट्याप नगरे स्क्रिन लक हुन्छ।</string>
     <string name="mode_audio_desc">अन्तरालपछि प्लेब्याक सजिलै रोकिन्छ, स्क्रिन बन्द भए पनि (सङ्गीत, अडियोबुक, पोडकास्ट)।</string>
     <string name="onb_mode_title">एउटा मोड छान्नुहोस्</string>

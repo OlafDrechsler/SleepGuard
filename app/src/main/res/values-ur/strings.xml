@@ -11,6 +11,9 @@
     <string name="hint_interval_video">جب تک بٹن ظاہر نہ ہو</string>
     <string name="hint_interval_audio">جب تک پلے بیک رک نہ جائے</string>
     <string name="hint_timeout">اسکرین لاک ہونے سے پہلے ٹیپ کرنے کے لیے</string>
+    <string name="title_grace">اضافی وقت (منٹ)</string>
+    <string name="hint_grace">لاک ہونے کے بعد کھولنے کے لیے</string>
+    <string name="desc_grace">جاگتے ہوئے بھی بٹن نظر سے رہ گیا؟ اس وقت کے اندر فون کھول دیں اور SleepGuard چلتا رہے گا۔ 0 = فوراً بند کریں۔</string>
     <string name="mode_video_desc">ایک بٹن ظاہر ہوتا ہے جسے آپ ٹیپ کر کے تصدیق کرتے ہیں کہ آپ جاگ رہے ہیں۔ اگر آپ نہ کریں تو اسکرین لاک ہو جاتی ہے۔</string>
     <string name="mode_audio_desc">وقفے کے بعد پلے بیک بس رک جاتا ہے، اسکرین بند ہونے پر بھی (موسیقی، آڈیو کتابیں، پوڈکاسٹ)۔</string>
     <string name="onb_mode_title">ایک موڈ منتخب کریں</string>

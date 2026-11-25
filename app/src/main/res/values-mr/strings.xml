@@ -11,6 +11,9 @@
     <string name="hint_interval_video">बटण दिसेपर्यंत</string>
     <string name="hint_interval_audio">प्लेबॅक थांबेपर्यंत</string>
     <string name="hint_timeout">स्क्रीन लॉक होण्यापूर्वी टॅप करण्यासाठी</string>
+    <string name="title_grace">अतिरिक्त वेळ (मिनिटे)</string>
+    <string name="hint_grace">लॉक झाल्यानंतर अनलॉक करण्यासाठी</string>
+    <string name="desc_grace">जागे असूनही बटण दिसले नाही? या वेळेत फोन अनलॉक करा आणि SleepGuard चालू राहील. 0 = लगेच थांबवा.</string>
     <string name="mode_video_desc">एक बटण दिसते जे टॅप करून तुम्ही जागे असल्याची पुष्टी करता. तुम्ही न केल्यास स्क्रीन लॉक होते.</string>
     <string name="mode_audio_desc">अंतरानंतर प्लेबॅक फक्त थांबतो, स्क्रीन बंद असतानाही (संगीत, ऑडिओबुक, पॉडकास्ट).</string>
     <string name="onb_mode_title">एक मोड निवडा</string>

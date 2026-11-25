@@ -11,6 +11,9 @@
     <string name="hint_interval_video">hanggang lumitaw ang button</string>
     <string name="hint_interval_audio">hanggang huminto ang pag-play</string>
     <string name="hint_timeout">para i-tap bago mag-lock ang screen</string>
+    <string name="title_grace">Palugit na oras (minuto)</string>
+    <string name="hint_grace">para i-unlock pagkatapos ma-lock</string>
+    <string name="desc_grace">Hindi mo napansin ang button kahit gising ka? I-unlock ang telepono sa loob ng oras na ito at patuloy na tatakbo ang SleepGuard. 0 = ihinto agad.</string>
     <string name="mode_video_desc">May lalabas na button na tina-tap mo para kumpirmahin na gising ka. Kung hindi, maglo-lock ang screen.</string>
     <string name="mode_audio_desc">Titigil lang ang pag-play pagkatapos ng agwat, kahit naka-off ang screen (musika, audiobook, podcast).</string>
     <string name="onb_mode_title">Pumili ng mode</string>

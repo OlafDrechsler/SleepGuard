@@ -59,4 +59,7 @@
     <string name="hint_interval_video">μέχρι να εμφανιστεί το κουμπί</string>
     <string name="hint_interval_audio">μέχρι να διακοπεί η αναπαραγωγή</string>
     <string name="hint_timeout">για να πατήσετε πριν κλειδώσει η οθόνη</string>
+    <string name="title_grace">Περίοδος χάριτος (λεπτά)</string>
+    <string name="hint_grace">για ξεκλείδωμα μετά το κλείδωμα</string>
+    <string name="desc_grace">Δεν είδατε το κουμπί, αν και είστε ξύπνιοι; Ξεκλειδώστε το τηλέφωνο μέσα σε αυτόν τον χρόνο και το SleepGuard συνεχίζει. 0 = άμεση διακοπή.</string>
 </resources>

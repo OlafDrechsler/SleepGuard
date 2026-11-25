@@ -59,4 +59,7 @@
     <string name="hint_interval_video">kol pasirodys mygtukas</string>
     <string name="hint_interval_audio">kol atkūrimas bus pristabdytas</string>
     <string name="hint_timeout">kad spustelėtumėte prieš užsiblokuojant ekranui</string>
+    <string name="title_grace">Papildomas laikas (minutės)</string>
+    <string name="hint_grace">atrakinti po užrakinimo</string>
+    <string name="desc_grace">Praleidote mygtuką, nors nemiegate? Atrakinkite telefoną per šį laiką ir SleepGuard veiks toliau. 0 = sustabdyti iš karto.</string>
 </resources>

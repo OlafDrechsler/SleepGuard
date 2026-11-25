@@ -11,6 +11,9 @@
     <string name="hint_interval_video">ബട്ടൺ കാണിക്കുന്നതുവരെ</string>
     <string name="hint_interval_audio">പ്ലേബാക്ക് നിർത്തുന്നതുവരെ</string>
     <string name="hint_timeout">സ്ക്രീൻ ലോക്ക് ആകുന്നതിനുമുമ്പ് ടാപ്പ് ചെയ്യാൻ</string>
+    <string name="title_grace">അധിക സമയം (മിനിറ്റ്)</string>
+    <string name="hint_grace">ലോക്ക് ആയ ശേഷം അൺലോക്ക് ചെയ്യാൻ</string>
+    <string name="desc_grace">ഉണർന്നിരുന്നിട്ടും ബട്ടൺ ശ്രദ്ധിച്ചില്ലേ? ഈ സമയത്തിനുള്ളിൽ ഫോൺ അൺലോക്ക് ചെയ്താൽ SleepGuard തുടർന്നും പ്രവർത്തിക്കും. 0 = ഉടൻ നിർത്തുക.</string>
     <string name="mode_video_desc">നിങ്ങൾ ഉണർന്നിരിക്കുന്നുവെന്ന് സ്ഥിരീകരിക്കാൻ ടാപ്പ് ചെയ്യുന്ന ഒരു ബട്ടൺ കാണിക്കുന്നു. ടാപ്പ് ചെയ്തില്ലെങ്കിൽ സ്ക്രീൻ ലോക്ക് ആകും.</string>
     <string name="mode_audio_desc">ഇടവേളയ്ക്ക് ശേഷം പ്ലേബാക്ക് വെറുതെ നിർത്തുന്നു, സ്ക്രീൻ ഓഫ് ആണെങ്കിലും (സംഗീതം, ഓഡിയോബുക്ക്, പോഡ്കാസ്റ്റ്).</string>
     <string name="onb_mode_title">ഒരു മോഡ് തിരഞ്ഞെടുക്കുക</string>

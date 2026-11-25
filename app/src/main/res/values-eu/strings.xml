@@ -11,6 +11,9 @@
     <string name="hint_interval_video">botoia agertu arte</string>
     <string name="hint_interval_audio">erreprodukzioa gelditu arte</string>
     <string name="hint_timeout">pantaila blokeatu aurretik sakatzeko</string>
+    <string name="title_grace">Grazia-denbora (minutuak)</string>
+    <string name="hint_grace">blokeatu ondoren desblokeatzeko</string>
+    <string name="desc_grace">Botoia ez duzu ikusi esna egon arren? Desblokeatu telefonoa denbora horretan eta SleepGuard-ek martxan jarraituko du. 0 = berehala gelditu.</string>
     <string name="mode_video_desc">Botoi bat agertzen da, esna zaudela berresteko sakatzen duzuna. Sakatzen ez baduzu, pantaila blokeatu egiten da.</string>
     <string name="mode_audio_desc">Erreprodukzioa tartearen ondoren gelditu egiten da, baita pantaila itzalita ere (musika, audio-liburuak, podcastak).</string>
     <string name="onb_mode_title">Aukeratu modu bat</string>

@@ -81,6 +81,7 @@ class MainActivity : AppCompatActivity() {
 
     private var intervalMinutes by mutableIntStateOf(5)
     private var timeoutSeconds by mutableIntStateOf(15)
+    private var graceMinutes by mutableIntStateOf(5)
     private var positionIndex by mutableIntStateOf(0)
     private var isRunning by mutableStateOf(false)
     private var showOnboarding by mutableStateOf(false)
@@ -113,6 +114,7 @@ class MainActivity : AppCompatActivity() {
         private const val PREFS_NAME = "sleepguard_prefs"
         private const val KEY_INTERVAL = "interval_minutes"
         private const val KEY_TIMEOUT = "timeout_seconds"
+        private const val KEY_GRACE = "grace_minutes"
         private const val KEY_POSITION = "position_index"
         private const val KEY_MODE = "audio_mode"
         private const val KEY_ONBOARDING_DONE = "onboarding_done"
@@ -191,12 +193,14 @@ class MainActivity : AppCompatActivity() {
                     MainScreen(
                         intervalMinutes = intervalMinutes,
                         timeoutSeconds = timeoutSeconds,
+                        graceMinutes = graceMinutes,
                         positionIndex = positionIndex,
                         positionLabels = positionLabels(),
                         isRunning = isRunning,
                         languageIndex = currentLanguageIndex(),
                         onIntervalChange = { intervalMinutes = it.coerceIn(1, 60) },
                         onTimeoutChange = { timeoutSeconds = it.coerceIn(5, 120) },
+                        onGraceChange = { graceMinutes = it.coerceIn(0, 30) },
                         onPositionChange = { positionIndex = it; saveSettings() },
                         onToggle = { if (isRunning) stopService() else startService() },
                         onLanguageChange = { changeLanguage(it) },
@@ -393,6 +397,7 @@ class MainActivity : AppCompatActivity() {
         val intent = Intent(this, OverlayService::class.java).apply {
             putExtra("interval_minutes", intervalMinutes)
             putExtra("timeout_seconds", timeoutSeconds)
+            putExtra("grace_minutes", graceMinutes)
             putExtra("position", positionKeys[positionIndex])
             putExtra("audio_mode", audioMode)
         }
@@ -424,6 +429,7 @@ class MainActivity : AppCompatActivity() {
         getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE).edit().apply {
             putInt(KEY_INTERVAL, intervalMinutes)
             putInt(KEY_TIMEOUT, timeoutSeconds)
+            putInt(KEY_GRACE, graceMinutes)
             putInt(KEY_POSITION, positionIndex)
             putBoolean(KEY_MODE, audioMode)
             apply()
@@ -434,6 +440,7 @@ class MainActivity : AppCompatActivity() {
         val prefs = getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
         intervalMinutes = prefs.getInt(KEY_INTERVAL, 5)
         timeoutSeconds = prefs.getInt(KEY_TIMEOUT, 15)
+        graceMinutes = prefs.getInt(KEY_GRACE, 5)
         positionIndex = prefs.getInt(KEY_POSITION, 0)
         audioMode = prefs.getBoolean(KEY_MODE, false)
     }
@@ -558,12 +565,14 @@ private val languageLabelsNative: List<String> = languageEntries.map { it.second
 private fun MainScreen(
     intervalMinutes: Int,
     timeoutSeconds: Int,
+    graceMinutes: Int,
     positionIndex: Int,
     positionLabels: List<String>,
     isRunning: Boolean,
     languageIndex: Int,
     onIntervalChange: (Int) -> Unit,
     onTimeoutChange: (Int) -> Unit,
+    onGraceChange: (Int) -> Unit,
     onPositionChange: (Int) -> Unit,
     onToggle: () -> Unit,
     onLanguageChange: (Int) -> Unit,
@@ -620,6 +629,16 @@ private fun MainScreen(
                     onMinus = { onTimeoutChange(timeoutSeconds - 5) },
                     onPlus = { onTimeoutChange(timeoutSeconds + 5) },
                     hint = stringResource(R.string.hint_timeout)
+                )
+
+                Spacer(Modifier.height(16.dp))
+                StepperCard(
+                    label = stringResource(R.string.title_grace),
+                    value = graceMinutes.toString(),
+                    onMinus = { onGraceChange(graceMinutes - 1) },
+                    onPlus = { onGraceChange(graceMinutes + 1) },
+                    hint = stringResource(R.string.hint_grace),
+                    description = stringResource(R.string.desc_grace)
                 )
 
                 Spacer(Modifier.height(16.dp))
@@ -698,7 +717,8 @@ private fun StepperCard(
     value: String,
     onMinus: () -> Unit,
     onPlus: () -> Unit,
-    hint: String? = null
+    hint: String? = null,
+    description: String? = null
 ) {
     val hintColor = MaterialTheme.colorScheme.onSurfaceVariant
     Card(modifier = Modifier.fillMaxWidth()) {
@@ -729,6 +749,14 @@ private fun StepperCard(
                 FilledTonalIconButton(onClick = onPlus) {
                     Icon(Icons.Rounded.Add, contentDescription = "plus")
                 }
+            }
+            if (!description.isNullOrEmpty()) {
+                Spacer(Modifier.height(8.dp))
+                Text(
+                    text = description,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = hintColor
+                )
             }
         }
     }

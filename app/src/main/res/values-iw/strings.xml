@@ -11,6 +11,9 @@
     <string name="hint_interval_video">עד שהכפתור מופיע</string>
     <string name="hint_interval_audio">עד שההשמעה נעצרת</string>
     <string name="hint_timeout">כדי להקיש לפני שהמסך ננעל</string>
+    <string name="title_grace">זמן חסד (דקות)</string>
+    <string name="hint_grace">לביטול הנעילה אחרי הנעילה</string>
+    <string name="desc_grace">פספסת את הכפתור למרות שאתה ער? בטל את נעילת הטלפון בתוך הזמן הזה ו-SleepGuard ימשיך לפעול. 0 = עצירה מיידית.</string>
     <string name="mode_video_desc">מופיע כפתור שאתה מקיש עליו כדי לאשר שאתה ער. אם לא, המסך ננעל.</string>
     <string name="mode_audio_desc">ההשמעה פשוט נעצרת אחרי המרווח, גם כשהמסך כבוי (מוזיקה, ספרי שמע, פודקאסטים).</string>
     <string name="onb_mode_title">בחר מצב</string>

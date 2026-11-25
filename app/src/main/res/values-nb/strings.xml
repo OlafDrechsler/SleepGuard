@@ -11,6 +11,9 @@
     <string name="hint_interval_video">til knappen vises</string>
     <string name="hint_interval_audio">til avspillingen pauses</string>
     <string name="hint_timeout">til å trykke før skjermen låses</string>
+    <string name="title_grace">Ekstra tid (minutter)</string>
+    <string name="hint_grace">til å låse opp etter låsing</string>
+    <string name="desc_grace">Gikk du glipp av knappen selv om du er våken? Lås opp telefonen innen denne tiden, så fortsetter SleepGuard. 0 = stopp med en gang.</string>
     <string name="mode_video_desc">En knapp vises som du trykker på for å bekrefte at du er våken. Hvis du ikke gjør det, låses skjermen.</string>
     <string name="mode_audio_desc">Avspillingen stopper ganske enkelt etter intervallet, også med skjermen av (musikk, lydbøker, podkaster).</string>
     <string name="onb_mode_title">Velg en modus</string>

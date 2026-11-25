@@ -11,6 +11,9 @@
     <string name="hint_interval_video">մինչև կոճակի հայտնվելը</string>
     <string name="hint_interval_audio">մինչև նվագարկման դադարը</string>
     <string name="hint_timeout">էկրանի կողպվելուց առաջ հպելու համար</string>
+    <string name="title_grace">Լրացուցիչ ժամանակ (րոպե)</string>
+    <string name="hint_grace">կողպելուց հետո ապակողպելու համար</string>
+    <string name="desc_grace">Բաց թողե՞լ եք կոճակը, թեև արթուն եք։ Ապակողպեք հեռախոսը այս ժամանակում, և SleepGuard-ը կշարունակի աշխատել։ 0 = անմիջապես կանգնեցնել։</string>
     <string name="mode_video_desc">Հայտնվում է կոճակ, որին հպում եք՝ հաստատելու, որ արթուն եք։ Եթե չհպեք, էկրանը կկողպվի։</string>
     <string name="mode_audio_desc">Նվագարկումը պարզապես դադարում է ընդմիջումից հետո, նույնիսկ անջատված էկրանով (երաժշտություն, աուդիոգրքեր, փոդքասթներ)։</string>
     <string name="onb_mode_title">Ընտրեք ռեժիմ</string>

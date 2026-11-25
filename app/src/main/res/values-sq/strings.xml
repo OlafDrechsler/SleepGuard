@@ -11,6 +11,9 @@
     <string name="hint_interval_video">derisa të shfaqet butoni</string>
     <string name="hint_interval_audio">derisa të ndalojë luajtja</string>
     <string name="hint_timeout">për të prekur para se ekrani të kyçet</string>
+    <string name="title_grace">Kohë shtesë (minuta)</string>
+    <string name="hint_grace">për ta zhbllokuar pas kyçjes</string>
+    <string name="desc_grace">E humbe butonin, megjithëse je zgjuar? Zhblloko telefonin brenda kësaj kohe dhe SleepGuard vazhdon të punojë. 0 = ndalo menjëherë.</string>
     <string name="mode_video_desc">Shfaqet një buton që e prekni për të konfirmuar se jeni zgjuar. Nëse nuk e bëni, ekrani kyçet.</string>
     <string name="mode_audio_desc">Luajtja thjesht ndalon pas intervalit, edhe me ekranin të fikur (muzikë, audiolibra, podkaste).</string>
     <string name="onb_mode_title">Zgjidhni një modalitet</string>

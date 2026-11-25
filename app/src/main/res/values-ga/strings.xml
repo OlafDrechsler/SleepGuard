@@ -59,4 +59,7 @@
     <string name="hint_interval_video">go dtí go dtaispeánfaidh an cnaipe</string>
     <string name="hint_interval_audio">go dtí go stadfaidh an athsheinm</string>
     <string name="hint_timeout">le tapáil sula nglasáiltear an scáileán</string>
+    <string name="title_grace">Am breise (nóiméid)</string>
+    <string name="hint_grace">le díghlasáil tar éis glasála</string>
+    <string name="desc_grace">Níor thug tú an cnaipe faoi deara cé go bhfuil tú i do dhúiseacht? Díghlasáil an fón laistigh den am seo agus leanfaidh SleepGuard ar aghaidh. 0 = stad láithreach.</string>
 </resources>

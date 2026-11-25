@@ -59,4 +59,7 @@
     <string name="hint_interval_video">kunnes painike tulee näkyviin</string>
     <string name="hint_interval_audio">kunnes toisto keskeytyy</string>
     <string name="hint_timeout">napauttamalla ennen kuin näyttö lukittuu</string>
+    <string name="title_grace">Lisäaika (minuutit)</string>
+    <string name="hint_grace">lukituksen avaamiseen lukituksen jälkeen</string>
+    <string name="desc_grace">Jäikö painike huomaamatta, vaikka olet hereillä? Avaa puhelimen lukitus tämän ajan kuluessa, niin SleepGuard jatkaa toimintaansa. 0 = lopeta heti.</string>
 </resources>

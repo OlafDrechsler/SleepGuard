@@ -11,6 +11,9 @@
     <string name="hint_interval_video">រហូតដល់ប៊ូតុងបង្ហាញ</string>
     <string name="hint_interval_audio">រហូតដល់ការចាក់ឈប់</string>
     <string name="hint_timeout">ដើម្បីប៉ះមុនពេលអេក្រង់ចាក់សោ</string>
+    <string name="title_grace">ពេលវេលាបន្ថែម (នាទី)</string>
+    <string name="hint_grace">ដើម្បីដោះសោក្រោយពេលចាក់សោ</string>
+    <string name="desc_grace">មើលរំលងប៊ូតុង ទោះបីអ្នកនៅភ្ញាក់? ដោះសោទូរសព្ទក្នុងរយៈពេលនេះ ហើយ SleepGuard នឹងបន្តដំណើរការ។ 0 = បញ្ឈប់ភ្លាមៗ។</string>
     <string name="mode_video_desc">ប៊ូតុងមួយនឹងបង្ហាញ ដែលអ្នកប៉ះដើម្បីបញ្ជាក់ថាអ្នកនៅភ្ញាក់។ បើអ្នកមិនប៉ះទេ អេក្រង់នឹងចាក់សោ។</string>
     <string name="mode_audio_desc">ការចាក់នឹងឈប់ក្រោយចន្លោះពេល សូម្បីតែពេលអេក្រង់បិទ (តន្ត្រី សៀវភៅសំឡេង ផតខាស្ត)។</string>
     <string name="onb_mode_title">ជ្រើសរើសរបៀបមួយ</string>

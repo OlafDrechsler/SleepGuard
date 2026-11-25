@@ -11,6 +11,9 @@
     <string name="hint_interval_video">пакуль не з\'явіцца кнопка</string>
     <string name="hint_interval_audio">пакуль прайграванне не спыніцца</string>
     <string name="hint_timeout">каб націснуць, перш чым экран заблакуецца</string>
+    <string name="title_grace">Дадатковы час (хвіліны)</string>
+    <string name="hint_grace">каб разблакіраваць пасля блакіроўкі</string>
+    <string name="desc_grace">Прапусціў кнопку, хоць не спіш? Разблакіруй тэлефон на працягу гэтага часу, і SleepGuard працягне працу. 0 = спыніць адразу.</string>
     <string name="mode_video_desc">З\'яўляецца кнопка, якую вы націскаеце, каб пацвердзіць, што не спіце. Калі не націснеце, экран блакуецца.</string>
     <string name="mode_audio_desc">Прайграванне проста спыняецца пасля інтэрвалу, нават з выключаным экранам (музыка, аўдыякнігі, падкасты).</string>
     <string name="onb_mode_title">Выберыце рэжым</string>

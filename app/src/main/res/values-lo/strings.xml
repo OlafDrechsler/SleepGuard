@@ -11,6 +11,9 @@
     <string name="hint_interval_video">ຈົນກວ່າປຸ່ມຈະປາກົດ</string>
     <string name="hint_interval_audio">ຈົນກວ່າການຫຼິ້ນຈະຢຸດ</string>
     <string name="hint_timeout">ເພື່ອແຕະກ່ອນໜ້າຈໍຈະລັອກ</string>
+    <string name="title_grace">ເວລາເພີ່ມ (ນາທີ)</string>
+    <string name="hint_grace">ເພື່ອປົດລັອກຫຼັງຈາກລັອກ</string>
+    <string name="desc_grace">ພາດປຸ່ມທັງທີ່ຍັງຕື່ນຢູ່ບໍ? ປົດລັອກໂທລະສັບພາຍໃນເວລານີ້ ແລ້ວ SleepGuard ຈະເຮັດວຽກຕໍ່. 0 = ຢຸດທັນທີ.</string>
     <string name="mode_video_desc">ຈະມີປຸ່ມປາກົດຂຶ້ນທີ່ທ່ານແຕະເພື່ອຢືນຢັນວ່າທ່ານຍັງຕື່ນຢູ່. ຖ້າບໍ່ແຕะ ໜ້າຈໍຈະລັອກ.</string>
     <string name="mode_audio_desc">ການຫຼິ້ນຈະຢຸດຫຼັງຈາກໄລຍະ ເຖິງແມ່ນປິດໜ້າຈໍ (ເພງ, ປຶ້ມສຽງ, ພັອດແຄສ).</string>
     <string name="onb_mode_title">ເລືອກໂໝດ</string>

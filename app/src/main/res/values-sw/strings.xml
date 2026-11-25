@@ -11,6 +11,9 @@
     <string name="hint_interval_video">hadi kitufe kitakapoonekana</string>
     <string name="hint_interval_audio">hadi uchezaji utakaposimama</string>
     <string name="hint_timeout">kugusa kabla skrini haijafungwa</string>
+    <string name="title_grace">Muda wa ziada (dakika)</string>
+    <string name="hint_grace">kufungua baada ya kufunga skrini</string>
+    <string name="desc_grace">Umekosa kitufe ingawa uko macho? Fungua simu ndani ya muda huu na SleepGuard itaendelea kufanya kazi. 0 = simamisha mara moja.</string>
     <string name="mode_video_desc">Kitufe huonekana ambacho unagusa ili kuthibitisha kuwa umeamka. Usipofanya hivyo, skrini hufungwa.</string>
     <string name="mode_audio_desc">Uchezaji husimama tu baada ya kipindi, hata skrini ikiwa imezimwa (muziki, vitabu vya sauti, podikasti).</string>
     <string name="onb_mode_title">Chagua hali</string>

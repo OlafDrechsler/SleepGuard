@@ -11,6 +11,9 @@
     <string name="hint_interval_video">cho đến khi nút xuất hiện</string>
     <string name="hint_interval_audio">cho đến khi tạm dừng phát</string>
     <string name="hint_timeout">để chạm trước khi màn hình khóa</string>
+    <string name="title_grace">Thời gian gia hạn (phút)</string>
+    <string name="hint_grace">để mở khóa sau khi khóa</string>
+    <string name="desc_grace">Bỏ lỡ nút dù bạn vẫn còn thức? Mở khóa điện thoại trong khoảng thời gian này và SleepGuard sẽ tiếp tục chạy. 0 = dừng ngay.</string>
     <string name="mode_video_desc">Một nút xuất hiện để bạn chạm nhằm xác nhận bạn còn thức. Nếu không, màn hình sẽ khóa.</string>
     <string name="mode_audio_desc">Việc phát chỉ đơn giản dừng lại sau khoảng thời gian, kể cả khi màn hình đã tắt (nhạc, sách nói, podcast).</string>
     <string name="onb_mode_title">Chọn một chế độ</string>

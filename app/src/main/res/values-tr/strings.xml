@@ -64,4 +64,7 @@
     <string name="hint_interval_video">düğme görünene kadar</string>
     <string name="hint_interval_audio">oynatma duraklayana kadar</string>
     <string name="hint_timeout">ekran kilitlenmeden önce dokunmak için</string>
+    <string name="title_grace">Ek süre (dakika)</string>
+    <string name="hint_grace">kilitlendikten sonra açmak için</string>
+    <string name="desc_grace">Uyanık olduğun halde düğmeyi mi kaçırdın? Bu süre içinde telefonun kilidini aç, SleepGuard çalışmaya devam eder. 0 = hemen durdur.</string>
 </resources>

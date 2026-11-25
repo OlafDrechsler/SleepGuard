@@ -11,6 +11,9 @@
     <string name="hint_interval_video">түйме пайда болғанша</string>
     <string name="hint_interval_audio">ойнату тоқтағанша</string>
     <string name="hint_timeout">экран құлыпталмай тұрып түрту үшін</string>
+    <string name="title_grace">Қосымша уақыт (минут)</string>
+    <string name="hint_grace">құлыптан кейін ашу үшін</string>
+    <string name="desc_grace">Ояу болсаң да түймені байқамай қалдың ба? Осы уақыт ішінде телефонның құлпын ашсаң, SleepGuard жұмысын жалғастырады. 0 = бірден тоқтату.</string>
     <string name="mode_video_desc">Ояу екеніңізді растау үшін түртетін түйме пайда болады. Түртпесеңіз, экран құлыпталады.</string>
     <string name="mode_audio_desc">Ойнату аралықтан кейін жай ғана тоқтайды, тіпті экран өшірулі болса да (музыка, аудиокітаптар, подкасттар).</string>
     <string name="onb_mode_title">Режимді таңдаңыз</string>

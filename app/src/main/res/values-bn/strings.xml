@@ -11,6 +11,9 @@
     <string name="hint_interval_video">বোতাম না দেখানো পর্যন্ত</string>
     <string name="hint_interval_audio">প্লেব্যাক থামা পর্যন্ত</string>
     <string name="hint_timeout">স্ক্রিন লক হওয়ার আগে ট্যাপ করার জন্য</string>
+    <string name="title_grace">অতিরিক্ত সময় (মিনিট)</string>
+    <string name="hint_grace">লক হওয়ার পর আনলক করার জন্য</string>
+    <string name="desc_grace">জেগে থেকেও বোতামটি চোখ এড়িয়ে গেছে? এই সময়ের মধ্যে ফোন আনলক করুন, SleepGuard চলতে থাকবে। 0 = সঙ্গে সঙ্গে বন্ধ।</string>
     <string name="mode_video_desc">একটি বোতাম দেখা যায় যেটি ট্যাপ করে আপনি নিশ্চিত করেন যে আপনি জেগে আছেন। না করলে স্ক্রিন লক হয়ে যায়।</string>
     <string name="mode_audio_desc">বিরতির পরে প্লেব্যাক কেবল থেমে যায়, স্ক্রিন বন্ধ থাকলেও (গান, অডিওবুক, পডকাস্ট)।</string>
     <string name="onb_mode_title">একটি মোড বেছে নিন</string>

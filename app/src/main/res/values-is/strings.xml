@@ -11,6 +11,9 @@
     <string name="hint_interval_video">þar til hnappurinn birtist</string>
     <string name="hint_interval_audio">þar til spilun er sett í bið</string>
     <string name="hint_timeout">til að ýta áður en skjárinn læsist</string>
+    <string name="title_grace">Viðbótartími (mínútur)</string>
+    <string name="hint_grace">til að aflæsa eftir læsingu</string>
+    <string name="desc_grace">Misstirðu af hnappnum þótt þú sért vakandi? Aflæstu símanum innan þessa tíma og SleepGuard heldur áfram. 0 = stöðva strax.</string>
     <string name="mode_video_desc">Hnappur birtist sem þú ýtir á til að staðfesta að þú sért vakandi. Ef þú gerir það ekki læsist skjárinn.</string>
     <string name="mode_audio_desc">Spilun stöðvast einfaldlega eftir millibilið, líka þegar skjárinn er slökktur (tónlist, hljóðbækur, hlaðvörp).</string>
     <string name="onb_mode_title">Veldu ham</string>

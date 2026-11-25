@@ -59,4 +59,7 @@
     <string name="hint_interval_video">直到按钮出现</string>
     <string name="hint_interval_audio">直到播放暂停</string>
     <string name="hint_timeout">在屏幕锁定前轻点</string>
+    <string name="title_grace">宽限时间（分钟）</string>
+    <string name="hint_grace">锁屏后解锁</string>
+    <string name="desc_grace">明明醒着却没注意到按钮？在此时间内解锁手机，SleepGuard 将继续运行。0 = 立即停止。</string>
 </resources>

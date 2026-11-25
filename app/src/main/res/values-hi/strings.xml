@@ -11,6 +11,9 @@
     <string name="hint_interval_video">जब तक बटन दिखाई न दे</string>
     <string name="hint_interval_audio">जब तक प्लेबैक रुक न जाए</string>
     <string name="hint_timeout">स्क्रीन लॉक होने से पहले टैप करने के लिए</string>
+    <string name="title_grace">अतिरिक्त समय (मिनट)</string>
+    <string name="hint_grace">लॉक होने के बाद अनलॉक करने के लिए</string>
+    <string name="desc_grace">जागते हुए भी बटन छूट गया? इस समय के भीतर फ़ोन अनलॉक करें और SleepGuard चलता रहेगा। 0 = तुरंत बंद करें।</string>
     <string name="mode_video_desc">एक बटन दिखाई देता है जिसे आप टैप करके पुष्टि करते हैं कि आप जाग रहे हैं। यदि आप ऐसा नहीं करते, तो स्क्रीन लॉक हो जाती है।</string>
     <string name="mode_audio_desc">अंतराल के बाद प्लेबैक बस रुक जाता है, स्क्रीन बंद होने पर भी (संगीत, ऑडियोबुक, पॉडकास्ट)।</string>
     <string name="onb_mode_title">एक मोड चुनें</string>

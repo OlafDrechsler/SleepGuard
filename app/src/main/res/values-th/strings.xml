@@ -11,6 +11,9 @@
     <string name="hint_interval_video">จนกว่าปุ่มจะปรากฏ</string>
     <string name="hint_interval_audio">จนกว่าการเล่นจะหยุด</string>
     <string name="hint_timeout">เพื่อแตะก่อนหน้าจอจะล็อก</string>
+    <string name="title_grace">เวลาผ่อนผัน (นาที)</string>
+    <string name="hint_grace">เพื่อปลดล็อกหลังจากล็อก</string>
+    <string name="desc_grace">พลาดปุ่มทั้งที่ยังตื่นอยู่ใช่ไหม? ปลดล็อกโทรศัพท์ภายในเวลานี้ แล้ว SleepGuard จะทำงานต่อ 0 = หยุดทันที</string>
     <string name="mode_video_desc">จะมีปุ่มปรากฏขึ้นให้คุณแตะเพื่อยืนยันว่าคุณยังตื่นอยู่ หากไม่แตะ หน้าจอจะล็อก</string>
     <string name="mode_audio_desc">การเล่นจะหยุดหลังจากช่วงเวลาที่กำหนด แม้ปิดหน้าจอ (เพลง หนังสือเสียง พอดแคสต์)</string>
     <string name="onb_mode_title">เลือกโหมด</string>

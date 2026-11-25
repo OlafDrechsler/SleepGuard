@@ -59,4 +59,7 @@
     <string name="hint_interval_video">până când apare butonul</string>
     <string name="hint_interval_audio">până când redarea se oprește</string>
     <string name="hint_timeout">pentru a atinge ecranul înainte ca acesta să se blocheze</string>
+    <string name="title_grace">Timp de grație (minute)</string>
+    <string name="hint_grace">pentru deblocare după blocare</string>
+    <string name="desc_grace">Ai ratat butonul, deși ești treaz? Deblochează telefonul în acest interval și SleepGuard continuă să ruleze. 0 = oprire imediată.</string>
 </resources>

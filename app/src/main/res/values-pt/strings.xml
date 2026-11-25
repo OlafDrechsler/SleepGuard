@@ -64,4 +64,7 @@
     <string name="hint_interval_video">até o botão aparecer</string>
     <string name="hint_interval_audio">até a reprodução parar</string>
     <string name="hint_timeout">para tocar antes de o ecrã bloquear</string>
+    <string name="title_grace">Tempo de tolerância (minutos)</string>
+    <string name="hint_grace">para desbloquear após o bloqueio</string>
+    <string name="desc_grace">Não viu o botão, embora esteja acordado? Desbloqueie o telefone dentro deste tempo e o SleepGuard continua ativo. 0 = parar imediatamente.</string>
 </resources>

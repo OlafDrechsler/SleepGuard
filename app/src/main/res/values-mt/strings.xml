@@ -59,4 +59,7 @@
     <string name="hint_interval_video">sakemm il-buttuna tidher</string>
     <string name="hint_interval_audio">sakemm il-plejbek jieqaf</string>
     <string name="hint_timeout">biex tikklikkja qabel l-iskrin jinblokka</string>
+    <string name="title_grace">Ħin addizzjonali (minuti)</string>
+    <string name="hint_grace">biex tiftaħ wara l-illokkjar</string>
+    <string name="desc_grace">Qbiżt il-buttuna għalkemm int imqajjem? Iftaħ it-telefon f\'dan il-ħin u SleepGuard ikompli jaħdem. 0 = waqqaf mill-ewwel.</string>
 </resources>

@@ -10,6 +10,9 @@
     <string name="hint_interval_video">直到按鈕出現為止</string>
     <string name="hint_interval_audio">直到播放暫停為止</string>
     <string name="hint_timeout">在熒幕鎖定前輕觸</string>
+    <string name="title_grace">寬限時間（分鐘）</string>
+    <string name="hint_grace">鎖定後解鎖</string>
+    <string name="desc_grace">明明醒著卻沒留意到按鈕？在此時間內解鎖手機，SleepGuard 會繼續運行。0 = 立即停止。</string>
     <string name="mode_video_desc">熒幕上會出現一個按鈕，您需輕觸它以確認自己尚未入睡。若未輕觸，熒幕將鎖定。</string>
     <string name="mode_audio_desc">間隔結束後，即使熒幕已關閉，播放亦會停止（音樂、有聲書、Podcast）。</string>
     <string name="onb_mode_title">選擇模式</string>

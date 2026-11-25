@@ -64,4 +64,7 @@
     <string name="hint_interval_video">jusqu\'à ce que le bouton apparaisse</string>
     <string name="hint_interval_audio">jusqu\'à ce que la lecture soit mise en pause</string>
     <string name="hint_timeout">pour appuyer avant que l\'écran ne se verrouille</string>
+    <string name="title_grace">Délai de grâce (minutes)</string>
+    <string name="hint_grace">pour déverrouiller après le verrouillage</string>
+    <string name="desc_grace">Vous avez manqué le bouton alors que vous êtes éveillé ? Déverrouillez le téléphone dans ce délai et SleepGuard continue. 0 = arrêt immédiat.</string>
 </resources>

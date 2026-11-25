@@ -11,6 +11,9 @@
     <string name="hint_interval_video">sehingga butang muncul</string>
     <string name="hint_interval_audio">sehingga main balik terhenti</string>
     <string name="hint_timeout">untuk diketik sebelum skrin dikunci</string>
+    <string name="title_grace">Masa tambahan (minit)</string>
+    <string name="hint_grace">untuk membuka kunci selepas dikunci</string>
+    <string name="desc_grace">Terlepas butang walaupun masih berjaga? Buka kunci telefon dalam masa ini dan SleepGuard terus berjalan. 0 = berhenti serta-merta.</string>
     <string name="mode_video_desc">Satu butang muncul yang anda ketik untuk mengesahkan anda berjaga. Jika tidak, skrin akan dikunci.</string>
     <string name="mode_audio_desc">Main balik hanya berhenti selepas selang, walaupun skrin dimatikan (muzik, buku audio, podcast).</string>
     <string name="onb_mode_title">Pilih satu mod</string>

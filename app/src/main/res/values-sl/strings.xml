@@ -59,4 +59,7 @@
     <string name="hint_interval_video">dokler se ne prikaže gumb</string>
     <string name="hint_interval_audio">dokler se predvajanje ne ustavi</string>
     <string name="hint_timeout">da tapnete, preden se zaslon zaklene</string>
+    <string name="title_grace">Dodatni čas (minute)</string>
+    <string name="hint_grace">za odklep po zaklepu</string>
+    <string name="desc_grace">Ste spregledali gumb, čeprav ste budni? Odklenite telefon v tem času in SleepGuard bo deloval naprej. 0 = takoj ustavi.</string>
 </resources>
