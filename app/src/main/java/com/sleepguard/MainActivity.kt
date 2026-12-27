@@ -31,6 +31,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
@@ -120,6 +121,9 @@ class MainActivity : AppCompatActivity() {
         private const val KEY_ONBOARDING_DONE = "onboarding_done"
         private const val KEY_LANG_CHOSEN = "onboarding_lang_chosen"
         private const val KEY_LANG_INDEX = "language_index"
+        // Zuletzt angezeigte Onboarding-Seite (Fortsetzen nach App-Neustart).
+        private const val KEY_ONB_PAGE = "onboarding_page"
+        private const val ONB_LAST_PAGE = 7
         private const val KEY_WELCOME_VERSION = "welcome_version"
         // Erhoehen, um nach einem Update den Welcome-Flow (v.a. die Sprachauswahl)
         // einmalig erneut zu erzwingen. 13 = Afrikaans alphabetisch vor allen
@@ -164,10 +168,14 @@ class MainActivity : AppCompatActivity() {
         val forceLangRepick = onboardingDone &&
             prefs.getInt(KEY_WELCOME_VERSION, 0) < WELCOME_VERSION
         showOnboarding = !onboardingDone || forceLangRepick
-        // Beim erzwungenen Re-Pick immer auf der Sprachseite (0) starten; sonst wie
-        // gehabt die Sprachseite ueberspringen, falls schon einmal gewaehlt.
-        onboardingStartPage =
-            if (!forceLangRepick && prefs.getBoolean(KEY_LANG_CHOSEN, false)) 1 else 0
+        // Beim erzwungenen Re-Pick immer auf der Sprachseite (0) starten; sonst
+        // die Sprachseite ueberspringen, falls schon einmal gewaehlt, und beim
+        // Erst-Onboarding auf der zuletzt angezeigten Seite weitermachen.
+        onboardingStartPage = when {
+            forceLangRepick || !prefs.getBoolean(KEY_LANG_CHOSEN, false) -> 0
+            !onboardingDone -> prefs.getInt(KEY_ONB_PAGE, 1).coerceIn(1, ONB_LAST_PAGE)
+            else -> 1
+        }
 
         setContent {
             SleepGuardTheme {
@@ -187,6 +195,7 @@ class MainActivity : AppCompatActivity() {
                         onRequestAdmin = { requestDeviceAdmin() },
                         onRequestBattery = { requestBatteryExemption() },
                         onRequestNotif = { requestNotificationPermission() },
+                        onPageChange = { saveOnboardingPage(it) },
                         onFinish = { finishOnboarding() }
                     )
                 } else {
@@ -254,26 +263,56 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun requestOverlayPermission() {
-        overlayPermissionLauncher.launch(
-            Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:$packageName"))
+        launchSafely(
+            overlayPermissionLauncher,
+            Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:$packageName")),
+            Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION),
+            appDetailsIntent()
         )
     }
 
     private fun requestDeviceAdmin() {
         val adminComponent = ComponentName(this, SleepGuardDeviceAdmin::class.java)
-        deviceAdminLauncher.launch(
+        launchSafely(
+            deviceAdminLauncher,
             Intent(DevicePolicyManager.ACTION_ADD_DEVICE_ADMIN).apply {
                 putExtra(DevicePolicyManager.EXTRA_DEVICE_ADMIN, adminComponent)
                 putExtra(DevicePolicyManager.EXTRA_ADD_EXPLANATION, getString(R.string.admin_description))
-            }
+            },
+            // Geraeteadmin-Apps sind meist unter "Sicherheit" gelistet.
+            Intent(Settings.ACTION_SECURITY_SETTINGS),
+            appDetailsIntent()
         )
     }
 
     private fun requestBatteryExemption() {
         @Suppress("BatteryLife")
-        batteryOptLauncher.launch(
-            Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, Uri.parse("package:$packageName"))
+        launchSafely(
+            batteryOptLauncher,
+            Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, Uri.parse("package:$packageName")),
+            Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS),
+            appDetailsIntent()
         )
+    }
+
+    private fun appDetailsIntent() =
+        Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:$packageName"))
+
+    /**
+     * Startet die erste verfuegbare Einstellungsseite. Manche Geraete/ROMs haben
+     * einzelne Seiten nicht (ActivityNotFoundException) oder verbieten sie per
+     * Richtlinie (SecurityException) — das darf die App nicht abstuerzen lassen.
+     */
+    private fun launchSafely(launcher: ActivityResultLauncher<Intent>, vararg intents: Intent) {
+        for (intent in intents) {
+            try {
+                launcher.launch(intent)
+                return
+            } catch (e: RuntimeException) {
+                // naechste Alternative versuchen
+            }
+        }
+        permissionTick++
     }
 
     /** Vor Android 13 gibt es die Laufzeit-Berechtigung nicht — gilt als erteilt. */
@@ -306,9 +345,11 @@ class MainActivity : AppCompatActivity() {
         try {
             startActivity(intent)
         } catch (e: Exception) {
-            startActivity(
-                Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:$packageName"))
-            )
+            try {
+                startActivity(appDetailsIntent())
+            } catch (e2: Exception) {
+                permissionTick++
+            }
         }
     }
 
@@ -322,8 +363,16 @@ class MainActivity : AppCompatActivity() {
         getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE).edit()
             .putBoolean(KEY_ONBOARDING_DONE, true)
             .putInt(KEY_WELCOME_VERSION, WELCOME_VERSION)
+            .remove(KEY_ONB_PAGE)
             .apply()
         showOnboarding = false
+    }
+
+    /** Merkt die Seite nur waehrend des Erst-Onboardings (danach irrelevant). */
+    private fun saveOnboardingPage(page: Int) {
+        val prefs = getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+        if (prefs.getBoolean(KEY_ONBOARDING_DONE, false)) return
+        prefs.edit().putInt(KEY_ONB_PAGE, page).apply()
     }
 
     private fun positionLabels(): List<String> = listOf(
@@ -580,7 +629,26 @@ private fun MainScreen(
     audioMode: Boolean,
     onModeChange: (Boolean) -> Unit
 ) {
-    Scaffold { innerPadding ->
+    // Start/Stop sitzt fest am unteren Rand (ausserhalb des Scrollbereichs),
+    // damit er im Video-Modus mit seinen zusaetzlichen Karten nicht unter den
+    // Bildschirmrand rutscht (GitHub-Issue #5).
+    Scaffold(
+        bottomBar = {
+            Button(
+                onClick = onToggle,
+                modifier = Modifier
+                    .navigationBarsPadding()
+                    .padding(horizontal = 24.dp, vertical = 12.dp)
+                    .fillMaxWidth()
+                    .height(56.dp)
+            ) {
+                Text(
+                    text = stringResource(if (isRunning) R.string.btn_stop else R.string.btn_start),
+                    style = MaterialTheme.typography.titleMedium
+                )
+            }
+        }
+    ) { innerPadding ->
         Column(
             modifier = Modifier
                 .fillMaxSize()
@@ -647,19 +715,6 @@ private fun MainScreen(
                     options = positionLabels,
                     selectedIndex = positionIndex,
                     onSelect = onPositionChange
-                )
-            }
-
-            Spacer(Modifier.height(28.dp))
-            Button(
-                onClick = onToggle,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .height(56.dp)
-            ) {
-                Text(
-                    text = stringResource(if (isRunning) R.string.btn_stop else R.string.btn_start),
-                    style = MaterialTheme.typography.titleMedium
                 )
             }
 

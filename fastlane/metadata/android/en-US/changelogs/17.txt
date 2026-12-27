@@ -1,0 +1,1 @@
+Fixes: the Start button now always stays visible at the bottom, the setup wizard resumes where you left off, and opening a permission page can no longer crash the app. Improved build optimisation.

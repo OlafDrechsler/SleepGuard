@@ -21,8 +21,8 @@ android {
         applicationId "com.sleepguard"
         minSdk 26
         targetSdk 36
-        versionCode 16
-        versionName "1.8.0"
+        versionCode 17
+        versionName "1.8.1"
     }
 
     // Entfernt den von AGP eingefuegten "Dependency metadata"-Signaturblock.
@@ -75,7 +75,7 @@ dependencies {
     // appcompat bleibt: AppCompatActivity wird fuer die Pro-App-Sprache
     // (AppCompatDelegate.setApplicationLocales) weiterhin benoetigt.
     implementation 'androidx.appcompat:appcompat:1.7.0'
-    implementation 'androidx.activity:activity-compose:1.9.3'
+    implementation 'androidx.activity:activity-compose:1.13.1'
 
     // Jetpack Compose (Material 3)
     def composeBom = platform('androidx.compose:compose-bom:2024.12.01')

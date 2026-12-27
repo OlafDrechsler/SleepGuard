@@ -1,0 +1,1 @@
+Fehlerbehebungen: Der Start-Button bleibt jetzt immer unten sichtbar, die Einrichtung macht dort weiter, wo du aufgehört hast, und das Öffnen einer Berechtigungsseite kann die App nicht mehr abstürzen lassen. Verbesserte Build-Optimierung.

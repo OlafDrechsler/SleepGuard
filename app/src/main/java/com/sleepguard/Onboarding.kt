@@ -36,6 +36,7 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.remember
@@ -54,8 +55,8 @@ import androidx.compose.ui.unit.dp
  * Berechtigungen mit Erklärung. Nicht-blockierend — jede Seite lässt sich auch
  * ohne Erteilen weiterklicken (der Hauptscreen prüft beim Start erneut).
  *
- * Seiten: 0 Sprache · 1 Willkommen · 2 Overlay · 3 Geräteadmin · 4 Akku ·
- * 5 Benachrichtigung · 6 Fertig
+ * Seiten: 0 Sprache · 1 Willkommen · 2 Modus · 3 Overlay · 4 Geräteadmin ·
+ * 5 Akku · 6 Benachrichtigung · 7 Fertig
  */
 @Composable
 fun OnboardingScreen(
@@ -73,9 +74,13 @@ fun OnboardingScreen(
     onRequestAdmin: () -> Unit,
     onRequestBattery: () -> Unit,
     onRequestNotif: () -> Unit,
+    onPageChange: (Int) -> Unit,
     onFinish: () -> Unit
 ) {
     var page by rememberSaveable { mutableIntStateOf(startPage) }
+    // Aktuelle Seite dauerhaft merken, damit der Flow nach dem Beenden der App
+    // dort weitergeht (rememberSaveable allein ueberlebt kein Wegwischen).
+    LaunchedEffect(page) { onPageChange(page) }
 
     Scaffold { innerPadding ->
         Column(
