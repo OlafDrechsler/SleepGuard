@@ -67,4 +67,7 @@
     <string name="title_grace">Ek süre (dakika)</string>
     <string name="hint_grace">kilitlendikten sonra açmak için</string>
     <string name="desc_grace">Uyanık olduğun halde düğmeyi mi kaçırdın? Bu süre içinde telefonun kilidini aç, SleepGuard çalışmaya devam eder. 0 = hemen durdur.</string>
+    <string name="menu_more">Diğer seçenekler</string>
+    <string name="menu_uninstall">Uygulamayı kaldır</string>
+    <string name="uninstall_text">SleepGuard cihaz yöneticisi iznini bırakacak. Ardından uygulama bilgileri açılır ve uygulamayı oradan kaldırabilirsiniz.</string>
 </resources>

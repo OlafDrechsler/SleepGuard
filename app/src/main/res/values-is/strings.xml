@@ -67,4 +67,7 @@
     <string name="onb_next">Næst</string>
     <string name="onb_back">Til baka</string>
     <string name="onb_finish">Hefjast handa</string>
+    <string name="menu_more">Fleiri valkostir</string>
+    <string name="menu_uninstall">Fjarlægja forrit</string>
+    <string name="uninstall_text">SleepGuard afsalar sér stjórnandaheimild tækisins. Síðan opnast upplýsingar um forritið þar sem þú getur fjarlægt það.</string>
 </resources>

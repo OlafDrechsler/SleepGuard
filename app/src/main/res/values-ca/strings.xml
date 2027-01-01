@@ -67,4 +67,7 @@
     <string name="onb_next">Següent</string>
     <string name="onb_back">Enrere</string>
     <string name="onb_finish">Comença</string>
+    <string name="menu_more">Més opcions</string>
+    <string name="menu_uninstall">Desinstal·la l\'aplicació</string>
+    <string name="uninstall_text">SleepGuard renunciarà al permís d\'administrador del dispositiu. Després s\'obrirà la informació de l\'aplicació, on la podràs desinstal·lar.</string>
 </resources>

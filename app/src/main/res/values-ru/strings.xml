@@ -62,4 +62,7 @@
     <string name="title_grace">Запасное время (минуты)</string>
     <string name="hint_grace">чтобы разблокировать после блокировки</string>
     <string name="desc_grace">Пропустил кнопку, хотя не спишь? Разблокируй телефон в течение этого времени, и SleepGuard продолжит работу. 0 = остановить сразу.</string>
+    <string name="menu_more">Другие параметры</string>
+    <string name="menu_uninstall">Удалить приложение</string>
+    <string name="uninstall_text">SleepGuard откажется от прав администратора устройства. Затем откроется информация о приложении, где его можно удалить.</string>
 </resources>

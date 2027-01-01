@@ -67,4 +67,7 @@
     <string name="onb_next">ຕໍ່ໄປ</string>
     <string name="onb_back">ກັບຄືນ</string>
     <string name="onb_finish">ເລີ່ມກັນເລີຍ</string>
+    <string name="menu_more">ຕົວເລືອກເພີ່ມເຕີມ</string>
+    <string name="menu_uninstall">ຖອນການຕິດຕັ້ງແອັບ</string>
+    <string name="uninstall_text">SleepGuard ຈະຍົກເລີກສິດຜູ້ເບິ່ງແຍງອຸປະກອນ. ຈາກນັ້ນຂໍ້ມູນແອັບຈະເປີດຂຶ້ນ ເຊິ່ງທ່ານສາມາດຖອນການຕິດຕັ້ງແອັບໄດ້.</string>
 </resources>

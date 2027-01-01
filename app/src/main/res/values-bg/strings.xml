@@ -62,4 +62,7 @@
     <string name="title_grace">Допълнително време (минути)</string>
     <string name="hint_grace">за отключване след заключване</string>
     <string name="desc_grace">Пропуснахте бутона, макар да сте будни? Отключете телефона в рамките на това време и SleepGuard продължава да работи. 0 = спиране веднага.</string>
+    <string name="menu_more">Още опции</string>
+    <string name="menu_uninstall">Деинсталиране на приложението</string>
+    <string name="uninstall_text">SleepGuard ще се откаже от разрешението за администратор на устройството. След това ще се отвори информацията за приложението, където можете да го деинсталирате.</string>
 </resources>

@@ -62,4 +62,7 @@
     <string name="title_grace">Dodatno vrijeme (minute)</string>
     <string name="hint_grace">za otključavanje nakon zaključavanja</string>
     <string name="desc_grace">Propustili ste gumb iako ste budni? Otključajte telefon unutar tog vremena i SleepGuard nastavlja raditi. 0 = odmah zaustavi.</string>
+    <string name="menu_more">Više opcija</string>
+    <string name="menu_uninstall">Deinstaliraj aplikaciju</string>
+    <string name="uninstall_text">SleepGuard će se odreći dopuštenja administratora uređaja. Zatim će se otvoriti podaci o aplikaciji, gdje je možete deinstalirati.</string>
 </resources>

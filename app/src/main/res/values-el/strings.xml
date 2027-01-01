@@ -62,4 +62,7 @@
     <string name="title_grace">Περίοδος χάριτος (λεπτά)</string>
     <string name="hint_grace">για ξεκλείδωμα μετά το κλείδωμα</string>
     <string name="desc_grace">Δεν είδατε το κουμπί, αν και είστε ξύπνιοι; Ξεκλειδώστε το τηλέφωνο μέσα σε αυτόν τον χρόνο και το SleepGuard συνεχίζει. 0 = άμεση διακοπή.</string>
+    <string name="menu_more">Περισσότερες επιλογές</string>
+    <string name="menu_uninstall">Απεγκατάσταση εφαρμογής</string>
+    <string name="uninstall_text">Το SleepGuard θα παραιτηθεί από την άδεια διαχειριστή συσκευής. Στη συνέχεια θα ανοίξουν οι πληροφορίες εφαρμογής, όπου μπορείτε να την απεγκαταστήσετε.</string>
 </resources>

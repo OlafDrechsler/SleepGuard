@@ -62,4 +62,7 @@
     <string name="onb_next">下一步</string>
     <string name="onb_back">返回</string>
     <string name="onb_finish">開始使用</string>
+    <string name="menu_more">更多選項</string>
+    <string name="menu_uninstall">解除安裝應用程式</string>
+    <string name="uninstall_text">SleepGuard 會放棄裝置管理員權限。之後會開啟應用程式資料頁面，你可以在那裡解除安裝此應用程式。</string>
 </resources>

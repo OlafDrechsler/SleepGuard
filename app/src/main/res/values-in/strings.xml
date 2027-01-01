@@ -67,4 +67,7 @@
     <string name="onb_next">Berikutnya</string>
     <string name="onb_back">Kembali</string>
     <string name="onb_finish">Mulai</string>
+    <string name="menu_more">Opsi lainnya</string>
+    <string name="menu_uninstall">Uninstal aplikasi</string>
+    <string name="uninstall_text">SleepGuard akan melepaskan izin admin perangkat. Setelah itu info aplikasi akan terbuka, tempat Anda dapat menguninstal aplikasi.</string>
 </resources>

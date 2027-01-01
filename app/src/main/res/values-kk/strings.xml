@@ -67,4 +67,7 @@
     <string name="onb_next">Келесі</string>
     <string name="onb_back">Артқа</string>
     <string name="onb_finish">Бастау</string>
+    <string name="menu_more">Басқа опциялар</string>
+    <string name="menu_uninstall">Қолданбаны жою</string>
+    <string name="uninstall_text">SleepGuard құрылғы әкімшісі рұқсатынан бас тартады. Содан кейін қолданба туралы ақпарат ашылады, онда қолданбаны жоюға болады.</string>
 </resources>

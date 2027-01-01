@@ -67,4 +67,7 @@
     <string name="onb_next">Дараах</string>
     <string name="onb_back">Буцах</string>
     <string name="onb_finish">Эхлэх</string>
+    <string name="menu_more">Бусад сонголт</string>
+    <string name="menu_uninstall">Аппыг устгах</string>
+    <string name="uninstall_text">SleepGuard төхөөрөмжийн админы зөвшөөрлөөсөө татгалзана. Дараа нь аппын мэдээлэл нээгдэх бөгөөд тэндээс аппыг устгах боломжтой.</string>
 </resources>

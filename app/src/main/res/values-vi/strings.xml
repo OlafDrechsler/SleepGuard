@@ -67,4 +67,7 @@
     <string name="onb_next">Tiếp theo</string>
     <string name="onb_back">Quay lại</string>
     <string name="onb_finish">Bắt đầu</string>
+    <string name="menu_more">Tùy chọn khác</string>
+    <string name="menu_uninstall">Gỡ cài đặt ứng dụng</string>
+    <string name="uninstall_text">SleepGuard sẽ từ bỏ quyền quản trị thiết bị. Sau đó thông tin ứng dụng sẽ mở ra, tại đó bạn có thể gỡ cài đặt ứng dụng.</string>
 </resources>

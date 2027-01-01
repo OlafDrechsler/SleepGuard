@@ -62,4 +62,7 @@
     <string name="title_grace">Lisäaika (minuutit)</string>
     <string name="hint_grace">lukituksen avaamiseen lukituksen jälkeen</string>
     <string name="desc_grace">Jäikö painike huomaamatta, vaikka olet hereillä? Avaa puhelimen lukitus tämän ajan kuluessa, niin SleepGuard jatkaa toimintaansa. 0 = lopeta heti.</string>
+    <string name="menu_more">Lisää vaihtoehtoja</string>
+    <string name="menu_uninstall">Poista sovellus</string>
+    <string name="uninstall_text">SleepGuard luopuu laitteen järjestelmänvalvojan oikeudesta. Sen jälkeen avautuvat sovelluksen tiedot, joissa voit poistaa sovelluksen.</string>
 </resources>

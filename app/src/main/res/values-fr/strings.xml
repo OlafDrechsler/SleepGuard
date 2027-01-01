@@ -67,4 +67,7 @@
     <string name="title_grace">Délai de grâce (minutes)</string>
     <string name="hint_grace">pour déverrouiller après le verrouillage</string>
     <string name="desc_grace">Vous avez manqué le bouton alors que vous êtes éveillé ? Déverrouillez le téléphone dans ce délai et SleepGuard continue. 0 = arrêt immédiat.</string>
+    <string name="menu_more">Plus d\'options</string>
+    <string name="menu_uninstall">Désinstaller l\'application</string>
+    <string name="uninstall_text">SleepGuard va renoncer à l\'autorisation d\'administrateur de l\'appareil. Les infos de l\'application s\'ouvriront ensuite, et vous pourrez la désinstaller.</string>
 </resources>

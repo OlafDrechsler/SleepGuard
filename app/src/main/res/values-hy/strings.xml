@@ -67,4 +67,7 @@
     <string name="onb_next">Հաջորդ</string>
     <string name="onb_back">Հետ</string>
     <string name="onb_finish">Սկսենք</string>
+    <string name="menu_more">Այլ ընտրանքներ</string>
+    <string name="menu_uninstall">Ապատեղադրել հավելվածը</string>
+    <string name="uninstall_text">SleepGuard-ը կհրաժարվի սարքի ադմինիստրատորի թույլտվությունից։ Այնուհետև կբացվի հավելվածի մասին տեղեկությունը, որտեղ կարող եք ապատեղադրել այն։</string>
 </resources>

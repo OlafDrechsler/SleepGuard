@@ -67,4 +67,7 @@
     <string name="onb_next">Seterusnya</string>
     <string name="onb_back">Kembali</string>
     <string name="onb_finish">Mula sekarang</string>
+    <string name="menu_more">Lagi pilihan</string>
+    <string name="menu_uninstall">Nyahpasang apl</string>
+    <string name="uninstall_text">SleepGuard akan melepaskan kebenaran pentadbir peranti. Kemudian maklumat apl akan dibuka, di mana anda boleh menyahpasang apl.</string>
 </resources>

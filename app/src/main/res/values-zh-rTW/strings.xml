@@ -62,4 +62,7 @@
     <string name="title_grace">寬限時間（分鐘）</string>
     <string name="hint_grace">鎖定後解鎖</string>
     <string name="desc_grace">明明醒著卻沒注意到按鈕？在此時間內解鎖手機，SleepGuard 會繼續執行。0 = 立即停止。</string>
+    <string name="menu_more">更多選項</string>
+    <string name="menu_uninstall">解除安裝應用程式</string>
+    <string name="uninstall_text">SleepGuard 會放棄裝置管理員權限。接著會開啟應用程式資訊頁面，你可以在那裡解除安裝這個應用程式。</string>
 </resources>

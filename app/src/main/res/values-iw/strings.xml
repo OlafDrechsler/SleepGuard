@@ -67,4 +67,7 @@
     <string name="onb_next">הבא</string>
     <string name="onb_back">חזור</string>
     <string name="onb_finish">בוא נתחיל</string>
+    <string name="menu_more">אפשרויות נוספות</string>
+    <string name="menu_uninstall">הסרת האפליקציה</string>
+    <string name="uninstall_text">SleepGuard יוותר על הרשאת מנהל המכשיר. לאחר מכן ייפתח מידע האפליקציה, שבו אפשר להסיר אותה.</string>
 </resources>

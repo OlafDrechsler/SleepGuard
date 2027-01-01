@@ -67,4 +67,7 @@
     <string name="onb_next">அடுத்து</string>
     <string name="onb_back">பின்</string>
     <string name="onb_finish">தொடங்கு</string>
+    <string name="menu_more">மேலும் விருப்பங்கள்</string>
+    <string name="menu_uninstall">ஆப்ஸை நிறுவல் நீக்கு</string>
+    <string name="uninstall_text">SleepGuard சாதன நிர்வாகி அனுமதியைக் கைவிடும். பிறகு ஆப்ஸ் தகவல் திறக்கும், அங்கே நீங்கள் ஆப்ஸை நிறுவல் நீக்கலாம்.</string>
 </resources>

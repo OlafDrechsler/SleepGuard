@@ -1,0 +1,1 @@
+New: an "Uninstall app" entry in the ⋮ menu at the top right. It removes the device admin permission and opens the app info, where SleepGuard can be uninstalled.

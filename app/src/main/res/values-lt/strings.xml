@@ -62,4 +62,7 @@
     <string name="title_grace">Papildomas laikas (minutės)</string>
     <string name="hint_grace">atrakinti po užrakinimo</string>
     <string name="desc_grace">Praleidote mygtuką, nors nemiegate? Atrakinkite telefoną per šį laiką ir SleepGuard veiks toliau. 0 = sustabdyti iš karto.</string>
+    <string name="menu_more">Daugiau parinkčių</string>
+    <string name="menu_uninstall">Pašalinti programą</string>
+    <string name="uninstall_text">SleepGuard atsisakys įrenginio administratoriaus leidimo. Tada atsidarys programos informacija, kur galėsite programą pašalinti.</string>
 </resources>

@@ -67,4 +67,7 @@
     <string name="onb_next">بعدی</string>
     <string name="onb_back">بازگشت</string>
     <string name="onb_finish">شروع کنید</string>
+    <string name="menu_more">گزینه‌های بیشتر</string>
+    <string name="menu_uninstall">حذف نصب برنامه</string>
+    <string name="uninstall_text">SleepGuard مجوز سرپرست دستگاه را کنار می‌گذارد. سپس اطلاعات برنامه باز می‌شود و می‌توانید برنامه را حذف نصب کنید.</string>
 </resources>

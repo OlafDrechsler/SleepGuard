@@ -67,4 +67,7 @@
     <string name="title_grace">Tempo de tolerância (minutos)</string>
     <string name="hint_grace">para desbloquear após o bloqueio</string>
     <string name="desc_grace">Não viu o botão, embora esteja acordado? Desbloqueie o telefone dentro deste tempo e o SleepGuard continua ativo. 0 = parar imediatamente.</string>
+    <string name="menu_more">Mais opções</string>
+    <string name="menu_uninstall">Desinstalar o app</string>
+    <string name="uninstall_text">O SleepGuard vai abrir mão da permissão de administrador do dispositivo. Em seguida, as informações do app serão abertas, onde você pode desinstalá-lo.</string>
 </resources>

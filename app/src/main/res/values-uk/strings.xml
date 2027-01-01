@@ -67,4 +67,7 @@
     <string name="onb_next">Далі</string>
     <string name="onb_back">Назад</string>
     <string name="onb_finish">Почати</string>
+    <string name="menu_more">Інші параметри</string>
+    <string name="menu_uninstall">Видалити застосунок</string>
+    <string name="uninstall_text">SleepGuard відмовиться від дозволу адміністратора пристрою. Потім відкриється інформація про застосунок, де його можна видалити.</string>
 </resources>

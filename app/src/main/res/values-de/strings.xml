@@ -67,4 +67,7 @@
     <string name="onb_next">Weiter</string>
     <string name="onb_back">Zurück</string>
     <string name="onb_finish">Los geht\'s</string>
+    <string name="menu_more">Weitere Optionen</string>
+    <string name="menu_uninstall">App deinstallieren</string>
+    <string name="uninstall_text">SleepGuard gibt das Geräteadmin-Recht ab. Danach öffnet sich die App-Info, wo du die App deinstallieren kannst.</string>
 </resources>

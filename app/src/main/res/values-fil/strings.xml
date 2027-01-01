@@ -67,4 +67,7 @@
     <string name="onb_next">Susunod</string>
     <string name="onb_back">Bumalik</string>
     <string name="onb_finish">Magsimula</string>
+    <string name="menu_more">Higit pang opsyon</string>
+    <string name="menu_uninstall">I-uninstall ang app</string>
+    <string name="uninstall_text">Bibitawan ng SleepGuard ang pahintulot nito bilang device admin. Pagkatapos ay bubukas ang impormasyon ng app, kung saan mo ito maa-uninstall.</string>
 </resources>

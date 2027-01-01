@@ -67,4 +67,7 @@
     <string name="onb_next">Даље</string>
     <string name="onb_back">Назад</string>
     <string name="onb_finish">Започни</string>
+    <string name="menu_more">Још опција</string>
+    <string name="menu_uninstall">Деинсталирај апликацију</string>
+    <string name="uninstall_text">SleepGuard ће се одрећи дозволе администратора уређаја. Затим ће се отворити информације о апликацији, где можете да је деинсталирате.</string>
 </resources>

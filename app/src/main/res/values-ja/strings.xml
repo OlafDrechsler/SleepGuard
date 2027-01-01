@@ -62,4 +62,7 @@
     <string name="title_grace">猶予時間（分）</string>
     <string name="hint_grace">ロック後に解除するまで</string>
     <string name="desc_grace">起きているのにボタンを見逃した場合は、この時間内にロックを解除すると SleepGuard は動作を続けます。0 = すぐに停止。</string>
+    <string name="menu_more">その他のオプション</string>
+    <string name="menu_uninstall">アプリをアンインストール</string>
+    <string name="uninstall_text">SleepGuard はデバイス管理者の権限を解除します。その後アプリ情報が開くので、そこでアプリをアンインストールできます。</string>
 </resources>

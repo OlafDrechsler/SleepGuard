@@ -62,4 +62,7 @@
     <string name="title_grace">Doba odkladu (minuty)</string>
     <string name="hint_grace">k odemčení po uzamčení</string>
     <string name="desc_grace">Přehlédli jste tlačítko, i když nespíte? Odemkněte telefon během této doby a SleepGuard poběží dál. 0 = ukončit hned.</string>
+    <string name="menu_more">Další možnosti</string>
+    <string name="menu_uninstall">Odinstalovat aplikaci</string>
+    <string name="uninstall_text">SleepGuard se vzdá oprávnění správce zařízení. Poté se otevřou informace o aplikaci, kde ji můžete odinstalovat.</string>
 </resources>

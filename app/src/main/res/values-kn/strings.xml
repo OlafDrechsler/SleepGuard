@@ -67,4 +67,7 @@
     <string name="onb_next">ಮುಂದೆ</string>
     <string name="onb_back">ಹಿಂದೆ</string>
     <string name="onb_finish">ಪ್ರಾರಂಭಿಸೋಣ</string>
+    <string name="menu_more">ಇನ್ನಷ್ಟು ಆಯ್ಕೆಗಳು</string>
+    <string name="menu_uninstall">ಆ್ಯಪ್ ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ</string>
+    <string name="uninstall_text">SleepGuard ಸಾಧನ ನಿರ್ವಾಹಕ ಅನುಮತಿಯನ್ನು ಬಿಟ್ಟುಕೊಡುತ್ತದೆ. ನಂತರ ಆ್ಯಪ್ ಮಾಹಿತಿ ತೆರೆಯುತ್ತದೆ, ಅಲ್ಲಿ ನೀವು ಆ್ಯಪ್ ಅನ್ನು ಅನ್‌ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಬಹುದು.</string>
 </resources>

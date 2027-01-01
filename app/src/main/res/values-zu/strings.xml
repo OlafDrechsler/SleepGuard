@@ -67,4 +67,7 @@
     <string name="onb_next">Okulandelayo</string>
     <string name="onb_back">Emuva</string>
     <string name="onb_finish">Qalisa</string>
+    <string name="menu_more">Okunye okukhethwa kukho</string>
+    <string name="menu_uninstall">Khipha uhlelo lokusebenza</string>
+    <string name="uninstall_text">I-SleepGuard izodedela imvume yomlawuli wedivayisi. Bese kuvuleka ulwazi lohlelo lokusebenza, lapho ungakhipha khona uhlelo lokusebenza.</string>
 </resources>

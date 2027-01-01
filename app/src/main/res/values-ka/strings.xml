@@ -67,4 +67,7 @@
     <string name="onb_next">შემდეგი</string>
     <string name="onb_back">უკან</string>
     <string name="onb_finish">დავიწყოთ</string>
+    <string name="menu_more">მეტი პარამეტრი</string>
+    <string name="menu_uninstall">აპის დეინსტალაცია</string>
+    <string name="uninstall_text">SleepGuard უარს იტყვის მოწყობილობის ადმინისტრატორის ნებართვაზე. შემდეგ გაიხსნება აპის ინფორმაცია, სადაც შეგიძლიათ მისი დეინსტალაცია.</string>
 </resources>

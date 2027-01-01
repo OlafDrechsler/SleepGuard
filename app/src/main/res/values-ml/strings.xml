@@ -67,4 +67,7 @@
     <string name="onb_next">അടുത്തത്</string>
     <string name="onb_back">പിന്നോട്ട്</string>
     <string name="onb_finish">തുടങ്ങാം</string>
+    <string name="menu_more">കൂടുതൽ ഓപ്ഷനുകൾ</string>
+    <string name="menu_uninstall">ആപ്പ് അൺഇൻസ്റ്റാൾ ചെയ്യുക</string>
+    <string name="uninstall_text">SleepGuard ഉപകരണ അഡ്മിൻ അനുമതി ഉപേക്ഷിക്കും. തുടർന്ന് ആപ്പ് വിവരം തുറക്കും, അവിടെ നിങ്ങൾക്ക് ആപ്പ് അൺഇൻസ്റ്റാൾ ചെയ്യാം.</string>
 </resources>

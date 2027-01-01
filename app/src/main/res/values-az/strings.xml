@@ -67,4 +67,7 @@
     <string name="onb_next">Növbəti</string>
     <string name="onb_back">Geri</string>
     <string name="onb_finish">Başlayaq</string>
+    <string name="menu_more">Digər seçimlər</string>
+    <string name="menu_uninstall">Tətbiqi sil</string>
+    <string name="uninstall_text">SleepGuard cihaz administratoru icazəsindən imtina edəcək. Sonra tətbiq məlumatı açılacaq və orada tətbiqi silə bilərsiniz.</string>
 </resources>

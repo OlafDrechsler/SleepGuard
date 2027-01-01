@@ -67,4 +67,7 @@
     <string name="onb_next">Neste</string>
     <string name="onb_back">Tilbake</string>
     <string name="onb_finish">Kom i gang</string>
+    <string name="menu_more">Flere alternativer</string>
+    <string name="menu_uninstall">Avinstaller appen</string>
+    <string name="uninstall_text">SleepGuard gir fra seg enhetsadministrator-tillatelsen. Deretter åpnes appinfo, der du kan avinstallere appen.</string>
 </resources>

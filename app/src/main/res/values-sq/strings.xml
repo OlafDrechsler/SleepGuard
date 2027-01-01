@@ -67,4 +67,7 @@
     <string name="onb_next">Tjetra</string>
     <string name="onb_back">Prapa</string>
     <string name="onb_finish">Fillo tani</string>
+    <string name="menu_more">Më shumë opsione</string>
+    <string name="menu_uninstall">Çinstalo aplikacionin</string>
+    <string name="uninstall_text">SleepGuard do të heqë dorë nga leja e administratorit të pajisjes. Më pas do të hapet informacioni i aplikacionit, ku mund ta çinstalosh.</string>
 </resources>

@@ -67,4 +67,7 @@
     <string name="onb_next">ถัดไป</string>
     <string name="onb_back">ย้อนกลับ</string>
     <string name="onb_finish">เริ่มกันเลย</string>
+    <string name="menu_more">ตัวเลือกเพิ่มเติม</string>
+    <string name="menu_uninstall">ถอนการติดตั้งแอป</string>
+    <string name="uninstall_text">SleepGuard จะสละสิทธิ์ผู้ดูแลระบบอุปกรณ์ จากนั้นข้อมูลแอปจะเปิดขึ้น ซึ่งคุณสามารถถอนการติดตั้งแอปได้</string>
 </resources>

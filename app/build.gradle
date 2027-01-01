@@ -21,8 +21,8 @@ android {
         applicationId "com.sleepguard"
         minSdk 26
         targetSdk 36
-        versionCode 17
-        versionName "1.8.1"
+        versionCode 18
+        versionName "1.8.2"
     }
 
     // Entfernt den von AGP eingefuegten "Dependency metadata"-Signaturblock.

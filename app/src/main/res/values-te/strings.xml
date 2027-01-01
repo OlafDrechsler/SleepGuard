@@ -67,4 +67,7 @@
     <string name="onb_next">తదుపరి</string>
     <string name="onb_back">వెనుకకు</string>
     <string name="onb_finish">ప్రారంభించు</string>
+    <string name="menu_more">మరిన్ని ఎంపికలు</string>
+    <string name="menu_uninstall">యాప్‌ను అన్‌ఇన్‌స్టాల్ చేయండి</string>
+    <string name="uninstall_text">SleepGuard పరికర నిర్వాహక అనుమతిని వదులుకుంటుంది. ఆ తర్వాత యాప్ సమాచారం తెరుచుకుంటుంది, అక్కడ మీరు యాప్‌ను అన్‌ఇన్‌స్టాల్ చేయవచ్చు.</string>
 </resources>

@@ -67,4 +67,7 @@
     <string name="onb_next">Volgende</string>
     <string name="onb_back">Terug</string>
     <string name="onb_finish">Kom ons begin</string>
+    <string name="menu_more">Meer opsies</string>
+    <string name="menu_uninstall">Deïnstalleer program</string>
+    <string name="uninstall_text">SleepGuard gee sy toesteladministrateur-toestemming prys. Daarna maak die programinligting oop, waar jy die program kan deïnstalleer.</string>
 </resources>

@@ -67,4 +67,7 @@
     <string name="onb_next">Vinavant</string>
     <string name="onb_back">Enavos</string>
     <string name="onb_finish">Entschaiver</string>
+    <string name="menu_more">Ulteriuras opziuns</string>
+    <string name="menu_uninstall">Deinstallar l\'app</string>
+    <string name="uninstall_text">SleepGuard renunzia a la permissiun d\'administratur da l\'apparat. Lura s\'avra l\'infurmaziun da l\'app, nua che ti pos deinstallar l\'app.</string>
 </resources>

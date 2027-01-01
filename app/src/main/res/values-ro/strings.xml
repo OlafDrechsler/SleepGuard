@@ -62,4 +62,7 @@
     <string name="title_grace">Timp de grație (minute)</string>
     <string name="hint_grace">pentru deblocare după blocare</string>
     <string name="desc_grace">Ai ratat butonul, deși ești treaz? Deblochează telefonul în acest interval și SleepGuard continuă să ruleze. 0 = oprire imediată.</string>
+    <string name="menu_more">Mai multe opțiuni</string>
+    <string name="menu_uninstall">Dezinstalează aplicația</string>
+    <string name="uninstall_text">SleepGuard va renunța la permisiunea de administrator al dispozitivului. Apoi se vor deschide informațiile aplicației, de unde o poți dezinstala.</string>
 </resources>

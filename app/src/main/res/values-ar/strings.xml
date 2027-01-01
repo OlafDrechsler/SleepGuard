@@ -67,4 +67,7 @@
     <string name="onb_next">التالي</string>
     <string name="onb_back">رجوع</string>
     <string name="onb_finish">ابدأ الآن</string>
+    <string name="menu_more">خيارات إضافية</string>
+    <string name="menu_uninstall">إلغاء تثبيت التطبيق</string>
+    <string name="uninstall_text">سيتخلى SleepGuard عن إذن مشرف الجهاز. بعد ذلك تُفتح معلومات التطبيق، حيث يمكنك إلغاء تثبيته.</string>
 </resources>

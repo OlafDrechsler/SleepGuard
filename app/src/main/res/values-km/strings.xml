@@ -67,4 +67,7 @@
     <string name="onb_next">បន្ទាប់</string>
     <string name="onb_back">ថយក្រោយ</string>
     <string name="onb_finish">ចាប់ផ្តើម</string>
+    <string name="menu_more">ជម្រើសច្រើនទៀត</string>
+    <string name="menu_uninstall">លុបកម្មវិធី</string>
+    <string name="uninstall_text">SleepGuard នឹងបោះបង់ការអនុញ្ញាតអ្នកគ្រប់គ្រងឧបករណ៍។ បន្ទាប់មក ព័ត៌មានកម្មវិធីនឹងបើក ដែលអ្នកអាចលុបកម្មវិធីបាន។</string>
 </resources>

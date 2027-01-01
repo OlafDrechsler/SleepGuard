@@ -67,4 +67,7 @@
     <string name="onb_next">Seguinte</string>
     <string name="onb_back">Atrás</string>
     <string name="onb_finish">Comezar</string>
+    <string name="menu_more">Máis opcións</string>
+    <string name="menu_uninstall">Desinstalar a aplicación</string>
+    <string name="uninstall_text">SleepGuard renunciará ao permiso de administrador do dispositivo. Despois abrirase a información da aplicación, onde poderás desinstalala.</string>
 </resources>

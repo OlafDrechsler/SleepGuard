@@ -67,4 +67,7 @@
     <string name="onb_next">ਅੱਗੇ</string>
     <string name="onb_back">ਪਿੱਛੇ</string>
     <string name="onb_finish">ਚਲੋ ਸ਼ੁਰੂ ਕਰੀਏ</string>
+    <string name="menu_more">ਹੋਰ ਵਿਕਲਪ</string>
+    <string name="menu_uninstall">ਐਪ ਅਣਸਥਾਪਤ ਕਰੋ</string>
+    <string name="uninstall_text">SleepGuard ਡੀਵਾਈਸ ਪ੍ਰਸ਼ਾਸਕ ਇਜਾਜ਼ਤ ਛੱਡ ਦੇਵੇਗਾ। ਫਿਰ ਐਪ ਜਾਣਕਾਰੀ ਖੁੱਲ੍ਹੇਗੀ, ਜਿੱਥੇ ਤੁਸੀਂ ਐਪ ਅਣਸਥਾਪਤ ਕਰ ਸਕਦੇ ਹੋ।</string>
 </resources>

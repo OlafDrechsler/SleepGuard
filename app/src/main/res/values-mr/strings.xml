@@ -67,4 +67,7 @@
     <string name="onb_next">पुढील</string>
     <string name="onb_back">मागे</string>
     <string name="onb_finish">सुरू करा</string>
+    <string name="menu_more">आणखी पर्याय</string>
+    <string name="menu_uninstall">ॲप अनइंस्टॉल करा</string>
+    <string name="uninstall_text">SleepGuard डिव्हाइस अ‍ॅडमिन परवानगी सोडून देईल. त्यानंतर ॲपची माहिती उघडेल, जिथे तुम्ही ॲप अनइंस्टॉल करू शकता.</string>
 </resources>

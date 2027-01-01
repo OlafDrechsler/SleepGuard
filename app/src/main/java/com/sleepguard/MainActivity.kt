@@ -33,19 +33,23 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Add
 import androidx.compose.material.icons.rounded.Favorite
+import androidx.compose.material.icons.rounded.MoreVert
 import androidx.compose.material.icons.rounded.Remove
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.FilledTonalIconButton
 import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
@@ -214,6 +218,7 @@ class MainActivity : AppCompatActivity() {
                         onToggle = { if (isRunning) stopService() else startService() },
                         onLanguageChange = { changeLanguage(it) },
                         onSupport = { openSupport() },
+                        onUninstall = { uninstallApp() },
                         audioMode = audioMode,
                         onModeChange = { audioMode = it; saveSettings() }
                     )
@@ -255,6 +260,20 @@ class MainActivity : AppCompatActivity() {
     private fun isDeviceAdminActive(): Boolean {
         val dpm = getSystemService(Context.DEVICE_POLICY_SERVICE) as DevicePolicyManager
         return dpm.isAdminActive(ComponentName(this, SleepGuardDeviceAdmin::class.java))
+    }
+
+    /**
+     * Gibt das Geraeteadmin-Recht ab (sonst sperrt Android die Deinstallation,
+     * GitHub-Issue #6) und oeffnet die App-Info, wo der Nutzer deinstalliert.
+     */
+    private fun uninstallApp() {
+        if (isRunning) return
+        try {
+            val dpm = getSystemService(Context.DEVICE_POLICY_SERVICE) as DevicePolicyManager
+            val admin = ComponentName(this, SleepGuardDeviceAdmin::class.java)
+            if (dpm.isAdminActive(admin)) dpm.removeActiveAdmin(admin)
+        } catch (e: RuntimeException) { }
+        try { startActivity(appDetailsIntent()) } catch (e: RuntimeException) { }
     }
 
     private fun isIgnoringBatteryOptimizations(): Boolean {
@@ -626,13 +645,55 @@ private fun MainScreen(
     onToggle: () -> Unit,
     onLanguageChange: (Int) -> Unit,
     onSupport: () -> Unit,
+    onUninstall: () -> Unit,
     audioMode: Boolean,
     onModeChange: (Boolean) -> Unit
 ) {
+    var menuOpen by remember { mutableStateOf(false) }
+    var confirmUninstall by remember { mutableStateOf(false) }
+
+    if (confirmUninstall) {
+        AlertDialog(
+            onDismissRequest = { confirmUninstall = false },
+            title = { Text(stringResource(R.string.menu_uninstall)) },
+            text = { Text(stringResource(R.string.uninstall_text)) },
+            confirmButton = {
+                TextButton(onClick = { confirmUninstall = false; onUninstall() }) {
+                    Text(stringResource(R.string.menu_uninstall))
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { confirmUninstall = false }) {
+                    Text(stringResource(android.R.string.cancel))
+                }
+            }
+        )
+    }
+
     // Start/Stop sitzt fest am unteren Rand (ausserhalb des Scrollbereichs),
     // damit er im Video-Modus mit seinen zusaetzlichen Karten nicht unter den
     // Bildschirmrand rutscht (GitHub-Issue #5).
     Scaffold(
+        // Selten gebrauchte Aktionen im ⋮-Menue, weit weg vom Start-Button.
+        topBar = {
+            Box(
+                modifier = Modifier.fillMaxWidth().statusBarsPadding().padding(end = 4.dp),
+                contentAlignment = Alignment.CenterEnd
+            ) {
+                Box {
+                    IconButton(onClick = { menuOpen = true }) {
+                        Icon(Icons.Rounded.MoreVert, contentDescription = stringResource(R.string.menu_more))
+                    }
+                    DropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {
+                        DropdownMenuItem(
+                            text = { Text(stringResource(R.string.menu_uninstall)) },
+                            enabled = !isRunning,
+                            onClick = { menuOpen = false; confirmUninstall = true }
+                        )
+                    }
+                }
+            }
+        },
         bottomBar = {
             Button(
                 onClick = onToggle,

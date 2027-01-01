@@ -67,4 +67,7 @@
     <string name="onb_next">နောက်တစ်ခု</string>
     <string name="onb_back">နောက်သို့</string>
     <string name="onb_finish">စတင်ကြစို့</string>
+    <string name="menu_more">နောက်ထပ် ရွေးစရာများ</string>
+    <string name="menu_uninstall">အက်ပ်ကို ဖြုတ်ရန်</string>
+    <string name="uninstall_text">SleepGuard သည် စက်ပစ္စည်း စီမံခန့်ခွဲသူ ခွင့်ပြုချက်ကို စွန့်လွှတ်ပါမည်။ ထို့နောက် အက်ပ်အချက်အလက် ပွင့်လာမည်ဖြစ်ပြီး ထိုနေရာတွင် အက်ပ်ကို ဖြုတ်နိုင်ပါသည်။</string>
 </resources>

@@ -67,4 +67,7 @@
     <string name="onb_next">આગળ</string>
     <string name="onb_back">પાછળ</string>
     <string name="onb_finish">ચાલો શરૂ કરીએ</string>
+    <string name="menu_more">વધુ વિકલ્પો</string>
+    <string name="menu_uninstall">ઍપ અનઇન્સ્ટૉલ કરો</string>
+    <string name="uninstall_text">SleepGuard ડિવાઇસ ઍડમિન પરવાનગી છોડી દેશે. પછી ઍપ માહિતી ખૂલશે, જ્યાં તમે ઍપ અનઇન્સ્ટૉલ કરી શકો છો.</string>
 </resources>

@@ -67,4 +67,7 @@
     <string name="onb_next">اگلا</string>
     <string name="onb_back">واپس</string>
     <string name="onb_finish">شروع کریں</string>
+    <string name="menu_more">مزید اختیارات</string>
+    <string name="menu_uninstall">ایپ اَن انسٹال کریں</string>
+    <string name="uninstall_text">SleepGuard ڈیوائس ایڈمن اجازت چھوڑ دے گا۔ پھر ایپ کی معلومات کھلیں گی، جہاں آپ ایپ اَن انسٹال کر سکتے ہیں۔</string>
 </resources>

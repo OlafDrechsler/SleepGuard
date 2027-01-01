@@ -67,4 +67,7 @@
     <string name="onb_next">ඊළඟ</string>
     <string name="onb_back">ආපසු</string>
     <string name="onb_finish">අපි පටන් ගනිමු</string>
+    <string name="menu_more">තවත් විකල්ප</string>
+    <string name="menu_uninstall">යෙදුම අස්ථාපනය කරන්න</string>
+    <string name="uninstall_text">SleepGuard උපාංග පරිපාලක අවසරය අත්හරිනු ඇත. ඉන්පසු යෙදුම් තොරතුරු විවෘත වන අතර, එහිදී ඔබට යෙදුම අස්ථාපනය කළ හැක.</string>
 </resources>

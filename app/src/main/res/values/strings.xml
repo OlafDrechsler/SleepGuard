@@ -67,4 +67,7 @@
     <string name="onb_next">Next</string>
     <string name="onb_back">Back</string>
     <string name="onb_finish">Get started</string>
+    <string name="menu_more">More options</string>
+    <string name="menu_uninstall">Uninstall app</string>
+    <string name="uninstall_text">SleepGuard will give up its device admin permission. The app info will then open, where you can uninstall the app.</string>
 </resources>

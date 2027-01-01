@@ -1,0 +1,1 @@
+Neu: Im ⋮-Menü oben rechts gibt es den Eintrag „App deinstallieren“. Er entfernt das Geräteadmin-Recht und öffnet die App-Info, wo SleepGuard deinstalliert werden kann.
